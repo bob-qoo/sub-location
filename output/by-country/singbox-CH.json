@@ -14,30 +14,34 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 02 - Chain-Proxy",
-      "server": "23.166.88.127",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 03 - Chain-Proxy",
       "server": "186.190.215.251",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 04 - Chain-Proxy",
-      "server": "79.127.184.104",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "tag": "🇨🇭 瑞士 (Switzerland) 03 - Chain-Proxy",
+      "server": "208.69.78.217",
+      "server_port": 2053,
+      "uuid": "d29d7c7e-3dc0-4f21-9861-501ffbf936ae",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU",
+          "short_id": "e5bf7369f94cab43"
+        }
+      }
     },
     {
       "type": "vmess",
-      "tag": "🇨🇭 瑞士 (Switzerland) 05 - Chain-Proxy",
+      "tag": "🇨🇭 瑞士 (Switzerland) 04 - Chain-Proxy",
       "server": "186.190.215.4",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -46,6 +50,21 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇨🇭 瑞士 (Switzerland) 05 - Chain-Proxy",
+      "server": "n50.neproxy.net",
+      "server_port": 443,
+      "password": "lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k",
+      "tls": {
+        "enabled": true,
+        "server_name": "n50.neproxy.net",
+        "insecure": false,
+        "alpn": [
+          "h3"
+        ]
       }
     },
     {
@@ -65,8 +84,16 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 07 - Chain-Proxy",
+      "server": "23.166.88.127",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇭 瑞士 (Switzerland) 08 - Chain-Proxy",
       "server": "45.90.59.15",
       "server_port": 443,
       "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
@@ -76,7 +103,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -96,7 +123,8 @@
         "🇨🇭 瑞士 (Switzerland) 04 - Chain-Proxy",
         "🇨🇭 瑞士 (Switzerland) 05 - Chain-Proxy",
         "🇨🇭 瑞士 (Switzerland) 06 - Chain-Proxy",
-        "🇨🇭 瑞士 (Switzerland) 07 - Chain-Proxy"
+        "🇨🇭 瑞士 (Switzerland) 07 - Chain-Proxy",
+        "🇨🇭 瑞士 (Switzerland) 08 - Chain-Proxy"
       ]
     },
     {
@@ -109,7 +137,8 @@
         "🇨🇭 瑞士 (Switzerland) 04 - Chain-Proxy",
         "🇨🇭 瑞士 (Switzerland) 05 - Chain-Proxy",
         "🇨🇭 瑞士 (Switzerland) 06 - Chain-Proxy",
-        "🇨🇭 瑞士 (Switzerland) 07 - Chain-Proxy"
+        "🇨🇭 瑞士 (Switzerland) 07 - Chain-Proxy",
+        "🇨🇭 瑞士 (Switzerland) 08 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

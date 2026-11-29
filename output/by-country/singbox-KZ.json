@@ -4,15 +4,27 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - Chain-Proxy",
-      "server": "timewhite655.thebestqas.am",
-      "server_port": 443,
-      "password": "f4b08bf1-d9bd-4755-aa88-ba922282c608",
+      "server": "82.147.74.236",
+      "server_port": 9445,
+      "uuid": "bbb4172b-6f75-495b-99d4-3292ad72920d",
       "tls": {
         "enabled": true,
-        "server_name": "timewhite655.thebestqas.am",
-        "insecure": false
+        "server_name": "node43.lmdscdn.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA",
+          "short_id": "4392c187bbfae564"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "livestreamcontent"
       }
     },
     {
@@ -36,12 +48,29 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - Chain-Proxy",
+      "server": "38.107.234.57",
+      "server_port": 8443,
+      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
+      "tls": {
+        "enabled": true,
+        "server_name": "3h-kazakhstan1.09vpn.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless/"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - Chain-Proxy"
       ]
     },
     {
@@ -49,7 +78,8 @@
       "tag": "auto",
       "outbounds": [
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

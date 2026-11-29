@@ -20,20 +20,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "hysteria2",
-      "tag": "🇦🇪 阿联酋 (UAE) 03 - Chain-Proxy",
-      "server": "89.37.192.54",
-      "server_port": 443,
-      "password": "6345ee32-7b62-4584-902d-07cfe588a02e",
-      "tls": {
-        "enabled": true,
-        "server_name": "ro-87-58-205-146.sslip.io",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 04 - Chain-Proxy",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 - Chain-Proxy",
       "server": "84.235.244.108",
       "server_port": 22573,
       "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
@@ -52,8 +40,7 @@
         "auto",
         "🇦🇪 阿联酋 (UAE) 01 - Chain-Proxy",
         "🇦🇪 阿联酋 (UAE) 02 - Chain-Proxy",
-        "🇦🇪 阿联酋 (UAE) 03 - Chain-Proxy",
-        "🇦🇪 阿联酋 (UAE) 04 - Chain-Proxy"
+        "🇦🇪 阿联酋 (UAE) 03 - Chain-Proxy"
       ]
     },
     {
@@ -62,8 +49,7 @@
       "outbounds": [
         "🇦🇪 阿联酋 (UAE) 01 - Chain-Proxy",
         "🇦🇪 阿联酋 (UAE) 02 - Chain-Proxy",
-        "🇦🇪 阿联酋 (UAE) 03 - Chain-Proxy",
-        "🇦🇪 阿联酋 (UAE) 04 - Chain-Proxy"
+        "🇦🇪 阿联酋 (UAE) 03 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
