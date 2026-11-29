@@ -4,7 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇳 CN 01 (移动家宽) - Chain-Proxy
+- name: 🇨🇳 CN 01 - Chain-Proxy
+  server: 39.108.113.127
+  port: 10086
+  udp: true
+  type: vmess
+  uuid: ce4d0652-11f8-4531-9c59-98ceaef8fd86
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇨🇳 CN 02 - Chain-Proxy
   server: dog-hk.kunlun01dns.com
   port: 21021
   udp: true
@@ -17,12 +28,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇨🇳 CN 01 (移动家宽) - Chain-Proxy
+  - 🇨🇳 CN 01 - Chain-Proxy
+  - 🇨🇳 CN 02 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇳 CN 01 (移动家宽) - Chain-Proxy
+  - 🇨🇳 CN 01 - Chain-Proxy
+  - 🇨🇳 CN 02 - Chain-Proxy
 rules:
 - MATCH,PROXIES

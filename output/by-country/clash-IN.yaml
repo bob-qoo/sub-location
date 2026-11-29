@@ -5,6 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - Chain-Proxy
+  server: kuruish.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 02 - Chain-Proxy
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -15,7 +24,18 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 02 - Chain-Proxy
+- name: 🇮🇳 印度 (India) 03 - Chain-Proxy
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇮🇳 印度 (India) 04 - Chain-Proxy
   server: in.smrtai.top
   port: 443
   udp: true
@@ -27,7 +47,7 @@ proxies:
     short-id: 6bdc8320
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 03 - Chain-Proxy
+- name: 🇮🇳 印度 (India) 05 - Chain-Proxy
   server: 147.93.171.8
   port: 8443
   udp: true
@@ -36,12 +56,13 @@ proxies:
   tls: true
   servername: 147-93-171-8.sslip.io
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /vpn-live
     headers:
       Host: 147-93-171-8.sslip.io
-- name: 🇮🇳 印度 (India) 04 - Chain-Proxy
+- name: 🇮🇳 印度 (India) 06 - Chain-Proxy
   server: xray-dmr3b3hy-calm-maple-7.cloady.io
   port: 443
   udp: true
@@ -54,17 +75,6 @@ proxies:
   network: ws
   ws-opts:
     path: /0175469f14317d82
-- name: 🇮🇳 印度 (India) 05 - Chain-Proxy
-  server: 152.67.8.205
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,6 +85,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - Chain-Proxy
   - 🇮🇳 印度 (India) 04 - Chain-Proxy
   - 🇮🇳 印度 (India) 05 - Chain-Proxy
+  - 🇮🇳 印度 (India) 06 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -85,5 +96,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - Chain-Proxy
   - 🇮🇳 印度 (India) 04 - Chain-Proxy
   - 🇮🇳 印度 (India) 05 - Chain-Proxy
+  - 🇮🇳 印度 (India) 06 - Chain-Proxy
 rules:
 - MATCH,PROXIES
