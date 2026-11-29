@@ -11,22 +11,14 @@ proxies:
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: 🇰🇷 韩国 (South Korea) 02 (家宽) - Chain-Proxy
-  server: 49.254.204.133
-  port: 1774
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - Chain-Proxy
-  server: rtifgjdr.df6h451rh.xin
+- name: 🇩🇪 德国 (Germany) 02 (移动家宽) - Chain-Proxy
+  server: 18.175.44.176
   port: 443
   udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇹🇭 泰国 (Thailand) 04 (移动家宽) - Chain-Proxy
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: 🇹🇭 泰国 (Thailand) 03 (移动家宽) - Chain-Proxy
   server: 130.94.25.12
   port: 443
   udp: true
@@ -38,33 +30,55 @@ proxies:
     short-id: 2da72ce6
   servername: navi.bankrate.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy
-  server: ibsdsf.df6h451rh.xin
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy
+  server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
+  password: 0324fbc29561
+  sni: images.ctfassets.net
   skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - Chain-Proxy
+  server: v1.nimbaha13.ir
+  port: 8880
+  udp: true
+  type: vless
+  uuid: 704dfa87-26d2-4535-acb9-348a71c453bb
+  network: ws
+  ws-opts:
+    path: /dcfrtt
+    headers:
+      Host: v1.nimbaha13.ir
+- name: 🇹🇷 土耳其 (Turkey) 06 (移动家宽) - Chain-Proxy
+  server: 188.132.174.62
+  port: 42238
+  udp: true
+  type: vless
+  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
+  network: ws
+  ws-opts:
+    path: /websocket
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - Chain-Proxy
-  - 🇰🇷 韩国 (South Korea) 02 (家宽) - Chain-Proxy
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - Chain-Proxy
-  - 🇹🇭 泰国 (Thailand) 04 (移动家宽) - Chain-Proxy
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) - Chain-Proxy
+  - 🇹🇭 泰国 (Thailand) 03 (移动家宽) - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 06 (移动家宽) - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇩🇪 德国 (Germany) 01 (移动家宽) - Chain-Proxy
-  - 🇰🇷 韩国 (South Korea) 02 (家宽) - Chain-Proxy
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - Chain-Proxy
-  - 🇹🇭 泰国 (Thailand) 04 (移动家宽) - Chain-Proxy
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) - Chain-Proxy
+  - 🇹🇭 泰国 (Thailand) 03 (移动家宽) - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 06 (移动家宽) - Chain-Proxy
 rules:
 - MATCH,PROXIES

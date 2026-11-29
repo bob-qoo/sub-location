@@ -7,53 +7,21 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01 - Chain-Proxy",
       "server": "217.30.10.44",
-      "server_port": 9042,
-      "method": "aes-256-cfb",
-      "password": "S7KwUu7yBy58S3Ga"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 02 - Chain-Proxy",
-      "server": "217.30.10.44",
-      "server_port": 9063,
-      "method": "aes-256-cfb",
-      "password": "aQqJbtwFGcCCaeL3"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 03 - Chain-Proxy",
-      "server": "217.30.10.44",
-      "server_port": 9099,
-      "method": "aes-256-cfb",
-      "password": "7heRqkPG3hg4UnRm"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 04 - Chain-Proxy",
-      "server": "217.30.10.44",
       "server_port": 9076,
       "method": "aes-256-cfb",
       "password": "S2zDyyPcmZN2h8EC"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 05 - Chain-Proxy",
+      "tag": "🇵🇱 波兰 (Poland) 02 - Chain-Proxy",
       "server": "217.30.10.44",
-      "server_port": 9006,
+      "server_port": 9042,
       "method": "aes-256-cfb",
-      "password": "FAdUvMJUq5vDgKEq"
+      "password": "S7KwUu7yBy58S3Ga"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 06 - Chain-Proxy",
-      "server": "217.30.10.44",
-      "server_port": 9095,
-      "method": "aes-256-cfb",
-      "password": "N7j3pdTYkKmsy8CR"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 07 - Chain-Proxy",
+      "tag": "🇵🇱 波兰 (Poland) 03 - Chain-Proxy",
       "server": "217.30.10.44",
       "server_port": 9071,
       "method": "aes-256-cfb",
@@ -61,7 +29,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 08 - Chain-Proxy",
+      "tag": "🇵🇱 波兰 (Poland) 04 - Chain-Proxy",
+      "server": "217.30.10.44",
+      "server_port": 9095,
+      "method": "aes-256-cfb",
+      "password": "N7j3pdTYkKmsy8CR"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 05 - Chain-Proxy",
       "server": "217.30.10.44",
       "server_port": 9062,
       "method": "aes-256-cfb",
@@ -69,30 +45,54 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 09 - Chain-Proxy",
+      "tag": "🇵🇱 波兰 (Poland) 06 - Chain-Proxy",
       "server": "217.30.10.44",
       "server_port": 9052,
       "method": "aes-256-cfb",
       "password": "jt2ekBNc9HuVtm2a"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 07 - Chain-Proxy",
+      "server": "217.30.10.44",
+      "server_port": 9063,
+      "method": "aes-256-cfb",
+      "password": "aQqJbtwFGcCCaeL3"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 08 - Chain-Proxy",
+      "server": "217.30.10.44",
+      "server_port": 9099,
+      "method": "aes-256-cfb",
+      "password": "7heRqkPG3hg4UnRm"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 09 - Chain-Proxy",
+      "server": "217.30.10.44",
+      "server_port": 9006,
+      "method": "aes-256-cfb",
+      "password": "FAdUvMJUq5vDgKEq"
+    },
+    {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 10 - Chain-Proxy",
-      "server": "48.102.174.147",
+      "server": "177.202.76.30",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lesson15.schoolpizorbz.xyz",
+        "server_name": "lesson14.schoolpizorbz.xyz",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg",
-          "short_id": "4e1a1a1c3d18869e"
+          "public_key": "G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA",
+          "short_id": "d52f9a703c9bf2d9"
         }
       }
     },
@@ -141,6 +141,27 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 13 - Chain-Proxy",
+      "server": "48.102.174.147",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson15.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg",
+          "short_id": "4e1a1a1c3d18869e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 14 - Chain-Proxy",
       "server": "201.58.178.197",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -161,7 +182,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 14 - Chain-Proxy",
+      "tag": "🇵🇱 波兰 (Poland) 15 - Chain-Proxy",
       "server": "45.194.66.177",
       "server_port": 443,
       "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
@@ -178,54 +199,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 15 - Chain-Proxy",
-      "server": "177.202.76.30",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson14.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA",
-          "short_id": "d52f9a703c9bf2d9"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 16 - Chain-Proxy",
-      "server": "188.225.56.100",
-      "server_port": 443,
-      "uuid": "b432a23a-acff-425c-bf69-70480cd6ed09",
-      "tls": {
-        "enabled": true,
-        "server_name": "e2.cdnwh.icu",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/segment/3078a41dd7eb/",
-        "headers": {
-          "Host": "e2.cdnwh.icu"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 17 - Chain-Proxy",
       "server": "85.234.79.18",
       "server_port": 443,
       "uuid": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
@@ -246,7 +220,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 18 - Chain-Proxy",
+      "tag": "🇵🇱 波兰 (Poland) 17 - Chain-Proxy",
       "server": "82.118.22.161",
       "server_port": 443,
       "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
@@ -286,8 +260,7 @@
         "🇵🇱 波兰 (Poland) 14 - Chain-Proxy",
         "🇵🇱 波兰 (Poland) 15 - Chain-Proxy",
         "🇵🇱 波兰 (Poland) 16 - Chain-Proxy",
-        "🇵🇱 波兰 (Poland) 17 - Chain-Proxy",
-        "🇵🇱 波兰 (Poland) 18 - Chain-Proxy"
+        "🇵🇱 波兰 (Poland) 17 - Chain-Proxy"
       ]
     },
     {
@@ -310,8 +283,7 @@
         "🇵🇱 波兰 (Poland) 14 - Chain-Proxy",
         "🇵🇱 波兰 (Poland) 15 - Chain-Proxy",
         "🇵🇱 波兰 (Poland) 16 - Chain-Proxy",
-        "🇵🇱 波兰 (Poland) 17 - Chain-Proxy",
-        "🇵🇱 波兰 (Poland) 18 - Chain-Proxy"
+        "🇵🇱 波兰 (Poland) 17 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -51,24 +51,8 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇦🇺 澳大利亚 (Australia) 04 - Chain-Proxy",
-      "server": "159.13.55.48",
-      "server_port": 20000,
-      "password": "b42d90fa667942aebc734d60",
-      "tls": {
-        "enabled": true,
-        "server_name": "hy2-au2.whuiy.xyz",
-        "insecure": false
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "b42d90fa667942aebc734d60"
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇦🇺 澳大利亚 (Australia) 05 - Chain-Proxy",
+      "tag": "🇦🇺 澳大利亚 (Australia) 04 - Chain-Proxy",
       "server": "46.250.246.11",
       "server_port": 8443,
       "uuid": "591e7de6-f2dd-4ff9-ae21-8e00d5affa2a",
@@ -97,8 +81,7 @@
         "🇦🇺 澳大利亚 (Australia) 01 - Chain-Proxy",
         "🇦🇺 澳大利亚 (Australia) 02 - Chain-Proxy",
         "🇦🇺 澳大利亚 (Australia) 03 - Chain-Proxy",
-        "🇦🇺 澳大利亚 (Australia) 04 - Chain-Proxy",
-        "🇦🇺 澳大利亚 (Australia) 05 - Chain-Proxy"
+        "🇦🇺 澳大利亚 (Australia) 04 - Chain-Proxy"
       ]
     },
     {
@@ -108,8 +91,7 @@
         "🇦🇺 澳大利亚 (Australia) 01 - Chain-Proxy",
         "🇦🇺 澳大利亚 (Australia) 02 - Chain-Proxy",
         "🇦🇺 澳大利亚 (Australia) 03 - Chain-Proxy",
-        "🇦🇺 澳大利亚 (Australia) 04 - Chain-Proxy",
-        "🇦🇺 澳大利亚 (Australia) 05 - Chain-Proxy"
+        "🇦🇺 澳大利亚 (Australia) 04 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
