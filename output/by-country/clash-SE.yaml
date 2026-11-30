@@ -5,17 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - Chain-Proxy
-  server: 5.178.109.174
-  port: 14430
+  server: 138.199.55.243
+  port: 19999
   udp: true
-  type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02 - Chain-Proxy
+  server: 62.93.166.184
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 03 - Chain-Proxy
+  server: 138.199.55.230
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 04 - Chain-Proxy
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -28,44 +46,20 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 03 - Chain-Proxy
-  server: 213.165.32.210
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: 6345ee32-7b62-4584-902d-07cfe588a02e
-  sni: se-213-165-32-210.sslip.io
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 04 - Chain-Proxy
-  server: 138.199.55.243
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 05 - Chain-Proxy
-  server: 138.199.55.230
-  port: 1270
+  server: game2.stich.my
+  port: 8444
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 7961285d-ede4-4548-841f-65cb7ed37bf9
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw
+    short-id: eab3935b74dd7756
+  servername: game2.stich.my
+  client-fingerprint: qq
 - name: 🇸🇪 瑞典 (Sweden) 06 - Chain-Proxy
-  server: leviko-se3307.shopingggg.ir
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy
   server: ws.dhafhdtjdti.site
   port: 2053
   udp: true
@@ -74,10 +68,20 @@ proxies:
   tls: true
   servername: ws.dhafhdtjdti.site
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
+- name: 🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy
+  server: 5.178.109.174
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 5.178.109.174
 proxy-groups:
 - name: PROXIES
   type: select

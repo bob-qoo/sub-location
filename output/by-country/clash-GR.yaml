@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇷 希腊 (Greece) 01 - Chain-Proxy
-  server: leviko-gr9245.shopingggg.ir
+  server: 85.90.197.220
   port: 443
   udp: true
   type: vless
@@ -16,7 +16,7 @@ proxies:
     public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
     short-id: 94acb54627612d43
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇬🇷 希腊 (Greece) 02 - Chain-Proxy
   server: 85.90.197.220
   port: 443
@@ -30,6 +30,32 @@ proxies:
     short-id: 94acb54627612d43
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇬🇷 希腊 (Greece) 03 - Chain-Proxy
+  server: 85.90.197.220
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
+    short-id: 94acb54627612d43
+  servername: www.cloudflare.com
+  client-fingerprint: safari
+- name: 🇬🇷 希腊 (Greece) 04 - Chain-Proxy
+  server: 85.90.197.220
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
+    short-id: 94acb54627612d43
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +63,8 @@ proxy-groups:
   - AUTO
   - 🇬🇷 希腊 (Greece) 01 - Chain-Proxy
   - 🇬🇷 希腊 (Greece) 02 - Chain-Proxy
+  - 🇬🇷 希腊 (Greece) 03 - Chain-Proxy
+  - 🇬🇷 希腊 (Greece) 04 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +72,7 @@ proxy-groups:
   proxies:
   - 🇬🇷 希腊 (Greece) 01 - Chain-Proxy
   - 🇬🇷 希腊 (Greece) 02 - Chain-Proxy
+  - 🇬🇷 希腊 (Greece) 03 - Chain-Proxy
+  - 🇬🇷 希腊 (Greece) 04 - Chain-Proxy
 rules:
 - MATCH,PROXIES
