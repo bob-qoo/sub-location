@@ -18,6 +18,18 @@ proxies:
   servername: frames.larchstatic.com
   client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
+  server: 82.202.182.32
+  port: 5269
+  udp: true
+  type: vless
+  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  tls: true
+  reality-opts:
+    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
+    short-id: 4b198dc3bfffb7af
+  servername: max.ru
+  client-fingerprint: edge
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
   server: 82.202.182.12
   port: 5269
   udp: true
@@ -29,18 +41,6 @@ proxies:
     short-id: 9473acb8aaf08627
   servername: max.ru
   client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
-  server: 82.202.182.32
-  port: 5269
-  udp: true
-  type: vless
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-  tls: true
-  reality-opts:
-    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
-    short-id: 4b198dc3bfffb7af
-  servername: max.ru
-  client-fingerprint: ios
 - name: 🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy
   server: 94.249.225.71
   port: 443
@@ -49,21 +49,6 @@ proxies:
   password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
   sni: nl2.nuvoryxdata.com
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 05 - Chain-Proxy
-  server: 172.67.168.139
-  port: 443
-  udp: true
-  type: vless
-  uuid: 50414e45-4c5f-5a45-5553-647c99716a54
-  tls: true
-  servername: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/647c99716a54/loc-0
-    headers:
-      Host: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,7 +58,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy
-  - 🇪🇪 爱沙尼亚 (Estonia) 05 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -83,6 +67,5 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy
-  - 🇪🇪 爱沙尼亚 (Estonia) 05 - Chain-Proxy
 rules:
 - MATCH,PROXIES

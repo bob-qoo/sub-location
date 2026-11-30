@@ -25,8 +25,22 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 03 - Chain-Proxy",
+      "server": "5.178.109.174",
+      "server_port": 14430,
+      "uuid": "80de563a-cac8-40ea-8cb0-4cb082dd92f9",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "5.178.109.174"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 04 - Chain-Proxy",
       "server": "138.199.55.230",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -39,18 +53,14 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 04 - Chain-Proxy",
-      "server": "138.124.86.230",
+      "tag": "🇸🇪 瑞典 (Sweden) 05 - Chain-Proxy",
+      "server": "leviko-se4581.shopingggg.ir",
       "server_port": 48115,
       "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
       "tls": {
         "enabled": true,
         "server_name": "138-124-86-230.sslip.io",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
@@ -59,7 +69,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 05 - Chain-Proxy",
+      "tag": "🇸🇪 瑞典 (Sweden) 06 - Chain-Proxy",
       "server": "game2.stich.my",
       "server_port": 8444,
       "uuid": "7961285d-ede4-4548-841f-65cb7ed37bf9",
@@ -80,31 +90,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 06 - Chain-Proxy",
+      "tag": "🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy",
       "server": "ws.dhafhdtjdti.site",
       "server_port": 2053,
       "uuid": "9f749472-c636-4c5a-af51-7f8feefaac81",
       "tls": {
         "enabled": true,
         "server_name": "ws.dhafhdtjdti.site",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
-        "type": "ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy",
-      "server": "5.178.109.174",
-      "server_port": 14430,
-      "uuid": "80de563a-cac8-40ea-8cb0-4cb082dd92f9",
-      "transport": {
         "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "5.178.109.174"
-        }
+        "path": "/"
       }
     },
     {

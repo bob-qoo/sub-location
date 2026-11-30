@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - Chain-Proxy
-  server: 151.241.19.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 02 - Chain-Proxy
   server: 151.241.19.29
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 02 - Chain-Proxy
+  server: 151.241.19.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 03 - Chain-Proxy
-  server: 84.235.244.108
+  server: uae.unixzone.us
   port: 22573
   udp: true
   type: vless
@@ -27,8 +27,32 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- name: 🇦🇪 阿联酋 (UAE) 04 - Chain-Proxy
+  server: 95.174.68.188
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  ws-opts:
+    path: /vless
     headers:
-      Host: uae.unixzone.us
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 05 - Chain-Proxy
+  server: 135.126.21.212
+  port: 38812
+  udp: true
+  type: vless
+  uuid: 8a6a0bfe-d565-4308-8129-b691417a9e32
+  tls: true
+  reality-opts:
+    public-key: OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk
+    short-id: caf16a472b63e11b
+  servername: ae.jetstoreapp.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 8b42df25bd3a
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +61,8 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - Chain-Proxy
   - 🇦🇪 阿联酋 (UAE) 02 - Chain-Proxy
   - 🇦🇪 阿联酋 (UAE) 03 - Chain-Proxy
+  - 🇦🇪 阿联酋 (UAE) 04 - Chain-Proxy
+  - 🇦🇪 阿联酋 (UAE) 05 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,5 +71,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - Chain-Proxy
   - 🇦🇪 阿联酋 (UAE) 02 - Chain-Proxy
   - 🇦🇪 阿联酋 (UAE) 03 - Chain-Proxy
+  - 🇦🇪 阿联酋 (UAE) 04 - Chain-Proxy
+  - 🇦🇪 阿联酋 (UAE) 05 - Chain-Proxy
 rules:
 - MATCH,PROXIES

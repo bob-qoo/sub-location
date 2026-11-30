@@ -24,18 +24,12 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy",
-      "server": "194.26.229.207",
-      "server_port": 4100,
-      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
-      "transport": {
-        "type": "ws",
-        "path": "/v1",
-        "headers": {
-          "Host": "live.ok.ru"
-        }
-      }
+      "server": "185.22.152.168",
+      "server_port": 18443,
+      "method": "aes-256-gcm",
+      "password": "NTiHBg64fsY8u8DbGrtypD9gPGSL386p"
     },
     {
       "type": "vless",
@@ -52,20 +46,45 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
-      "server": "103.88.243.142",
-      "server_port": 11592,
-      "password": "41edb44c8e",
-      "tls": {
-        "enabled": true,
-        "server_name": "srv-17e124.21freedom.net",
-        "insecure": true
+      "server": "194.26.229.207",
+      "server_port": 4100,
+      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
+      "transport": {
+        "type": "ws",
+        "path": "/v1",
+        "headers": {
+          "Host": "live.ok.ru"
+        }
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy",
+      "server": "leviko-ru0640.shopingggg.ir",
+      "server_port": 443,
+      "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+      "tls": {
+        "enabled": true,
+        "server_name": "vps3.nemnogogo.com",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
       "server": "168.113.141.142",
       "server_port": 443,
       "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
@@ -75,7 +94,7 @@
         "server_name": "frames.larchstatic.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -86,7 +105,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
       "server": "201.34.129.176",
       "server_port": 8443,
       "uuid": "e5a80650-1c87-42c8-b10b-688475d05b84",
@@ -105,8 +124,20 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
+      "tag": "🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy",
       "server": "201.34.129.176",
       "server_port": 443,
       "uuid": "e5a80650-1c87-42c8-b10b-688475d05b84",
@@ -126,27 +157,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy",
-      "server": "201.24.116.192",
-      "server_port": 443,
-      "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
-      "tls": {
-        "enabled": true,
-        "server_name": "vps3.nemnogogo.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "mobile.api.Event"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy",
+      "tag": "🇷🇺 俄罗斯 (Russia) 11 - Chain-Proxy",
       "server": "xsru1.ddnsfree.com",
       "server_port": 443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -166,7 +177,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 11 - Chain-Proxy",
+      "tag": "🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy",
       "server": "83.141.70.167",
       "server_port": 443,
       "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
@@ -187,7 +198,86 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy",
+      "tag": "🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy",
+      "server": "194.156.117.6",
+      "server_port": 443,
+      "uuid": "5c22376c-beb2-441d-a5b6-cc91e996af49",
+      "tls": {
+        "enabled": true,
+        "server_name": "v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy",
+      "server": "194.156.117.6",
+      "server_port": 443,
+      "uuid": "5c22376c-beb2-441d-a5b6-cc91e996af49",
+      "tls": {
+        "enabled": true,
+        "server_name": "v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 15 - Chain-Proxy",
+      "server": "194.156.117.6",
+      "server_port": 443,
+      "uuid": "5c22376c-beb2-441d-a5b6-cc91e996af49",
+      "tls": {
+        "enabled": true,
+        "server_name": "v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 16 - Chain-Proxy",
+      "server": "194.156.117.6",
+      "server_port": 443,
+      "uuid": "5c22376c-beb2-441d-a5b6-cc91e996af49",
+      "tls": {
+        "enabled": true,
+        "server_name": "v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 17 - Chain-Proxy",
       "server": "45.80.69.225",
       "server_port": 443,
       "uuid": "3710fcb0-c186-48dc-a75f-08b39a50579a",
@@ -197,7 +287,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
         }
       },
       "transport": {
@@ -207,16 +297,16 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy",
-      "server": "185.22.152.168",
-      "server_port": 18443,
-      "method": "aes-256-gcm",
-      "password": "NTiHBg64fsY8u8DbGrtypD9gPGSL386p"
+      "tag": "🇷🇺 俄罗斯 (Russia) 18 - Chain-Proxy",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy",
-      "server": "15b171g.nl7.h1clayd.click",
+      "tag": "🇷🇺 俄罗斯 (Russia) 19 - Chain-Proxy",
+      "server": "194.238.79.86",
       "server_port": 443,
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
@@ -224,7 +314,7 @@
         "server_name": "15b171g.nl7.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -239,7 +329,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 15 - Chain-Proxy",
+      "tag": "🇷🇺 俄罗斯 (Russia) 20 - Chain-Proxy",
       "server": "72.56.4.84",
       "server_port": 443,
       "uuid": "Fluffy_VPN-zKZUa4Ie",
@@ -277,7 +367,12 @@
         "🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy",
-        "🇷🇺 俄罗斯 (Russia) 15 - Chain-Proxy"
+        "🇷🇺 俄罗斯 (Russia) 15 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 16 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 17 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 18 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 19 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 20 - Chain-Proxy"
       ]
     },
     {
@@ -298,7 +393,12 @@
         "🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy",
-        "🇷🇺 俄罗斯 (Russia) 15 - Chain-Proxy"
+        "🇷🇺 俄罗斯 (Russia) 15 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 16 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 17 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 18 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 19 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 20 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
