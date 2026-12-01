@@ -5,37 +5,47 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - Chain-Proxy
-  server: 85.237.207.221
+  server: 103.115.109.49
   port: 443
   udp: true
-  type: vless
-  uuid: b59bcb5b-5150-4c6b-9227-681886197014
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lJz7AGWUC-ZTEIJaU5y1GRrROWJ9J_VzQRyrYPmOygs
-    short-id: fd2fa5e06670120b
-  servername: dl.google.com
-  client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy
-  server: 69.8.139.88
-  port: 32443
-  udp: true
   type: hysteria2
-  password: 528960151dfb61782dc3b2181dbf572340df6fd233c2a143
-  sni: tw.cyh777.top
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: 88cf97ba4f9d4f05f51eda4b551424c7
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - Chain-Proxy
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'https:'
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy
   server: 160.187.100.109
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 'off'
+  sni: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - Chain-Proxy
+  server: dog-tw.kunlun01dns.com
+  port: 21036
+  udp: true
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - Chain-Proxy
+  server: 156.245.236.104
+  port: 59317
+  udp: true
+  type: vless
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  network: ws
+  ws-opts:
+    path: /adac6223
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - Chain-Proxy
+  server: dog-tw.kunlun01dns.com
+  port: 21037
+  udp: true
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - Chain-Proxy
   server: 116.213.43.43
   port: 11102
   udp: true
@@ -57,6 +67,8 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 03 - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 04 - Chain-Proxy
+  - 🇹🇼 中国台湾 (Taiwan) 05 - Chain-Proxy
+  - 🇹🇼 中国台湾 (Taiwan) 06 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -66,5 +78,7 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 03 - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 04 - Chain-Proxy
+  - 🇹🇼 中国台湾 (Taiwan) 05 - Chain-Proxy
+  - 🇹🇼 中国台湾 (Taiwan) 06 - Chain-Proxy
 rules:
 - MATCH,PROXIES

@@ -5,55 +5,104 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - Chain-Proxy
-  server: 210.0.244.192
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - Chain-Proxy
+  server: 31.57.108.24
+  port: 154
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - Chain-Proxy
+  server: 8c09515a-tk7400-tlvq5w-1jcwu.pccw3.hyhuawei.com
   port: 443
   udp: true
-  type: vless
-  uuid: bce79198-02ad-498a-82a1-cbf913a70bf3
-  tls: true
-  reality-opts:
-    public-key: GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw
-    short-id: d9f3337cac6cfb
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - Chain-Proxy
-  server: 202.146.222.174
+  type: tuic
+  uuid: f93486ce-cc84-11ed-9e98-f23c913c8d2b
+  password: f93486ce-cc84-11ed-9e98-f23c913c8d2b
+  sni: 8c09515a-tk7400-tlvq5w-1jcwu.pccw3.hyhuawei.com
+  skip-cert-verify: false
+  congestion-controller: bbr
+  udp-relay-mode: native
+  alpn:
+  - h3
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - Chain-Proxy
+  server: 23.141.172.229
+  port: 50541
+  udp: true
+  type: hysteria2
+  password: ePPsH1bMFD
+  sni: is1-ssl.mzstatic.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - Chain-Proxy
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: 127.0.0.1
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - Chain-Proxy
+  server: 31.57.248.176
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: b0917015b656b3dd2286b5633af0c5c1
+  sni: 31.57.248.176
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - Chain-Proxy
+  server: ef9e35ce-tpneo0-tzxeoy-hns7.hk3.hyhuawei.com
   port: 443
   udp: true
   type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2foneclickvpnkeys
+  password: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
+  sni: ef9e35ce-tpneo0-tzxeoy-hns7.hk3.hyhuawei.com
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - Chain-Proxy
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - Chain-Proxy
+  server: 8.217.1.203
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - Chain-Proxy
+  server: 0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 460749c2-bcef-11ee-89fc-f23c913c8d2b
+  sni: 0506ecc8-tpneo0-tubliy-1la7v.nw4.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - Chain-Proxy
   server: 202.146.222.89
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.89
+  sni: https%3a%2f%2ft.me%2fclashv8
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - Chain-Proxy
-  server: 116.213.43.43
-  port: 11103
-  udp: true
-  type: vless
-  uuid: bb836d81-d0c5-4f01-a584-806cdf65e36a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 5NNdXPMTBLP-xeDKFwcG-j6u-c4DhXIfnlHMqMJZ4n4
-    short-id: 9564e1a7a1cf8b3a
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - Chain-Proxy
-  server: 202.146.222.29
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - Chain-Proxy
+  server: 202.146.222.174
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: "https://t.me/wangcai2ð\x9F\x87ð\x9F\x87"
+  sni: 'off'
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - Chain-Proxy
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - Chain-Proxy
   server: vpn-hk-004.fastervpn.world
   port: 443
   udp: true
@@ -61,23 +110,66 @@ proxies:
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - Chain-Proxy
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - Chain-Proxy
+  server: 154.40.61.186
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  tls: true
+  servername: senflarelink-node-wj1gsa.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /flow=fp=chrome
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - Chain-Proxy
+  server: 91.199.84.134
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - Chain-Proxy
+  server: 185.206.171.66
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  tls: true
+  servername: senflarelink-node-7uv.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: senflarelink-node-7uv.pages.dev
+- name: 🇭🇰 中国香港 (Hong Kong) 16 - Chain-Proxy
   server: 27.124.5.86
   port: 8388
   udp: true
   type: ss
   cipher: 2022-blake3-aes-256-gcm
   password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - Chain-Proxy
-  server: 5641sdds.df6h451rh.xin
-  port: 443
+- name: 🇭🇰 中国香港 (Hong Kong) 17 - Chain-Proxy
+  server: free.fugui.lol
+  port: 54075
   udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - Chain-Proxy
-  server: 37.221.76.117
+  type: vless
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  servername: swdist.apple.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 18 - Chain-Proxy
+  server: 185.71.216.177
   port: 2091
   udp: true
   type: vless
@@ -88,14 +180,20 @@ proxies:
     public-key: 1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k
     short-id: 08a4b1f473932632
   servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - Chain-Proxy
-  server: 213.176.92.148
-  port: 40647
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 19 - Chain-Proxy
+  server: 185.71.216.94
+  port: 2091
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  type: vless
+  uuid: c4d6567e-c46e-410f-95ab-ac3a61e030f3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k
+    short-id: 08a4b1f473932632
+  servername: www.apple.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -111,6 +209,15 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 08 - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 09 - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 10 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 11 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 12 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 13 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 14 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 15 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 16 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 17 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 18 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 19 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -126,5 +233,14 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 08 - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 09 - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 10 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 11 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 12 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 13 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 14 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 15 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 16 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 17 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 18 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 19 - Chain-Proxy
 rules:
 - MATCH,PROXIES

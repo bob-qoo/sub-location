@@ -6,24 +6,165 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
-      "server": "107.181.155.27",
+      "server": "tr.subscriptionservice.ir",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
       "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
+      "server": "tr1-bp4.wcloud.su",
+      "server_port": 3388,
+      "uuid": "6f1ac2ee-4382-4869-9049-1a07e3bdc3dd",
+      "tls": {
+        "enabled": true,
+        "server_name": "tr1-bp4.wcloud.su",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
+      "server": "tr1.pedramhost.ir",
+      "server_port": 57367,
+      "uuid": "f3a4b1fe-3090-4c79-af4c-e6712ab1f83f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DN5-6pEo8XE3S7MzxzNFVCPPRk87KirDt8yUybpdmWE",
+          "short_id": "9fddc2f52909d4d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+      "server": "89.144.10.83",
+      "server_port": 443,
+      "uuid": "8c8e8079-ccf9-47da-9bac-c3f11dda89d7",
+      "tls": {
+        "enabled": true,
+        "server_name": "clearprime.comparecarprices.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/media/ws/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
+      "server": "37.221.76.117",
+      "server_port": 2092,
+      "uuid": "ca21222b-caf1-4418-b404-345ea713daa4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI",
+          "short_id": "716b7eba38125f3a"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy",
+      "server": "37.221.76.117",
+      "server_port": 2088,
+      "uuid": "74821d64-581c-4461-b92d-d61827ab7452",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo",
+          "short_id": "66d62ef550107695"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 07 - Chain-Proxy",
+      "server": "104.21.75.4",
+      "server_port": 443,
+      "uuid": "50414e45-4c5f-5a45-5553-3491f38fc8f6",
+      "tls": {
+        "enabled": true,
+        "server_name": "rezblheru5ds.8cznx9eeukls.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/PANEL_ZEUS/3491f38fc8f6/loc-0",
+        "headers": {
+          "Host": "rezblheru5ds.8cznx9eeukls.workers.dev"
+        }
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy"
+        "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 07 - Chain-Proxy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy"
+        "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 07 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

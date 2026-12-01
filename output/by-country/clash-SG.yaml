@@ -5,91 +5,134 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - Chain-Proxy
-  server: 57.129.130.10
+  server: 103.232.94.154
+  port: 443
+  udp: true
+  type: vless
+  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  tls: true
+  servername: wallweb8.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb8.pages.dev
+- name: 🇸🇬 新加坡 (Singapore) 02 - Chain-Proxy
+  server: 57.129.130.34
   port: 52014
   udp: true
   type: vless
-  uuid: bca740c6-6704-48ba-99da-7d7a31768d73
+  uuid: 94711300-6fa3-489e-b54e-7135e95027d1
   tls: true
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /@Marisa_kristi
     headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 02 - Chain-Proxy
-  server: 68.183.227.236
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
 - name: 🇸🇬 新加坡 (Singapore) 03 - Chain-Proxy
-  server: 128.199.172.224
-  port: 8080
+  server: 57.129.130.34
+  port: 52014
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  type: vless
+  uuid: d0f925f1-4d4f-4d1f-86aa-a68940c0913f
+  tls: true
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
 - name: 🇸🇬 新加坡 (Singapore) 04 - Chain-Proxy
-  server: 128.1.186.132
+  server: 104.21.70.21
   port: 8080
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  type: vless
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  network: ws
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
 - name: 🇸🇬 新加坡 (Singapore) 05 - Chain-Proxy
-  server: 149.88.107.47
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 06 - Chain-Proxy
-  server: 68.183.235.240
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 07 - Chain-Proxy
-  server: 149.88.106.74
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 08 - Chain-Proxy
-  server: 68.183.227.4
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 09 - Chain-Proxy
-  server: 149.88.106.73
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 10 - Chain-Proxy
   server: 149.88.107.74
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 11 - Chain-Proxy
-  server: 68.183.227.45
+- name: 🇸🇬 新加坡 (Singapore) 06 - Chain-Proxy
+  server: 149.88.106.74
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 07 - Chain-Proxy
+  server: 128.1.186.132
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 08 - Chain-Proxy
+  server: 213.21.232.29
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1c0250ec-2dbc-40be-bd18-90b5e812ceaa
+  tls: true
+  servername: pg.fm6dw.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: pg.fm6dw.dpdns.org
+- name: 🇸🇬 新加坡 (Singapore) 09 - Chain-Proxy
+  server: 178.105.133.160
+  port: 4443
+  udp: true
+  type: vless
+  uuid: 298f220e-4cb6-4c13-8f20-c3b338bd923a
+  tls: true
+  servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 10 - Chain-Proxy
+  server: 149.88.106.73
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 11 - Chain-Proxy
+  server: 149.88.107.47
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 12 - Chain-Proxy
+  server: 129.150.59.74
+  port: 14384
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+- name: 🇸🇬 新加坡 (Singapore) 13 - Chain-Proxy
   server: 149.88.23.202
   port: 18000
   udp: true
@@ -97,35 +140,130 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
-- name: 🇸🇬 新加坡 (Singapore) 13 - Chain-Proxy
-  server: ww11.levikogjgfdd.ir
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
 - name: 🇸🇬 新加坡 (Singapore) 14 - Chain-Proxy
-  server: 128.1.186.73
+  server: 128.199.172.224
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 15 - Chain-Proxy
-  server: 140.245.113.33
+  server: 149.88.23.207
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 16 - Chain-Proxy
+  server: 91.184.248.36
   port: 443
   udp: true
   type: vless
-  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  uuid: 1c0250ec-2dbc-40be-bd18-90b5e812ceaa
+  tls: true
+  servername: pg.fm6dw.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: pg.fm6dw.dpdns.org
+- name: 🇸🇬 新加坡 (Singapore) 17 - Chain-Proxy
+  server: 85.206.161.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  tls: true
+  servername: wallweb8.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb8.pages.dev
+- name: 🇸🇬 新加坡 (Singapore) 18 - Chain-Proxy
+  server: 31.56.227.253
+  port: 443
+  udp: true
+  type: vless
+  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  tls: true
+  servername: wallweb8.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: wallweb8.pages.dev
+- name: 🇸🇬 新加坡 (Singapore) 19 - Chain-Proxy
+  server: 154.31.112.237
+  port: 26418
+  udp: true
+  type: vless
+  uuid: 6e2d24ab-a0c7-4913-88f3-34d4ef83adc2
+  tls: true
+  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 20 - Chain-Proxy
+  server: 203.137.165.164
+  port: 57554
+  udp: true
+  type: vless
+  uuid: 0985e268-5c1c-4141-9d96-139f8046c47c
+  tls: true
+  servername: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 21 - Chain-Proxy
+  server: 203.27.107.67
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
-    short-id: c940a3b6d60b8611
-  servername: learn.microsoft.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 16 - Chain-Proxy
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 22 - Chain-Proxy
+  server: 68.183.227.45
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 23 - Chain-Proxy
+  server: 149.88.106.72
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇬 新加坡 (Singapore) 24 - Chain-Proxy
   server: 47.84.226.221
   port: 443
   udp: true
@@ -138,25 +276,36 @@ proxies:
     short-id: e1c483f9d4437d42
   servername: www.samsung.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 17 - Chain-Proxy
-  server: 8.222.172.146
-  port: 54327
+- name: 🇸🇬 新加坡 (Singapore) 25 - Chain-Proxy
+  server: b92c4c9e-tpneo0-tphvvu-gacy.sg7.hyhuawei.com
+  port: 443
   udp: true
-  type: vmess
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /pages
-- name: 🇸🇬 新加坡 (Singapore) 18 - Chain-Proxy
-  server: 68.183.235.122
-  port: 8080
+  type: hysteria2
+  password: 20f87b02-0eaa-11eb-8684-f23c913c8d2b
+  sni: b92c4c9e-tpneo0-tphvvu-gacy.sg7.hyhuawei.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 26 - Chain-Proxy
+  server: 134.185.81.5
+  port: 47881
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 19 - Chain-Proxy
+  type: vless
+  uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6XmXX1QXGodmtqU37Zx9CDHnCnPtonRdq8ieLmt__g4
+    short-id: 38d72071
+  servername: www.tesla.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 27 - Chain-Proxy
+  server: 86.38.247.109
+  port: 2087
+  udp: true
+  type: trojan
+  password: sshs8_6481354771
+  sni: ul-singapore1.09vpn.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 28 - Chain-Proxy
   server: 149.88.107.51
   port: 1270
   udp: true
@@ -167,33 +316,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 20 - Chain-Proxy
-  server: 138.2.73.238
-  port: 50160
+- name: 🇸🇬 新加坡 (Singapore) 29 - Chain-Proxy
+  server: 128.1.186.73
+  port: 8080
   udp: true
-  type: hysteria2
-  password: f87376e17da040ed04c9665ce8972930
-  sni: 138.2.73.238
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 21 - Chain-Proxy
-  server: 86.38.247.109
-  port: 2087
-  udp: true
-  type: trojan
-  password: sshs8_6481354771
-  sni: ul-singapore1.09vpn.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 22 - Chain-Proxy
-  server: highspeed.sahanwickramasinghe.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 633abdfb-ccea-4e59-a062-fc8698512467
-  tls: true
-  servername: www.googleapis.cn
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 23 - Chain-Proxy
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 30 - Chain-Proxy
   server: 206.206.78.36
   port: 443
   udp: true
@@ -206,7 +336,76 @@ proxies:
     short-id: 133a3f10a1581047
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 24 - Chain-Proxy
+- name: 🇸🇬 新加坡 (Singapore) 31 - Chain-Proxy
+  server: 8.222.172.146
+  port: 54327
+  udp: true
+  type: vmess
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /pages
+    headers:
+      Host: 8.222.172.146
+- name: 🇸🇬 新加坡 (Singapore) 32 - Chain-Proxy
+  server: 138.2.73.238
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 33 - Chain-Proxy
+  server: nsg1.anyco.vip
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 3811b24a-e41a-46ee-b477-a98209be07b1
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: nsg1.anyco.vip
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 34 - Chain-Proxy
+  server: 104.17.3.81
+  port: 80
+  udp: true
+  type: vless
+  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg-vless-ws.bypass.id
+- name: 🇸🇬 新加坡 (Singapore) 35 - Chain-Proxy
+  server: 140.245.113.33
+  port: 443
+  udp: true
+  type: vless
+  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
+    short-id: c940a3b6d60b8611
+  servername: learn.microsoft.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 36 - Chain-Proxy
+  server: 5.34.177.164
+  port: 443
+  udp: true
+  type: vless
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA
+    short-id: b2efed6d157e7bb0
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 37 - Chain-Proxy
   server: 172.104.186.205
   port: 443
   udp: true
@@ -223,7 +422,24 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 25 - Chain-Proxy
+- name: 🇸🇬 新加坡 (Singapore) 38 - Chain-Proxy
+  server: 172.104.48.162
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
+  tls: true
+  reality-opts:
+    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
+    short-id: 9360f0d0
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇸🇬 新加坡 (Singapore) 39 - Chain-Proxy
   server: 172.104.48.194
   port: 443
   udp: true
@@ -240,7 +456,18 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 26 - Chain-Proxy
+- name: 🇸🇬 新加坡 (Singapore) 40 - Chain-Proxy
+  server: support.zoom.us
+  port: 80
+  udp: true
+  type: vless
+  uuid: 5b551a75-d320-4233-88f8-c46dc496eecc
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: highspeed.sahanwickramasinghe.com
+- name: 🇸🇬 新加坡 (Singapore) 41 - Chain-Proxy
   server: 139.162.27.96
   port: 2096
   udp: true
@@ -255,24 +482,7 @@ proxies:
     path: /free-server.techsonic.dev
     headers:
       Host: free-server.techsonic.dev
-- name: 🇸🇬 新加坡 (Singapore) 27 - Chain-Proxy
-  server: 172.104.186.185
-  port: 443
-  udp: true
-  type: vless
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  tls: true
-  reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: b29516da
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 28 - Chain-Proxy
+- name: 🇸🇬 新加坡 (Singapore) 42 - Chain-Proxy
   server: 139.162.20.241
   port: 443
   udp: true
@@ -287,33 +497,84 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: 🇸🇬 新加坡 (Singapore) 29 - Chain-Proxy
-  server: 142.91.101.39
-  port: 627
+- name: 🇸🇬 新加坡 (Singapore) 43 - Chain-Proxy
+  server: highspeed.sahanwickramasinghe.com
+  port: 443
   udp: true
   type: vless
-  uuid: f077e9ba-5aa5-4b54-814e-4fbf87df4484
+  uuid: 633abdfb-ccea-4e59-a062-fc8698512467
   tls: true
-  servername: jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev
+  servername: aka.ms
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 44 - Chain-Proxy
+  server: 72.56.237.107
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1c0250ec-2dbc-40be-bd18-90b5e812ceaa
+  tls: true
+  servername: pg.fm6dw.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: pg.fm6dw.dpdns.org
+- name: 🇸🇬 新加坡 (Singapore) 45 - Chain-Proxy
+  server: 146.235.18.14
+  port: 47776
+  udp: true
+  type: vless
+  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
+    short-id: d819a4be9016
+  servername: yahoo.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 46 - Chain-Proxy
+  server: 43.134.187.97
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  tls: true
+  servername: senflarelink-node-2ott2x.pages.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /@Marisa_kristi
+    path: /flow=
     headers:
-      Host: jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 30 - Chain-Proxy
-  server: 104.21.44.113
-  port: 443
+      Host: senflarelink-node-2ott2x.pages.dev
+- name: 🇸🇬 新加坡 (Singapore) 47 - Chain-Proxy
+  server: 147.93.173.45
+  port: 10444
   udp: true
-  type: trojan
-  password: 963A4918-A630-29DA-A873-093CDF8AD784
-  sni: lingering-fire-1fe9.vpnetwork3567.workers.dev
-  skip-cert-verify: false
+  type: vless
+  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+  servername: video.yandex.ru
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 48 - Chain-Proxy
+  server: 170.114.45.6
+  port: 80
+  udp: true
+  type: vless
+  uuid: 9ce32242-557a-4d18-864d-c9c385b3dfa4
   network: ws
   ws-opts:
     path: /
-- name: 🇸🇬 新加坡 (Singapore) 31 - Chain-Proxy
+    headers:
+      Host: matrix.learnpodedu.com
+- name: 🇸🇬 新加坡 (Singapore) 49 - Chain-Proxy
   server: sg-vm.5577472.xyz
   port: 443
   udp: true
@@ -329,45 +590,129 @@ proxies:
     path: /vmess-argo
     headers:
       Host: sg-vm.5577472.xyz
-- name: 🇸🇬 新加坡 (Singapore) 32 - Chain-Proxy
-  server: 188.114.99.137
-  port: 80
+- name: 🇸🇬 新加坡 (Singapore) 50 - Chain-Proxy
+  server: 172.105.241.119
+  port: 1916
   udp: true
   type: vless
-  uuid: 9ce32242-557a-4d18-864d-c9c385b3dfa4
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.learnpodedu.com
-- name: 🇸🇬 新加坡 (Singapore) 33 - Chain-Proxy
-  server: 147.93.173.45
-  port: 10444
-  udp: true
-  type: vless
-  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
-  flow: xtls-rprx-vision
+  uuid: 5745cc58-9352-4d71-96ab-e768fa1ef514
   tls: true
-  reality-opts:
-    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
-    short-id: 8debcf36f1cc69ff
-  servername: video.yandex.ru
-  client-fingerprint: safari
-- name: 🇸🇬 新加坡 (Singapore) 34 - Chain-Proxy
-  server: 185.220.68.226
-  port: 20205
-  udp: true
-  type: vless
-  uuid: 282733b7-3cd4-4fa3-b6bd-beff60052f31
-  tls: true
-  servername: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /@Marisa_kristi
     headers:
-      Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 51 - Chain-Proxy
+  server: 141.193.213.20
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇸🇬 新加坡 (Singapore) 52 - Chain-Proxy
+  server: vl-x2.qz10086.top
+  port: 37998
+  udp: true
+  type: vless
+  uuid: d235ad20-8f30-441e-871e-ee2695e4c430
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: j7lihAdLvNKWg67WMGQsRSM8WFbaUK5dAi7D2R7iXHM
+    short-id: d5a01375
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 53 - Chain-Proxy
+  server: 185.71.216.94
+  port: 2089
+  udp: true
+  type: vless
+  uuid: e1eaef08-e4ff-4843-9926-c0c84a034bad
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34
+    short-id: deccc6fac1ddb0ff
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 54 - Chain-Proxy
+  server: 13.233.174.246
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1c0250ec-2dbc-40be-bd18-90b5e812ceaa
+  tls: true
+  servername: pg.fm6dw.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: pg.fm6dw.dpdns.org
+- name: 🇸🇬 新加坡 (Singapore) 55 - Chain-Proxy
+  server: 104.17.70.206
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 1acec266-04ee-4769-b96b-402358531dcb
+  tls: true
+  servername: highspeed.sahanwickramasinghe.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: highspeed.sahanwickramasinghe.com
+- name: 🇸🇬 新加坡 (Singapore) 56 - Chain-Proxy
+  server: 141.193.213.21
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+  tls: true
+  servername: matrix.learnpodedu.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.learnpodedu.com
+- name: 🇸🇬 新加坡 (Singapore) 57 - Chain-Proxy
+  server: 217.116.172.94
+  port: 39003
+  udp: true
+  type: hysteria2
+  password: 94262efe-135e-4b79-ba5a-bd8ba221e47c
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 58 - Chain-Proxy
+  server: sg.075661.xyz
+  port: 47776
+  udp: true
+  type: vless
+  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
+    short-id: d819a4be9016
+  servername: yahoo.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -407,6 +752,30 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 32 - Chain-Proxy
   - 🇸🇬 新加坡 (Singapore) 33 - Chain-Proxy
   - 🇸🇬 新加坡 (Singapore) 34 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 35 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 36 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 37 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 38 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 39 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 40 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 41 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 42 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 43 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 44 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 45 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 46 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 47 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 48 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 49 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 50 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 51 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 52 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 53 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 54 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 55 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 56 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 57 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 58 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -446,5 +815,29 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 32 - Chain-Proxy
   - 🇸🇬 新加坡 (Singapore) 33 - Chain-Proxy
   - 🇸🇬 新加坡 (Singapore) 34 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 35 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 36 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 37 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 38 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 39 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 40 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 41 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 42 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 43 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 44 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 45 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 46 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 47 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 48 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 49 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 50 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 51 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 52 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 53 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 54 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 55 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 56 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 57 - Chain-Proxy
+  - 🇸🇬 新加坡 (Singapore) 58 - Chain-Proxy
 rules:
 - MATCH,PROXIES

@@ -6,14 +6,64 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 01 - Chain-Proxy",
+      "server": "13.49.210.251",
+      "server_port": 2088,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "bxT/Ep9yGAuxzL3/E8J8iM+poJ02g618I0nef8TbMjI=:eIVbxnNerPW2hTw24XikoGUlVFaFj0XYLAWaBnThcgI="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 - Chain-Proxy",
       "server": "138.199.55.243",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 03 - Chain-Proxy",
+      "server": "144.31.179.240",
+      "server_port": 2053,
+      "uuid": "87438aed-8cb5-4542-95e3-42b0d7fbb8ef",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.samsung.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y",
+          "short_id": "cc981b746a300649"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 04 - Chain-Proxy",
+      "server": "2.26.124.209",
+      "server_port": 443,
+      "uuid": "848951d4-c5a5-484c-897d-d777929bcdc2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk",
+          "short_id": "54325343"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 02 - Chain-Proxy",
+      "tag": "🇸🇪 瑞典 (Sweden) 05 - Chain-Proxy",
       "server": "62.93.166.184",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -26,7 +76,111 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 03 - Chain-Proxy",
+      "tag": "🇸🇪 瑞典 (Sweden) 06 - Chain-Proxy",
+      "server": "62.93.166.155",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy",
+      "server": "88.216.130.144",
+      "server_port": 8450,
+      "uuid": "97eec42d-e215-408b-aebd-761c9d7871d0",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "se-edge.airlinesvpn.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Q7sxkYZI8_spO92K6SQ1uRRhol1jsKLGGEH8I3n1dGk",
+          "short_id": "dfcaa73fff344242"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 08 - Chain-Proxy",
+      "server": "62.93.166.168",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 09 - Chain-Proxy",
+      "server": "138.199.55.246",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 10 - Chain-Proxy",
+      "server": "138.124.86.230",
+      "server_port": 48115,
+      "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
+      "tls": {
+        "enabled": true,
+        "server_name": "138-124-86-230.sslip.io",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "138-124-86-230-sslip-io"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 11 - Chain-Proxy",
       "server": "5.178.109.174",
       "server_port": 14430,
       "uuid": "80de563a-cac8-40ea-8cb0-4cb082dd92f9",
@@ -39,64 +193,187 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 04 - Chain-Proxy",
-      "server": "138.199.55.230",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "trojan",
+      "tag": "🇸🇪 瑞典 (Sweden) 12 - Chain-Proxy",
+      "server": "201.58.187.107",
+      "server_port": 8228,
+      "password": "pHLdtRnEC5stYZvt9GqMyMYx215AskPW",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 05 - Chain-Proxy",
-      "server": "leviko-se4581.shopingggg.ir",
-      "server_port": 48115,
-      "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
-      "tls": {
-        "enabled": true,
-        "server_name": "138-124-86-230.sslip.io",
-        "insecure": false
+        "server_name": "sw100.marshonet.store",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "138-124-86-230-sslip-io"
+        "service_name": "trgrpc"
       }
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 06 - Chain-Proxy",
-      "server": "game2.stich.my",
-      "server_port": 8444,
-      "uuid": "7961285d-ede4-4548-841f-65cb7ed37bf9",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇸🇪 瑞典 (Sweden) 13 - Chain-Proxy",
+      "server": "my-site-7bmmxp6n.gcorecdn.com",
+      "server_port": 443,
+      "uuid": "b7feb952-09d2-4b69-a658-9936b05c126c",
       "tls": {
         "enabled": true,
-        "server_name": "game2.stich.my",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw",
-          "short_id": "eab3935b74dd7756"
+        "server_name": "my-site-7bmmxp6n.gcorecdn.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/mohmd7",
+        "headers": {
+          "Host": "my-site-7bmmxp6n.gcorecdn.com"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy",
-      "server": "ws.dhafhdtjdti.site",
-      "server_port": 2053,
-      "uuid": "9f749472-c636-4c5a-af51-7f8feefaac81",
+      "tag": "🇸🇪 瑞典 (Sweden) 14 - Chain-Proxy",
+      "server": "13.49.210.251",
+      "server_port": 2085,
+      "uuid": "1acce4a2-d890-4a3d-aba6-7f6d7bf9fd16",
       "tls": {
         "enabled": true,
-        "server_name": "ws.dhafhdtjdti.site",
+        "server_name": "",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/cg9rap"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇪 瑞典 (Sweden) 15 - Chain-Proxy",
+      "server": "13.49.210.251",
+      "server_port": 2087,
+      "password": "djhpipsfdibpiprq",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/cn4zh"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 16 - Chain-Proxy",
+      "server": "13.49.210.251",
+      "server_port": 2083,
+      "uuid": "cdd6fdc9-6400-4545-aae1-e6d4d16bbab3",
+      "tls": {
+        "enabled": true,
+        "server_name": "",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/x46rfu"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 17 - Chain-Proxy",
+      "server": "151.242.43.44",
+      "server_port": 8443,
+      "uuid": "b69cf773-da16-486e-afce-a45b94f998b3",
+      "tls": {
+        "enabled": true,
+        "server_name": "senflarelink-node-wj1gsa.pages.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/flow=fp=chrome",
+        "headers": {
+          "Host": "senflarelink-node-wj1gsa.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 18 - Chain-Proxy",
+      "server": "31.57.61.224",
+      "server_port": 8443,
+      "uuid": "b69cf773-da16-486e-afce-a45b94f998b3",
+      "tls": {
+        "enabled": true,
+        "server_name": "senflarelink-node-wj1gsa.pages.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/flow=fp=chrome",
+        "headers": {
+          "Host": "senflarelink-node-wj1gsa.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 19 - Chain-Proxy",
+      "server": "201.24.122.43",
+      "server_port": 443,
+      "uuid": "99c66e5a-e5a9-029a-a2b1-72b575fc5a7d",
+      "tls": {
+        "enabled": true,
+        "server_name": "gr.convexia.net",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 20 - Chain-Proxy",
+      "server": "ProxyIP.SE.CMLiussss.net",
+      "server_port": 443,
+      "uuid": "bedea47f-393b-4064-a80d-443ffb1b4e10",
+      "tls": {
+        "enabled": true,
+        "server_name": "weikeduo.dpdns.org",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -105,7 +382,52 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/"
+        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
+        "headers": {
+          "Host": "weikeduo.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 21 - Chain-Proxy",
+      "server": "no.cloudbai.bond",
+      "server_port": 12961,
+      "uuid": "5084f2b7-ebe1-4a8d-857a-559a9343fbb9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw",
+          "short_id": "f1d06fbb"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 22 - Chain-Proxy",
+      "server": "83.166.238.5",
+      "server_port": 443,
+      "uuid": "bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi2.stich.my",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU",
+          "short_id": "305321c34191f1f3"
+        }
       }
     },
     {
@@ -119,7 +441,22 @@
         "🇸🇪 瑞典 (Sweden) 04 - Chain-Proxy",
         "🇸🇪 瑞典 (Sweden) 05 - Chain-Proxy",
         "🇸🇪 瑞典 (Sweden) 06 - Chain-Proxy",
-        "🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy"
+        "🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 08 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 09 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 10 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 11 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 12 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 13 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 14 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 15 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 16 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 17 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 18 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 19 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 20 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 21 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 22 - Chain-Proxy"
       ]
     },
     {
@@ -132,7 +469,22 @@
         "🇸🇪 瑞典 (Sweden) 04 - Chain-Proxy",
         "🇸🇪 瑞典 (Sweden) 05 - Chain-Proxy",
         "🇸🇪 瑞典 (Sweden) 06 - Chain-Proxy",
-        "🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy"
+        "🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 08 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 09 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 10 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 11 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 12 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 13 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 14 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 15 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 16 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 17 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 18 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 19 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 20 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 21 - Chain-Proxy",
+        "🇸🇪 瑞典 (Sweden) 22 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

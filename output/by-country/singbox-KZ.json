@@ -4,8 +4,49 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - Chain-Proxy",
+      "server": "185.99.96.81",
+      "server_port": 443,
+      "uuid": "24d93028-ed3c-0002-9cf7-b10c0270c956",
+      "tls": {
+        "enabled": true,
+        "server_name": "edgequote.comparecarprices.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/media/ws/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy",
+      "server": "83.229.15.59",
+      "server_port": 59873,
+      "uuid": "7548b727-a9fc-43d1-95b5-524f3aa4c546",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "short_id": "1f2519bb96e5589c"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - Chain-Proxy",
       "server": "5.180.27.81",
       "server_port": 443,
       "password": "lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k",
@@ -19,497 +60,24 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - Chain-Proxy",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/"
-      }
-    },
-    {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - Chain-Proxy",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - Chain-Proxy",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - Chain-Proxy",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - Chain-Proxy",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - Chain-Proxy",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 09 - Chain-Proxy",
       "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
+      "server_port": 8443,
+      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
+      "tls": {
+        "enabled": true,
+        "server_name": "3h-kazakhstan1.09vpn.com",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 10 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 11 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "38.107.234.57"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 12 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 13 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 14 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 15 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 16 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "viber.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 17 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "38.107.234.57"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 18 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 19 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 20 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "google.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 21 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "google.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 22 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 23 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "viber.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 24 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "38.107.234.57"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 25 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "viber.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 26 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "viber.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 27 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 28 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 29 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "alter_id": 64,
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 30 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "viber.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 31 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 32 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 33 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "alter_id": 64,
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 34 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 35 - Chain-Proxy",
-      "server": "38.107.234.57",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "alter_id": 64,
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
-        }
+        "path": "/vless/"
       }
     },
     {
       "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 36 - Chain-Proxy",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - Chain-Proxy",
       "server": "109.248.170.119",
       "server_port": 13447,
       "uuid": "b573cefb-7bc7-4a42-b407-b8b534e66773",
@@ -518,12 +86,72 @@
         "server_name": "yahoo.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE",
           "short_id": "83"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - Chain-Proxy",
+      "server": "38.107.234.57",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/",
+        "headers": {
+          "Host": "viber.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - Chain-Proxy",
+      "server": "82.147.74.236",
+      "server_port": 9445,
+      "uuid": "bbb4172b-6f75-495b-99d4-3292ad72920d",
+      "tls": {
+        "enabled": true,
+        "server_name": "node43.lmdscdn.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA",
+          "short_id": "4392c187bbfae564"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "livestreamcontent"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - Chain-Proxy",
+      "server": "45.8.98.88",
+      "server_port": 443,
+      "uuid": "403eb770-0355-4406-be4a-4f73ffc83b71",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "stats.vk-portal.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc",
+          "short_id": "e76f536369f582ce"
         }
       }
     },
@@ -539,35 +167,7 @@
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - Chain-Proxy",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - Chain-Proxy",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 09 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 10 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 11 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 12 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 13 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 14 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 15 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 16 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 17 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 18 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 19 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 20 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 21 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 22 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 23 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 24 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 25 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 26 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 27 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 28 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 29 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 30 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 31 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 32 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 33 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 34 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 35 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 36 - Chain-Proxy"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - Chain-Proxy"
       ]
     },
     {
@@ -581,35 +181,7 @@
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - Chain-Proxy",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - Chain-Proxy",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 09 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 10 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 11 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 12 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 13 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 14 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 15 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 16 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 17 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 18 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 19 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 20 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 21 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 22 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 23 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 24 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 25 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 26 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 27 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 28 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 29 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 30 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 31 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 32 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 33 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 34 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 35 - Chain-Proxy",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 36 - Chain-Proxy"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

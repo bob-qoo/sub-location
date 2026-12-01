@@ -5,23 +5,115 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
-  server: 107.181.155.27
+  server: tr.subscriptionservice.ir
   port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+- name: 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  server: tr1-bp4.wcloud.su
+  port: 3388
+  udp: true
+  type: vless
+  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
+  tls: true
+  servername: tr1-bp4.wcloud.su
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
+  server: tr1.pedramhost.ir
+  port: 57367
+  udp: true
+  type: vless
+  uuid: f3a4b1fe-3090-4c79-af4c-e6712ab1f83f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DN5-6pEo8XE3S7MzxzNFVCPPRk87KirDt8yUybpdmWE
+    short-id: 9fddc2f52909d4d3
+  servername: play.google.com
+  client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy
+  server: 89.144.10.83
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8c8e8079-ccf9-47da-9bac-c3f11dda89d7
+  tls: true
+  servername: clearprime.comparecarprices.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /media/ws/
+- name: 🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy
+  server: 37.221.76.117
+  port: 2092
+  udp: true
+  type: vless
+  uuid: ca21222b-caf1-4418-b404-345ea713daa4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
+    short-id: 716b7eba38125f3a
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy
+  server: 37.221.76.117
+  port: 2088
+  udp: true
+  type: vless
+  uuid: 74821d64-581c-4461-b92d-d61827ab7452
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo
+    short-id: 66d62ef550107695
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 07 - Chain-Proxy
+  server: 104.21.75.4
+  port: 443
+  udp: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  tls: true
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
+    headers:
+      Host: rezblheru5ds.8cznx9eeukls.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 07 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 07 - Chain-Proxy
 rules:
 - MATCH,PROXIES

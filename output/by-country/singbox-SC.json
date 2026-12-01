@@ -14,6 +14,50 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - Chain-Proxy",
+      "server": "dry-snow-82af.xncncnxnnsnz.workers.dev",
+      "server_port": 8443,
+      "uuid": "70bd7e36-518b-4ff7-a185-9085d220bdda",
+      "tls": {
+        "enabled": true,
+        "server_name": "dry-snow-82af.xncncnxnnsnz.workers.dev",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "dry-snow-82af.xncncnxnnsnz.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy",
+      "server": "45.145.56.39",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "de.omgcloud.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy",
       "server": "201.4.100.9",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -34,7 +78,64 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 05 - Chain-Proxy",
+      "server": "45.145.56.191",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 06 - Chain-Proxy",
+      "server": "185.126.67.30",
+      "server_port": 443,
+      "uuid": "a184841a-15ac-49c1-a8b2-43a3867cd202",
+      "tls": {
+        "enabled": true,
+        "server_name": "de4.omgcloud.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 07 - Chain-Proxy",
+      "server": "193.41.86.1",
+      "server_port": 443,
+      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
+      "tls": {
+        "enabled": true,
+        "server_name": "193.41.86.1",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 08 - Chain-Proxy",
       "server": "46.29.255.123",
       "server_port": 59539,
       "uuid": "30572b57-f5ab-4eb8-82d4-a24d399b99f6",
@@ -55,8 +156,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy",
-      "server": "c3f5cb9e.fi23.h1clayd.shop",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 09 - Chain-Proxy",
+      "server": "201.10.91.236",
       "server_port": 443,
       "uuid": "018cc321-b683-400c-84df-9f94fc14e44f",
       "flow": "xtls-rprx-vision",
@@ -65,7 +166,7 @@
         "server_name": "c3f5cb9e.fi23.h1clayd.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
@@ -82,7 +183,12 @@
         "🇸🇨 塞舌尔 (Seychelles) 01 - Chain-Proxy",
         "🇸🇨 塞舌尔 (Seychelles) 02 - Chain-Proxy",
         "🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy"
+        "🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy",
+        "🇸🇨 塞舌尔 (Seychelles) 05 - Chain-Proxy",
+        "🇸🇨 塞舌尔 (Seychelles) 06 - Chain-Proxy",
+        "🇸🇨 塞舌尔 (Seychelles) 07 - Chain-Proxy",
+        "🇸🇨 塞舌尔 (Seychelles) 08 - Chain-Proxy",
+        "🇸🇨 塞舌尔 (Seychelles) 09 - Chain-Proxy"
       ]
     },
     {
@@ -92,7 +198,12 @@
         "🇸🇨 塞舌尔 (Seychelles) 01 - Chain-Proxy",
         "🇸🇨 塞舌尔 (Seychelles) 02 - Chain-Proxy",
         "🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy"
+        "🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy",
+        "🇸🇨 塞舌尔 (Seychelles) 05 - Chain-Proxy",
+        "🇸🇨 塞舌尔 (Seychelles) 06 - Chain-Proxy",
+        "🇸🇨 塞舌尔 (Seychelles) 07 - Chain-Proxy",
+        "🇸🇨 塞舌尔 (Seychelles) 08 - Chain-Proxy",
+        "🇸🇨 塞舌尔 (Seychelles) 09 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy
+  server: 82.152.132.211
+  port: 8044
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k_WGcQ81J4umD9HJ2gyihbUEwOnfN_5q
+- name: 🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy
   server: 46.28.67.55
   port: 443
   udp: true
@@ -17,21 +24,30 @@ proxies:
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy
-  server: 82.152.132.211
-  port: 8044
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k_WGcQ81J4umD9HJ2gyihbUEwOnfN_5q
 - name: 🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy
-  server: 185.156.44.99
+  server: 5.188.159.216
   port: 443
   udp: true
-  type: hysteria2
-  password: gf1:gfhysteria2024
-  sni: whatsapp.com
-  skip-cert-verify: true
+  type: vless
+  uuid: c7ed6b2d-7496-474d-8814-2959ff256d80
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+  servername: pawuk.belka.tv
+  client-fingerprint: firefox
+- name: 🇷🇴 罗马尼亚 (Romania) 04 - Chain-Proxy
+  server: gta.xelviro.ir
+  port: 2087
+  udp: true
+  type: trojan
+  password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
+  sni: gtavi.xelviro.ir
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,6 +56,7 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy
   - 🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy
   - 🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy
+  - 🇷🇴 罗马尼亚 (Romania) 04 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -48,5 +65,6 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy
   - 🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy
   - 🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy
+  - 🇷🇴 罗马尼亚 (Romania) 04 - Chain-Proxy
 rules:
 - MATCH,PROXIES
