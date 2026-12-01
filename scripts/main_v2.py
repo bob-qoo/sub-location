@@ -94,6 +94,11 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/Farid-Karimi/Config-Collector/main/mixed_iran.txt",
     "https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt",
     "https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt",
+    "https://raw.githubusercontent.com/wzmwayne/proxy-node/main/output/aio/clash.yaml",
+    "https://raw.githubusercontent.com/DaBao-Lee/V2RayN-NodeShare/main/base64",
+    "https://cdn.jsdelivr.net/gh/ShatakVPN/ConfigForge-V2Ray@main/configs/all.txt",
+    "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub1.txt",
+    "https://raw.githubusercontent.com/mehrtat/vless-collector/main/sub.txt",
 ]
 
 OUTPUT_DIR = "output"
