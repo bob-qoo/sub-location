@@ -15,7 +15,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -25,8 +25,28 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇮🇱 以色列 (Israel) 02 - Chain-Proxy",
+      "server": "cf.877774.xyz",
+      "server_port": 443,
+      "uuid": "60518fc8-889b-4ef0-8b09-63004f8b2964",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "sap-il.086571.xyz",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vmess-argo",
+        "headers": {
+          "Host": "sap-il.086571.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇱 以色列 (Israel) 03 - Chain-Proxy",
       "server": "170.168.12.18",
       "server_port": 8443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -42,26 +62,6 @@
           "enabled": true,
           "public_key": "6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg",
           "short_id": "583da7ff2ec7efa9"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇱 以色列 (Israel) 03 - Chain-Proxy",
-      "server": "cf.877774.xyz",
-      "server_port": 443,
-      "uuid": "60518fc8-889b-4ef0-8b09-63004f8b2964",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "sap-il.086571.xyz",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vmess-argo",
-        "headers": {
-          "Host": "sap-il.086571.xyz"
         }
       }
     },

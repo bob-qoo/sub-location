@@ -6,6 +6,41 @@
     {
       "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - Chain-Proxy",
+      "server": "5.1.40.51",
+      "server_port": 2083,
+      "uuid": "defca4fe-8922-40e6-8544-046b44ad2b4c",
+      "tls": {
+        "enabled": true,
+        "server_name": "onecloudstream.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless-ws"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy",
+      "server": "94.183.170.54",
+      "server_port": 443,
+      "password": "89a4df1a-9b59-42e9-8dea-f859b0161d29",
+      "tls": {
+        "enabled": true,
+        "server_name": "w2y31bt.codyone.ru",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy",
       "server": "31.58.212.76",
       "server_port": 8443,
       "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
@@ -26,109 +61,31 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy",
-      "server": "176.100.36.37",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy",
+      "server": "0ae841g.ee3.h1clayd.click",
       "server_port": 443,
-      "uuid": "cc7e05d4-33de-4fc5-862b-391484e5ae28",
-      "flow": "xtls-rprx-vision",
+      "uuid": "89424034-d8de-4173-98b6-ef0a85b8c98f",
       "tls": {
         "enabled": true,
-        "server_name": "c46805t.ee3.h1clayd.click",
+        "server_name": "0ae841g.ee3.h1clayd.click",
         "utls": {
           "enabled": true,
           "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
-          "public_key": "PrRVlkkbXfTg7j4AzXrdVvkrqqKL7K3CLTRc27Jmrws",
-          "short_id": "95c9f24dd9ad36d3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy",
-      "server": "ee1-g4i.wcloud.su",
-      "server_port": 3257,
-      "uuid": "6f1ac2ee-4382-4869-9049-1a07e3bdc3dd",
-      "tls": {
-        "enabled": true,
-        "server_name": "ee1-g4i.wcloud.su",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+          "public_key": "Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk",
+          "short_id": "387cae96238a0ff2"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy",
-      "server": "5.1.40.51",
-      "server_port": 2083,
-      "uuid": "defca4fe-8922-40e6-8544-046b44ad2b4c",
-      "tls": {
-        "enabled": true,
-        "server_name": "onecloudstream.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless-ws"
+        "service_name": "c202f45df63d"
       }
     },
     {
       "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 05 - Chain-Proxy",
-      "server": "168.113.141.142",
-      "server_port": 443,
-      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "frames.larchstatic.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM",
-          "short_id": "8c5d1aac44870976"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 06 - Chain-Proxy",
-      "server": "165.231.157.162",
-      "server_port": 8443,
-      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "usr-6b09ce88-api-v3.alcors.net",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 07 - Chain-Proxy",
       "server": "104.21.26.207",
       "server_port": 443,
       "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
@@ -150,6 +107,26 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 06 - Chain-Proxy",
+      "server": "ee1-g4i.wcloud.su",
+      "server_port": 3257,
+      "uuid": "6f1ac2ee-4382-4869-9049-1a07e3bdc3dd",
+      "tls": {
+        "enabled": true,
+        "server_name": "ee1-g4i.wcloud.su",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -159,8 +136,7 @@
         "🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy",
         "🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy",
         "🇪🇪 爱沙尼亚 (Estonia) 05 - Chain-Proxy",
-        "🇪🇪 爱沙尼亚 (Estonia) 06 - Chain-Proxy",
-        "🇪🇪 爱沙尼亚 (Estonia) 07 - Chain-Proxy"
+        "🇪🇪 爱沙尼亚 (Estonia) 06 - Chain-Proxy"
       ]
     },
     {
@@ -172,8 +148,7 @@
         "🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy",
         "🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy",
         "🇪🇪 爱沙尼亚 (Estonia) 05 - Chain-Proxy",
-        "🇪🇪 爱沙尼亚 (Estonia) 06 - Chain-Proxy",
-        "🇪🇪 爱沙尼亚 (Estonia) 07 - Chain-Proxy"
+        "🇪🇪 爱沙尼亚 (Estonia) 06 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

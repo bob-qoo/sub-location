@@ -7,25 +7,25 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - Chain-Proxy",
       "server": "213.183.63.60",
-      "server_port": 9061,
+      "server_port": 9029,
       "method": "aes-256-cfb",
-      "password": "4R3hUfZ2FHhDmNcP"
+      "password": "dU3DSNS8wYPXzEKw"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - Chain-Proxy",
       "server": "213.183.63.60",
-      "server_port": 9098,
+      "server_port": 9066,
       "method": "aes-256-cfb",
-      "password": "aLpQtfEZe445QyHk"
+      "password": "2KUaE2a8NWTvuCZ3"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - Chain-Proxy",
       "server": "213.183.63.60",
-      "server_port": 9066,
+      "server_port": 9098,
       "method": "aes-256-cfb",
-      "password": "2KUaE2a8NWTvuCZ3"
+      "password": "aLpQtfEZe445QyHk"
     },
     {
       "type": "shadowsocks",
@@ -39,21 +39,13 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy",
       "server": "213.183.63.60",
-      "server_port": 9030,
-      "method": "aes-256-cfb",
-      "password": "GeregetR8cvQHzYr"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 - Chain-Proxy",
-      "server": "213.183.63.60",
       "server_port": 9028,
       "method": "aes-256-cfb",
       "password": "9eeJ2fwnZA5Fxgz8"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 07 - Chain-Proxy",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 - Chain-Proxy",
       "server": "213.183.63.60",
       "server_port": 9049,
       "method": "aes-256-cfb",
@@ -61,53 +53,35 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 07 - Chain-Proxy",
+      "server": "213.183.63.60",
+      "server_port": 9064,
+      "method": "aes-256-cfb",
+      "password": "cp8pRSUAyLhTfVWH"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 08 - Chain-Proxy",
+      "server": "213.183.63.60",
+      "server_port": 9030,
+      "method": "aes-256-cfb",
+      "password": "GeregetR8cvQHzYr"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 09 - Chain-Proxy",
       "server": "213.183.63.60",
       "server_port": 9085,
       "method": "aes-256-cfb",
       "password": "9ej82EKe2gq7gLAM"
     },
     {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 09 - Chain-Proxy",
-      "server": "185.120.136.187",
-      "server_port": 8443,
-      "uuid": "ee77291e-68c9-4eb8-8da0-53fe8350077d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "bunny.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "92bt1gYq9EAz3SSOtKDrmqnbetNcaStEDicwrFg0_Rc",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 10 - Chain-Proxy",
-      "server": "195.123.226.21",
-      "server_port": 443,
-      "uuid": "6589c320-db68-43cd-a273-b46299bab355",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "gateway.icloud.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo",
-          "short_id": "77bb0d07bddbc832"
-        }
-      }
+      "server": "213.183.63.60",
+      "server_port": 9061,
+      "method": "aes-256-cfb",
+      "password": "4R3hUfZ2FHhDmNcP"
     },
     {
       "type": "vless",
@@ -133,6 +107,48 @@
     {
       "type": "vless",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 12 - Chain-Proxy",
+      "server": "195.123.226.21",
+      "server_port": 443,
+      "uuid": "6589c320-db68-43cd-a273-b46299bab355",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo",
+          "short_id": "77bb0d07bddbc832"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 13 - Chain-Proxy",
+      "server": "194.147.88.91",
+      "server_port": 20116,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "betmenvpn.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
+          "short_id": "c8ac2d3510a3907b"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 14 - Chain-Proxy",
       "server": "213.183.45.22",
       "server_port": 8565,
       "uuid": "9708a7c5-cf08-454c-bde8-c2100d854b56",
@@ -152,7 +168,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 13 - Chain-Proxy",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 15 - Chain-Proxy",
       "server": "213.183.53.49",
       "server_port": 8465,
       "uuid": "9708a7c5-cf08-454c-bde8-c2100d854b56",
@@ -167,10 +183,7 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "packs.plumstatic.com"
-        }
+        "path": "/ws"
       }
     },
     {
@@ -190,7 +203,9 @@
         "🇧🇬 保加利亚 (Bulgaria) 10 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 11 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 12 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 13 - Chain-Proxy"
+        "🇧🇬 保加利亚 (Bulgaria) 13 - Chain-Proxy",
+        "🇧🇬 保加利亚 (Bulgaria) 14 - Chain-Proxy",
+        "🇧🇬 保加利亚 (Bulgaria) 15 - Chain-Proxy"
       ]
     },
     {
@@ -209,7 +224,9 @@
         "🇧🇬 保加利亚 (Bulgaria) 10 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 11 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 12 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 13 - Chain-Proxy"
+        "🇧🇬 保加利亚 (Bulgaria) 13 - Chain-Proxy",
+        "🇧🇬 保加利亚 (Bulgaria) 14 - Chain-Proxy",
+        "🇧🇬 保加利亚 (Bulgaria) 15 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -11,17 +11,35 @@ proxies:
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
+- name: 🇮🇩 印尼 (Indonesia) 02 - Chain-Proxy
+  server: 8.215.78.38
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇮🇩 印尼 (Indonesia) 03 - Chain-Proxy
+  server: 8.215.73.57
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇩 印尼 (Indonesia) 01 - Chain-Proxy
+  - 🇮🇩 印尼 (Indonesia) 02 - Chain-Proxy
+  - 🇮🇩 印尼 (Indonesia) 03 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇩 印尼 (Indonesia) 01 - Chain-Proxy
+  - 🇮🇩 印尼 (Indonesia) 02 - Chain-Proxy
+  - 🇮🇩 印尼 (Indonesia) 03 - Chain-Proxy
 rules:
 - MATCH,PROXIES

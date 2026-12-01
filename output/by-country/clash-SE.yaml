@@ -5,20 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - Chain-Proxy
-  server: 13.49.210.251
-  port: 2088
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: bxT/Ep9yGAuxzL3/E8J8iM+poJ02g618I0nef8TbMjI=:eIVbxnNerPW2hTw24XikoGUlVFaFj0XYLAWaBnThcgI=
-- name: 🇸🇪 瑞典 (Sweden) 02 - Chain-Proxy
   server: 138.199.55.243
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 03 - Chain-Proxy
+- name: 🇸🇪 瑞典 (Sweden) 02 - Chain-Proxy
   server: 144.31.179.240
   port: 2053
   udp: true
@@ -31,6 +24,21 @@ proxies:
     short-id: cc981b746a300649
   servername: www.samsung.com
   client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 03 - Chain-Proxy
+  server: 88.216.130.34
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  tls: true
+  reality-opts:
+    public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
+    short-id: 349f9f0a3b3c50ea
+  servername: push.shiftsforge.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: stats.v1.MetricsService
 - name: 🇸🇪 瑞典 (Sweden) 04 - Chain-Proxy
   server: 2.26.124.209
   port: 443
@@ -56,32 +64,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 06 - Chain-Proxy
-  server: 62.93.166.155
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy
-  server: 88.216.130.144
-  port: 8450
-  udp: true
-  type: vless
-  uuid: 97eec42d-e215-408b-aebd-761c9d7871d0
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Q7sxkYZI8_spO92K6SQ1uRRhol1jsKLGGEH8I3n1dGk
-    short-id: dfcaa73fff344242
-  servername: se-edge.airlinesvpn.com
-  client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 08 - Chain-Proxy
   server: 62.93.166.168
   port: 52014
   udp: true
@@ -94,7 +76,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇸🇪 瑞典 (Sweden) 09 - Chain-Proxy
+- name: 🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy
   server: 138.199.55.246
   port: 52014
   udp: true
@@ -107,7 +89,20 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇸🇪 瑞典 (Sweden) 10 - Chain-Proxy
+- name: 🇸🇪 瑞典 (Sweden) 08 - Chain-Proxy
+  server: 62.93.166.155
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇪 瑞典 (Sweden) 09 - Chain-Proxy
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -116,22 +111,22 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 11 - Chain-Proxy
-  server: 5.178.109.174
-  port: 14430
+- name: 🇸🇪 瑞典 (Sweden) 10 - Chain-Proxy
+  server: 138.199.55.230
+  port: 1270
   udp: true
-  type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
-- name: 🇸🇪 瑞典 (Sweden) 12 - Chain-Proxy
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 11 - Chain-Proxy
   server: 201.58.187.107
   port: 8228
   udp: true
@@ -142,88 +137,48 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: trgrpc
-- name: 🇸🇪 瑞典 (Sweden) 13 - Chain-Proxy
-  server: my-site-7bmmxp6n.gcorecdn.com
+- name: 🇸🇪 瑞典 (Sweden) 12 - Chain-Proxy
+  server: f1a8d9g.se5.h1clayd.shop
   port: 443
   udp: true
   type: vless
-  uuid: b7feb952-09d2-4b69-a658-9936b05c126c
+  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
   tls: true
-  servername: my-site-7bmmxp6n.gcorecdn.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /mohmd7
-    headers:
-      Host: my-site-7bmmxp6n.gcorecdn.com
+  reality-opts:
+    public-key: 69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg
+    short-id: 4a77484861415543
+  servername: f1a8d9g.se5.h1clayd.shop
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5cf02f416c89
+- name: 🇸🇪 瑞典 (Sweden) 13 - Chain-Proxy
+  server: 45.151.30.201
+  port: 443
+  udp: true
+  type: vless
+  uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
+    short-id: 305321c34191f1f3
+  servername: fi2.stich.my
+  client-fingerprint: firefox
 - name: 🇸🇪 瑞典 (Sweden) 14 - Chain-Proxy
-  server: 13.49.210.251
-  port: 2085
+  server: mekfk.spider1999.kdns.fr
+  port: 443
   udp: true
   type: vless
-  uuid: 1acce4a2-d890-4a3d-aba6-7f6d7bf9fd16
+  uuid: 8ba8e5f9-ff30-4e0e-aa4d-5e48d99a559c
   tls: true
-  servername: 13.49.210.251
+  servername: mekfk.spider1999.kdns.fr
   skip-cert-verify: false
   client-fingerprint: chrome
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /cg9rap
-    headers:
-      Host: ''
+  network: ws
+  ws-opts:
+    path: /
 - name: 🇸🇪 瑞典 (Sweden) 15 - Chain-Proxy
-  server: 13.49.210.251
-  port: 2087
-  udp: true
-  type: trojan
-  password: djhpipsfdibpiprq
-  sni: 13.49.210.251
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /cn4zh
-- name: 🇸🇪 瑞典 (Sweden) 16 - Chain-Proxy
-  server: 13.49.210.251
-  port: 2083
-  udp: true
-  type: vless
-  uuid: cdd6fdc9-6400-4545-aae1-e6d4d16bbab3
-  tls: true
-  servername: 13.49.210.251
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /x46rfu
-- name: 🇸🇪 瑞典 (Sweden) 17 - Chain-Proxy
-  server: 151.242.43.44
-  port: 8443
-  udp: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  tls: true
-  servername: senflarelink-node-wj1gsa.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /flow=fp=chrome
-    headers:
-      Host: senflarelink-node-wj1gsa.pages.dev
-- name: 🇸🇪 瑞典 (Sweden) 18 - Chain-Proxy
-  server: 31.57.61.224
-  port: 8443
-  udp: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  tls: true
-  servername: senflarelink-node-wj1gsa.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /flow=fp=chrome
-    headers:
-      Host: senflarelink-node-wj1gsa.pages.dev
-- name: 🇸🇪 瑞典 (Sweden) 19 - Chain-Proxy
   server: 201.24.122.43
   port: 443
   udp: true
@@ -236,47 +191,17 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇸🇪 瑞典 (Sweden) 20 - Chain-Proxy
-  server: ProxyIP.SE.CMLiussss.net
-  port: 443
+- name: 🇸🇪 瑞典 (Sweden) 16 - Chain-Proxy
+  server: 5.178.109.174
+  port: 14430
   udp: true
   type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
   network: ws
   ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
+    path: /vless
     headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 21 - Chain-Proxy
-  server: no.cloudbai.bond
-  port: 12961
-  udp: true
-  type: vless
-  uuid: 5084f2b7-ebe1-4a8d-857a-559a9343fbb9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
-    short-id: f1d06fbb
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 22 - Chain-Proxy
-  server: 83.166.238.5
-  port: 443
-  udp: true
-  type: vless
-  uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-    short-id: 305321c34191f1f3
-  servername: fi2.stich.my
-  client-fingerprint: firefox
+      Host: 5.178.109.174
 proxy-groups:
 - name: PROXIES
   type: select
@@ -298,12 +223,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 14 - Chain-Proxy
   - 🇸🇪 瑞典 (Sweden) 15 - Chain-Proxy
   - 🇸🇪 瑞典 (Sweden) 16 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 17 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 18 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 19 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 20 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 21 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 22 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -325,11 +244,5 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 14 - Chain-Proxy
   - 🇸🇪 瑞典 (Sweden) 15 - Chain-Proxy
   - 🇸🇪 瑞典 (Sweden) 16 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 17 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 18 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 19 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 20 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 21 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 22 - Chain-Proxy
 rules:
 - MATCH,PROXIES

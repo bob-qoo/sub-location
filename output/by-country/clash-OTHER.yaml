@@ -1,0 +1,35 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🌐 其他地区 (Other) 01 - Chain-Proxy
+  server: 172.66.160.120
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 235a314a-d480-520e-fcd2-9820cc7b57b9
+  tls: true
+  servername: demsnp.welnax.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /d0420e4972
+    headers:
+      Host: demsnp.welnax.ir
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🌐 其他地区 (Other) 01 - Chain-Proxy
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🌐 其他地区 (Other) 01 - Chain-Proxy
+rules:
+- MATCH,PROXIES
