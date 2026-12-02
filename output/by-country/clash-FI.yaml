@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - Chain-Proxy
+  server: 45.144.234.157
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
+- name: 🇫🇮 芬兰 (Finland) 02 - Chain-Proxy
   server: 144.31.119.115
   port: 4443
   udp: true
@@ -17,14 +28,30 @@ proxies:
     short-id: b6e0c5d0f2d5f45d
   servername: bobaibiba.site
   client-fingerprint: edge
-- name: 🇫🇮 芬兰 (Finland) 02 - Chain-Proxy
-  server: 85.155.226.232
-  port: 33
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
 - name: 🇫🇮 芬兰 (Finland) 03 - Chain-Proxy
+  server: 89.167.80.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
+  tls: true
+  servername: edge-test-01.arrowinout.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 04 - Chain-Proxy
+  server: 201.58.176.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
+    short-id: 06df4d3e93672c24
+  servername: lesson9.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 05 - Chain-Proxy
   server: 77.90.161.15
   port: 443
   udp: true
@@ -37,20 +64,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
-- name: 🇫🇮 芬兰 (Finland) 04 - Chain-Proxy
-  server: 185.70.223.43
-  port: 443
-  udp: true
-  type: vless
-  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: n6uqg76Ky-Vl-HUDF_iwZTaK3L_iQ_YoFP92U8PPYS0
-    short-id: 6d2a8e5f1b9c3704
-  servername: conf.emaar.ru
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - Chain-Proxy
+- name: 🇫🇮 芬兰 (Finland) 06 - Chain-Proxy
   server: 95.216.27.15
   port: 2053
   udp: true
@@ -62,39 +76,7 @@ proxies:
     short-id: c3c2decd9adc6231
   servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 06 - Chain-Proxy
-  server: 48.102.201.124
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
-    short-id: a16c828fc2b70207
-  servername: lesson11.schoolpizorbz.xyz
-  client-fingerprint: edge
 - name: 🇫🇮 芬兰 (Finland) 07 - Chain-Proxy
-  server: 45.144.234.157
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.144.234.157
-- name: 🇫🇮 芬兰 (Finland) 08 - Chain-Proxy
-  server: 45.88.12.202
-  port: 443
-  udp: true
-  type: hysteria2
-  password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k
-  sni: n55.neproxy.net
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 09 - Chain-Proxy
   server: 83.143.112.79
   port: 443
   udp: true
@@ -107,20 +89,7 @@ proxies:
     short-id: c9899c71959d69e4
   servername: lesson10.schoolpizorbz.xyz
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 10 - Chain-Proxy
-  server: 201.58.176.19
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-  servername: lesson9.schoolpizorbz.xyz
-  client-fingerprint: random
-- name: 🇫🇮 芬兰 (Finland) 11 - Chain-Proxy
+- name: 🇫🇮 芬兰 (Finland) 08 - Chain-Proxy
   server: 48.102.138.212
   port: 443
   udp: true
@@ -133,7 +102,20 @@ proxies:
     short-id: 68bf8009e520f8da
   servername: lesson13.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 12 - Chain-Proxy
+- name: 🇫🇮 芬兰 (Finland) 09 - Chain-Proxy
+  server: 48.102.201.124
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
+    short-id: a16c828fc2b70207
+  servername: lesson11.schoolpizorbz.xyz
+  client-fingerprint: safari
+- name: 🇫🇮 芬兰 (Finland) 10 - Chain-Proxy
   server: 31.76.21.252
   port: 443
   udp: true
@@ -145,21 +127,8 @@ proxies:
     public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
     short-id: 190004e1840538bf
   servername: lesson5.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 13 - Chain-Proxy
-  server: 212.87.222.53
-  port: 443
-  udp: true
-  type: vless
-  uuid: 21b483a0-7463-48a5-b586-b45c75746bfe
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: QMeLTdN_Y2aTOFgK60hpVFRGi9DHMciGTp1JHAytFnk
-    short-id: c47890ee1df3f1a8
-  servername: 2988fct.fi19.h1clayd.shop
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 14 - Chain-Proxy
+  client-fingerprint: random
+- name: 🇫🇮 芬兰 (Finland) 11 - Chain-Proxy
   server: 13.141.36.22
   port: 443
   udp: true
@@ -171,7 +140,15 @@ proxies:
     short-id: 057e3af4c6596d4b
   servername: 6ff5f9t.fi7.h1clayd.click
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 15 - Chain-Proxy
+- name: 🇫🇮 芬兰 (Finland) 12 - Chain-Proxy
+  server: 152.234.218.196
+  port: 443
+  udp: true
+  type: hysteria2
+  password: fbc6b9d3-92fe-4937-9e73-5a9a75263a9c
+  sni: media.embrofree.org
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 13 - Chain-Proxy
   server: 2.27.122.255
   port: 443
   udp: true
@@ -184,48 +161,50 @@ proxies:
     short-id: d52d3ecf49447c2a
   servername: sun9-37.userapi.com
   client-fingerprint: qq
-- name: 🇫🇮 芬兰 (Finland) 16 - Chain-Proxy
-  server: 92.242.165.10
-  port: 2083
-  udp: true
-  type: vless
-  uuid: 75b517db-1f97-4bda-a479-863d988c31a0
-  tls: true
-  servername: speedtestmark.com
-  skip-cert-verify: false
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- name: 🇫🇮 芬兰 (Finland) 17 - Chain-Proxy
-  server: 31.76.8.195
+- name: 🇫🇮 芬兰 (Finland) 14 - Chain-Proxy
+  server: 77.232.140.7
   port: 443
   udp: true
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
   tls: true
-  reality-opts:
-    public-key: pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg
-    short-id: ae3cdc4eca7374a8
-  servername: lesson12.schoolpizorbz.xyz
-  client-fingerprint: safari
-- name: 🇫🇮 芬兰 (Finland) 18 - Chain-Proxy
-  server: 89.22.224.146
-  port: 43788
-  udp: true
-  type: vless
-  uuid: 49a6eeaf-7dbf-4aa5-ba21-b36cd47e724e
-  tls: true
-  servername: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /@Marisa_kristi
+    path: /stream/PANEL_ZEUS/5a447647929f
     headers:
-      Host: kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev
-- name: 🇫🇮 芬兰 (Finland) 19 - Chain-Proxy
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: 🇫🇮 芬兰 (Finland) 15 - Chain-Proxy
+  server: de.storevpn.shop
+  port: 22452
+  udp: true
+  type: vless
+  uuid: 8dd0c62b-1dbb-4801-9cc4-f32d962a6444
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: rv0ikVw4F0sDiSOkXuM7yxBx0aRZbZXwR1zTC7js-Hs
+    short-id: afe2fadccfee4514
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 16 - Chain-Proxy
+  server: 83.219.97.75
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1c0250ec-2dbc-40be-bd18-90b5e812ceaa
+  tls: true
+  servername: pg.fm6dw.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: pg.fm6dw.dpdns.org
+- name: 🇫🇮 芬兰 (Finland) 17 - Chain-Proxy
   server: 31.77.17.137
   port: 443
   udp: true
@@ -237,18 +216,20 @@ proxies:
     public-key: kEtGermhVoTO4QWTy88C6Y52xDqOyR9f3bxR2oWqUA8
     short-id: 32772060abd44e31
   servername: lesson6.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 20 - Chain-Proxy
-  server: msl-fl-100.marshonet.store
-  port: 8228
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 18 - Chain-Proxy
+  server: lesson12.schoolpizorbz.xyz
+  port: 443
   udp: true
-  type: trojan
-  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
-  sni: msl-fl-100.marshonet.store
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: trgrpc
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg
+    short-id: ae3cdc4eca7374a8
+  servername: lesson12.schoolpizorbz.xyz
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -272,8 +253,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 16 - Chain-Proxy
   - 🇫🇮 芬兰 (Finland) 17 - Chain-Proxy
   - 🇫🇮 芬兰 (Finland) 18 - Chain-Proxy
-  - 🇫🇮 芬兰 (Finland) 19 - Chain-Proxy
-  - 🇫🇮 芬兰 (Finland) 20 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -297,7 +276,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 16 - Chain-Proxy
   - 🇫🇮 芬兰 (Finland) 17 - Chain-Proxy
   - 🇫🇮 芬兰 (Finland) 18 - Chain-Proxy
-  - 🇫🇮 芬兰 (Finland) 19 - Chain-Proxy
-  - 🇫🇮 芬兰 (Finland) 20 - Chain-Proxy
 rules:
 - MATCH,PROXIES

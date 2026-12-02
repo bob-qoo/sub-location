@@ -5,12 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - Chain-Proxy
-  server: 45.144.164.241
-  port: 1081
+  server: 91.184.248.36
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ilo6o4xrzbcphakg
+  type: vless
+  uuid: 1c0250ec-2dbc-40be-bd18-90b5e812ceaa
+  tls: true
+  servername: pg.fm6dw.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: pg.fm6dw.dpdns.org
 - name: 🇹🇭 泰国 (Thailand) 02 - Chain-Proxy
   server: 108.138.26.63
   port: 80
@@ -22,21 +30,6 @@ proxies:
     path: /tikvpn2/
     headers:
       Host: d27g7kjkk3cw22.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 03 - Chain-Proxy
-  server: 195.58.46.231
-  port: 443
-  udp: true
-  type: vless
-  uuid: bbb945a6-7d16-4099-b802-d3a7ccebd3ca
-  tls: true
-  reality-opts:
-    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
-    short-id: b8abb26d3cfadcfb
-  servername: node43.lmdscdn.ru
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: livestreamcontent
 proxy-groups:
 - name: PROXIES
   type: select
@@ -44,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇹🇭 泰国 (Thailand) 01 - Chain-Proxy
   - 🇹🇭 泰国 (Thailand) 02 - Chain-Proxy
-  - 🇹🇭 泰国 (Thailand) 03 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -52,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇹🇭 泰国 (Thailand) 01 - Chain-Proxy
   - 🇹🇭 泰国 (Thailand) 02 - Chain-Proxy
-  - 🇹🇭 泰国 (Thailand) 03 - Chain-Proxy
 rules:
 - MATCH,PROXIES

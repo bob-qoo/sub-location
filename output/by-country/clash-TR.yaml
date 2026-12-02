@@ -5,33 +5,47 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
-  server: 172.67.209.246
+  server: 107.181.155.208
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+- name: 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  server: 5.175.136.248
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 287ad9d1-692f-4db1-b6cd-972239afcfea
+  sni: parcelgamma.ratethatrestaurant.org
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
+  server: 194.146.47.107
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 287ad9d1-692f-4db1-b6cd-972239afcfea
+  sni: summitroot.cleanfoodshop.org
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy
+  server: t.shadowcrow.ir
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR
+- name: 🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy
+  server: still-bar-5702.vpnetwork3567.workers.dev
   port: 443
   udp: true
   type: vless
-  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  uuid: 963A4918-A630-29DA-A873-093CDF8AD784
   tls: true
-  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  servername: still-bar-5702.vpnetwork3567.workers.dev
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
-    headers:
-      Host: rezblheru5ds.8cznx9eeukls.workers.dev
-- name: 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
-  server: 37.221.76.117
-  port: 2093
-  udp: true
-  type: vless
-  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
-    short-id: 8a9725533854a7e8
-  servername: www.apple.com
-  client-fingerprint: firefox
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +53,9 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
   - 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -46,5 +63,8 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
   - 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy
 rules:
 - MATCH,PROXIES

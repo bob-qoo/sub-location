@@ -4,8 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "🇺🇸 美国 (United States) 01 (家宽) - Chain-Proxy",
+      "server": "104.21.13.229",
+      "server_port": 443,
+      "uuid": "5f11c240-89df-494c-9c81-8b619023bb58",
+      "tls": {
+        "enabled": true,
+        "server_name": "789156.xyz",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "789156.xyz"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇸 美国 (United States) 02 (家宽) - Chain-Proxy",
       "server": "12.217.32.106",
       "server_port": 443,
       "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
@@ -20,14 +38,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - Chain-Proxy"
+        "🇺🇸 美国 (United States) 01 (家宽) - Chain-Proxy",
+        "🇺🇸 美国 (United States) 02 (家宽) - Chain-Proxy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - Chain-Proxy"
+        "🇺🇸 美国 (United States) 01 (家宽) - Chain-Proxy",
+        "🇺🇸 美国 (United States) 02 (家宽) - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

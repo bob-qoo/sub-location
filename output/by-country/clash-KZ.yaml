@@ -5,63 +5,11 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - Chain-Proxy
-  server: 185.99.96.81
+  server: kz1.stich.my
   port: 443
   udp: true
   type: vless
-  uuid: 3b97a1fb-c3c3-0002-82bf-0fb60af4f50e
-  tls: true
-  servername: edgequote.comparecarprices.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /media/ws/
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy
-  server: kz1.my-cdn.org
-  port: 443
-  udp: true
-  type: hysteria2
-  password: b71c9fb5-fcdd-427e-816a-15dd2e511829
-  sni: kz1.my-cdn.org
-  skip-cert-verify: false
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - Chain-Proxy
-  server: n51.neproxy.net
-  port: 443
-  udp: true
-  type: hysteria2
-  password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k
-  sni: n51.neproxy.net
-  skip-cert-verify: false
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - Chain-Proxy
-  server: 3h-kazakhstan1.09vpn.com
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - Chain-Proxy
-  server: 109.248.170.119
-  port: 13447
-  udp: true
-  type: vless
-  uuid: b573cefb-7bc7-4a42-b407-b8b534e66773
-  tls: true
-  reality-opts:
-    public-key: _0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE
-    short-id: '83'
-  servername: yahoo.com
-  client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - Chain-Proxy
-  server: 45.151.30.201
-  port: 443
-  udp: true
-  type: vless
-  uuid: f624ec4d-3a6e-4ef9-9409-089c5fa8b0b7
+  uuid: f02406d4-d795-4366-9799-c8186d6c026e
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -69,7 +17,15 @@ proxies:
     short-id: 305321c34191f1f3
   servername: kz1.stich.my
   client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - Chain-Proxy
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy
+  server: 94.198.220.229
+  port: 443
+  udp: true
+  type: hysteria2
+  password: b71c9fb5-fcdd-427e-816a-15dd2e511829
+  sni: kz1.my-cdn.org
+  skip-cert-verify: false
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - Chain-Proxy
   server: 38.107.234.57
   port: 80
   udp: true
@@ -82,6 +38,56 @@ proxies:
     path: /vmess/
     headers:
       Host: 3h-kazakhstan1.09vpn.com
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - Chain-Proxy
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: 38.107.234.57
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - Chain-Proxy
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - Chain-Proxy
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - Chain-Proxy
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: google.com
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 08 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -106,8 +112,6 @@ proxies:
   network: ws
   ws-opts:
     path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 10 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -145,6 +149,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vmess/
+    headers:
+      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 13 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -157,7 +163,7 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: google.com
+      Host: viber.com
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 14 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -169,6 +175,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vmess/
+    headers:
+      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 15 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -203,7 +211,7 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: viber.com
+      Host: google.com
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 18 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -216,8 +224,19 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+      Host: 3h-kazakhstan1.09vpn.com
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 19 - Chain-Proxy
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 20 - Chain-Proxy
   server: 38.107.234.57
   port: 80
   udp: true
@@ -230,42 +249,7 @@ proxies:
     path: /vmess/
     headers:
       Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 20 - Chain-Proxy
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 21 - Chain-Proxy
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 22 - Chain-Proxy
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 23 - Chain-Proxy
   server: 38.107.234.57
   port: 80
   udp: true
@@ -278,6 +262,30 @@ proxies:
     path: /vmess/
     headers:
       Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 22 - Chain-Proxy
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 64
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 23 - Chain-Proxy
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 24 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -289,6 +297,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vmess/
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 25 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -301,8 +311,21 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+      Host: 38.107.234.57
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 26 - Chain-Proxy
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 64
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 27 - Chain-Proxy
   server: 38.107.234.57
   port: 80
   udp: true
@@ -315,17 +338,6 @@ proxies:
     path: /vmess/
     headers:
       Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 27 - Chain-Proxy
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 28 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -348,8 +360,6 @@ proxies:
   network: ws
   ws-opts:
     path: /vmess/
-    headers:
-      Host: 38.107.234.57
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 30 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -362,7 +372,7 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: 38.107.234.57
+      Host: viber.com
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 31 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -388,7 +398,7 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: viber.com
+      Host: google.com
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 33 - Chain-Proxy
   server: 38.107.234.57
   port: 80
@@ -401,107 +411,31 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: viber.com
+      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 34 - Chain-Proxy
-  server: 38.107.234.57
-  port: 80
+  server: 109.248.170.119
+  port: 13447
   udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
+  type: vless
+  uuid: b573cefb-7bc7-4a42-b407-b8b534e66773
+  tls: true
+  reality-opts:
+    public-key: _0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE
+    short-id: '83'
+  servername: yahoo.com
+  client-fingerprint: chrome
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 35 - Chain-Proxy
   server: 38.107.234.57
-  port: 80
+  port: 8443
   udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  servername: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /vmess/
-    headers:
-      Host: google.com
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 36 - Chain-Proxy
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 37 - Chain-Proxy
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 38 - Chain-Proxy
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 64
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 39 - Chain-Proxy
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 40 - Chain-Proxy
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 64
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 41 - Chain-Proxy
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+    path: /vless/
 proxy-groups:
 - name: PROXIES
   type: select
@@ -542,12 +476,6 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 33 - Chain-Proxy
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 34 - Chain-Proxy
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 35 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 36 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 37 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 38 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 39 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 40 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 41 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -588,11 +516,5 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 33 - Chain-Proxy
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 34 - Chain-Proxy
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 35 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 36 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 37 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 38 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 39 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 40 - Chain-Proxy
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 41 - Chain-Proxy
 rules:
 - MATCH,PROXIES

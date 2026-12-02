@@ -4,12 +4,27 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 01 - Chain-Proxy",
-      "server": "45.144.164.241",
-      "server_port": 1081,
-      "method": "chacha20-ietf-poly1305",
-      "password": "ilo6o4xrzbcphakg"
+      "server": "91.184.248.36",
+      "server_port": 443,
+      "uuid": "1c0250ec-2dbc-40be-bd18-90b5e812ceaa",
+      "tls": {
+        "enabled": true,
+        "server_name": "pg.fm6dw.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2048",
+        "headers": {
+          "Host": "pg.fm6dw.dpdns.org"
+        }
+      }
     },
     {
       "type": "vless",
@@ -26,37 +41,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 03 - Chain-Proxy",
-      "server": "195.58.46.231",
-      "server_port": 443,
-      "uuid": "bbb945a6-7d16-4099-b802-d3a7ccebd3ca",
-      "tls": {
-        "enabled": true,
-        "server_name": "node43.lmdscdn.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA",
-          "short_id": "b8abb26d3cfadcfb"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "livestreamcontent"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇭 泰国 (Thailand) 01 - Chain-Proxy",
-        "🇹🇭 泰国 (Thailand) 02 - Chain-Proxy",
-        "🇹🇭 泰国 (Thailand) 03 - Chain-Proxy"
+        "🇹🇭 泰国 (Thailand) 02 - Chain-Proxy"
       ]
     },
     {
@@ -64,8 +54,7 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇭 泰国 (Thailand) 01 - Chain-Proxy",
-        "🇹🇭 泰国 (Thailand) 02 - Chain-Proxy",
-        "🇹🇭 泰国 (Thailand) 03 - Chain-Proxy"
+        "🇹🇭 泰国 (Thailand) 02 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

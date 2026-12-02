@@ -19,6 +19,14 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
 - name: 🇦🇹 奥地利 (Austria) 03 - Chain-Proxy
+  server: 144.31.129.93
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 287ad9d1-692f-4db1-b6cd-972239afcfea
+  sni: smoothreceipt.dost-self.co.uk
+  skip-cert-verify: false
+- name: 🇦🇹 奥地利 (Austria) 04 - Chain-Proxy
   server: 154.47.19.225
   port: 1270
   udp: true
@@ -29,7 +37,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇦🇹 奥地利 (Austria) 04 - Chain-Proxy
+- name: 🇦🇹 奥地利 (Austria) 05 - Chain-Proxy
   server: 172.67.199.12
   port: 443
   udp: true
@@ -43,6 +51,20 @@ proxies:
     path: /
     headers:
       Host: ancient-haze-d203.vpnetwork3567.workers.dev
+- name: 🇦🇹 奥地利 (Austria) 06 - Chain-Proxy
+  server: 185.232.171.125
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  tls: true
+  servername: senflarelink-node-wj1gsa.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /flow=fp=chrome
+    headers:
+      Host: senflarelink-node-wj1gsa.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,6 +74,8 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 02 - Chain-Proxy
   - 🇦🇹 奥地利 (Austria) 03 - Chain-Proxy
   - 🇦🇹 奥地利 (Austria) 04 - Chain-Proxy
+  - 🇦🇹 奥地利 (Austria) 05 - Chain-Proxy
+  - 🇦🇹 奥地利 (Austria) 06 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,5 +85,7 @@ proxy-groups:
   - 🇦🇹 奥地利 (Austria) 02 - Chain-Proxy
   - 🇦🇹 奥地利 (Austria) 03 - Chain-Proxy
   - 🇦🇹 奥地利 (Austria) 04 - Chain-Proxy
+  - 🇦🇹 奥地利 (Austria) 05 - Chain-Proxy
+  - 🇦🇹 奥地利 (Austria) 06 - Chain-Proxy
 rules:
 - MATCH,PROXIES

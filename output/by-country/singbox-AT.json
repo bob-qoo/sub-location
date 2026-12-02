@@ -20,8 +20,20 @@
       "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     },
     {
-      "type": "vmess",
+      "type": "hysteria2",
       "tag": "🇦🇹 奥地利 (Austria) 03 - Chain-Proxy",
+      "server": "144.31.129.93",
+      "server_port": 443,
+      "password": "287ad9d1-692f-4db1-b6cd-972239afcfea",
+      "tls": {
+        "enabled": true,
+        "server_name": "smoothreceipt.dost-self.co.uk",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 04 - Chain-Proxy",
       "server": "154.47.19.225",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -34,7 +46,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇹 奥地利 (Austria) 04 - Chain-Proxy",
+      "tag": "🇦🇹 奥地利 (Austria) 05 - Chain-Proxy",
       "server": "172.67.199.12",
       "server_port": 443,
       "uuid": "963A4918-A630-29DA-A873-093CDF8AD784",
@@ -55,6 +67,25 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇦🇹 奥地利 (Austria) 06 - Chain-Proxy",
+      "server": "185.232.171.125",
+      "server_port": 8443,
+      "uuid": "b69cf773-da16-486e-afce-a45b94f998b3",
+      "tls": {
+        "enabled": true,
+        "server_name": "senflarelink-node-wj1gsa.pages.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/flow=fp=chrome",
+        "headers": {
+          "Host": "senflarelink-node-wj1gsa.pages.dev"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -62,7 +93,9 @@
         "🇦🇹 奥地利 (Austria) 01 - Chain-Proxy",
         "🇦🇹 奥地利 (Austria) 02 - Chain-Proxy",
         "🇦🇹 奥地利 (Austria) 03 - Chain-Proxy",
-        "🇦🇹 奥地利 (Austria) 04 - Chain-Proxy"
+        "🇦🇹 奥地利 (Austria) 04 - Chain-Proxy",
+        "🇦🇹 奥地利 (Austria) 05 - Chain-Proxy",
+        "🇦🇹 奥地利 (Austria) 06 - Chain-Proxy"
       ]
     },
     {
@@ -72,7 +105,9 @@
         "🇦🇹 奥地利 (Austria) 01 - Chain-Proxy",
         "🇦🇹 奥地利 (Austria) 02 - Chain-Proxy",
         "🇦🇹 奥地利 (Austria) 03 - Chain-Proxy",
-        "🇦🇹 奥地利 (Austria) 04 - Chain-Proxy"
+        "🇦🇹 奥地利 (Austria) 04 - Chain-Proxy",
+        "🇦🇹 奥地利 (Austria) 05 - Chain-Proxy",
+        "🇦🇹 奥地利 (Austria) 06 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

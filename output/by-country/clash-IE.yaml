@@ -4,32 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01 - Chain-Proxy
-  server: 172.66.160.120
-  port: 2053
+- name: 🇮🇪 爱尔兰 (Ireland) 01 - Chain-Proxy
+  server: 162.159.160.72
+  port: 8443
   udp: true
   type: vless
-  uuid: 235a314a-d480-520e-fcd2-9820cc7b57b9
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
   tls: true
-  servername: demsnp.welnax.ir
+  servername: senflarelink-node-wj1gsa.pages.dev
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /d0420e4972
+    path: /flow=fp=chrome
     headers:
-      Host: demsnp.welnax.ir
+      Host: senflarelink-node-wj1gsa.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01 - Chain-Proxy
+  - 🇮🇪 爱尔兰 (Ireland) 01 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01 - Chain-Proxy
+  - 🇮🇪 爱尔兰 (Ireland) 01 - Chain-Proxy
 rules:
 - MATCH,PROXIES

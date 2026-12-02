@@ -5,21 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇩 印尼 (Indonesia) 01 (移动家宽) - Chain-Proxy",
-      "server": "130.94.95.126",
+      "tag": "🇮🇷 IR 01 - Chain-Proxy",
+      "server": "5.35.89.180",
       "server_port": 443,
-      "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
+      "uuid": "fb721937-6284-0006-9cbd-c3ba2cb66b4a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "navi.bankrate.com",
+        "server_name": "5-35-89-180.sslip.io",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc",
-          "short_id": "2da72ce6"
+          "fingerprint": "safari"
         }
       }
     },
@@ -28,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 印尼 (Indonesia) 01 (移动家宽) - Chain-Proxy"
+        "🇮🇷 IR 01 - Chain-Proxy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 印尼 (Indonesia) 01 (移动家宽) - Chain-Proxy"
+        "🇮🇷 IR 01 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -6,6 +6,20 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 - Chain-Proxy",
+      "server": "45.144.234.157",
+      "server_port": 14430,
+      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "45.144.234.157"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 02 - Chain-Proxy",
       "server": "144.31.119.115",
       "server_port": 4443,
       "uuid": "a7c34591-cc3c-49fb-a270-6f4ef8e12de3",
@@ -25,16 +39,45 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇫🇮 芬兰 (Finland) 02 - Chain-Proxy",
-      "server": "85.155.226.232",
-      "server_port": 33,
-      "method": "chacha20-ietf-poly1305",
-      "password": "BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ"
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 03 - Chain-Proxy",
+      "server": "89.167.80.209",
+      "server_port": 443,
+      "uuid": "87bd811a-09d0-4eb8-a391-2d3b739ab4c3",
+      "tls": {
+        "enabled": true,
+        "server_name": "edge-test-01.arrowinout.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03 - Chain-Proxy",
+      "tag": "🇫🇮 芬兰 (Finland) 04 - Chain-Proxy",
+      "server": "201.58.176.19",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson9.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8",
+          "short_id": "06df4d3e93672c24"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 05 - Chain-Proxy",
       "server": "77.90.161.15",
       "server_port": 443,
       "uuid": "0bd8c571-79e9-413a-8d82-e59ee8654834",
@@ -42,9 +85,6 @@
         "enabled": true,
         "server_name": "help-b8i3.saffronheath.org",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -57,28 +97,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 04 - Chain-Proxy",
-      "server": "185.70.223.43",
-      "server_port": 443,
-      "uuid": "89f55644-6d2c-4e65-8cab-ff72f2d78746",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "conf.emaar.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "n6uqg76Ky-Vl-HUDF_iwZTaK3L_iQ_YoFP92U8PPYS0",
-          "short_id": "6d2a8e5f1b9c3704"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 05 - Chain-Proxy",
+      "tag": "🇫🇮 芬兰 (Finland) 06 - Chain-Proxy",
       "server": "95.216.27.15",
       "server_port": 2053,
       "uuid": "3e8e7ad0-ec18-474c-b17a-d225418218dc",
@@ -98,54 +117,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 06 - Chain-Proxy",
-      "server": "48.102.201.124",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson11.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE",
-          "short_id": "a16c828fc2b70207"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 07 - Chain-Proxy",
-      "server": "45.144.234.157",
-      "server_port": 14430,
-      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "45.144.234.157"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇫🇮 芬兰 (Finland) 08 - Chain-Proxy",
-      "server": "45.88.12.202",
-      "server_port": 443,
-      "password": "lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k",
-      "tls": {
-        "enabled": true,
-        "server_name": "n55.neproxy.net",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 09 - Chain-Proxy",
       "server": "83.143.112.79",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -166,28 +138,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 10 - Chain-Proxy",
-      "server": "201.58.176.19",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson9.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8",
-          "short_id": "06df4d3e93672c24"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 11 - Chain-Proxy",
+      "tag": "🇫🇮 芬兰 (Finland) 08 - Chain-Proxy",
       "server": "48.102.138.212",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -208,7 +159,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 12 - Chain-Proxy",
+      "tag": "🇫🇮 芬兰 (Finland) 09 - Chain-Proxy",
+      "server": "48.102.201.124",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson11.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE",
+          "short_id": "a16c828fc2b70207"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 10 - Chain-Proxy",
       "server": "31.76.21.252",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -218,7 +190,7 @@
         "server_name": "lesson5.schoolpizorbz.xyz",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -229,28 +201,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 13 - Chain-Proxy",
-      "server": "212.87.222.53",
-      "server_port": 443,
-      "uuid": "21b483a0-7463-48a5-b586-b45c75746bfe",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "2988fct.fi19.h1clayd.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "QMeLTdN_Y2aTOFgK60hpVFRGi9DHMciGTp1JHAytFnk",
-          "short_id": "c47890ee1df3f1a8"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 14 - Chain-Proxy",
+      "tag": "🇫🇮 芬兰 (Finland) 11 - Chain-Proxy",
       "server": "13.141.36.22",
       "server_port": 443,
       "uuid": "c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f",
@@ -269,8 +220,20 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇫🇮 芬兰 (Finland) 12 - Chain-Proxy",
+      "server": "152.234.218.196",
+      "server_port": 443,
+      "password": "fbc6b9d3-92fe-4937-9e73-5a9a75263a9c",
+      "tls": {
+        "enabled": true,
+        "server_name": "media.embrofree.org",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 15 - Chain-Proxy",
+      "tag": "🇫🇮 芬兰 (Finland) 13 - Chain-Proxy",
       "server": "2.27.122.255",
       "server_port": 443,
       "uuid": "e307f400-d65e-4afd-bfe2-9a54deca5678",
@@ -291,54 +254,13 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 16 - Chain-Proxy",
-      "server": "92.242.165.10",
-      "server_port": 2083,
-      "uuid": "75b517db-1f97-4bda-a479-863d988c31a0",
-      "tls": {
-        "enabled": true,
-        "server_name": "speedtestmark.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless-ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 17 - Chain-Proxy",
-      "server": "31.76.8.195",
+      "tag": "🇫🇮 芬兰 (Finland) 14 - Chain-Proxy",
+      "server": "77.232.140.7",
       "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
+      "uuid": "50414e45-4c5f-5a45-5553-5a447647929f",
       "tls": {
         "enabled": true,
-        "server_name": "lesson12.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg",
-          "short_id": "ae3cdc4eca7374a8"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 18 - Chain-Proxy",
-      "server": "89.22.224.146",
-      "server_port": 43788,
-      "uuid": "49a6eeaf-7dbf-4aa5-ba21-b36cd47e724e",
-      "tls": {
-        "enabled": true,
-        "server_name": "kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev",
+        "server_name": "bbz1x6eau6gs.88bahpu62r.workers.dev",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -347,15 +269,59 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/@Marisa_kristi",
+        "path": "/stream/PANEL_ZEUS/5a447647929f",
         "headers": {
-          "Host": "kqjifhg9rw.tradsc8p9xp7wxyqmc1wy0ah.workers.dev"
+          "Host": "bbz1x6eau6gs.88bahpu62r.workers.dev"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 19 - Chain-Proxy",
+      "tag": "🇫🇮 芬兰 (Finland) 15 - Chain-Proxy",
+      "server": "de.storevpn.shop",
+      "server_port": 22452,
+      "uuid": "8dd0c62b-1dbb-4801-9cc4-f32d962a6444",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rv0ikVw4F0sDiSOkXuM7yxBx0aRZbZXwR1zTC7js-Hs",
+          "short_id": "afe2fadccfee4514"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 16 - Chain-Proxy",
+      "server": "83.219.97.75",
+      "server_port": 443,
+      "uuid": "1c0250ec-2dbc-40be-bd18-90b5e812ceaa",
+      "tls": {
+        "enabled": true,
+        "server_name": "pg.fm6dw.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2048",
+        "headers": {
+          "Host": "pg.fm6dw.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 17 - Chain-Proxy",
       "server": "31.77.17.137",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -365,7 +331,7 @@
         "server_name": "lesson6.schoolpizorbz.xyz",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -375,19 +341,24 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇫🇮 芬兰 (Finland) 20 - Chain-Proxy",
-      "server": "msl-fl-100.marshonet.store",
-      "server_port": 8228,
-      "password": "gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB",
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 18 - Chain-Proxy",
+      "server": "lesson12.schoolpizorbz.xyz",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "msl-fl-100.marshonet.store",
-        "insecure": false
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "trgrpc"
+        "server_name": "lesson12.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg",
+          "short_id": "ae3cdc4eca7374a8"
+        }
       }
     },
     {
@@ -412,9 +383,7 @@
         "🇫🇮 芬兰 (Finland) 15 - Chain-Proxy",
         "🇫🇮 芬兰 (Finland) 16 - Chain-Proxy",
         "🇫🇮 芬兰 (Finland) 17 - Chain-Proxy",
-        "🇫🇮 芬兰 (Finland) 18 - Chain-Proxy",
-        "🇫🇮 芬兰 (Finland) 19 - Chain-Proxy",
-        "🇫🇮 芬兰 (Finland) 20 - Chain-Proxy"
+        "🇫🇮 芬兰 (Finland) 18 - Chain-Proxy"
       ]
     },
     {
@@ -438,9 +407,7 @@
         "🇫🇮 芬兰 (Finland) 15 - Chain-Proxy",
         "🇫🇮 芬兰 (Finland) 16 - Chain-Proxy",
         "🇫🇮 芬兰 (Finland) 17 - Chain-Proxy",
-        "🇫🇮 芬兰 (Finland) 18 - Chain-Proxy",
-        "🇫🇮 芬兰 (Finland) 19 - Chain-Proxy",
-        "🇫🇮 芬兰 (Finland) 20 - Chain-Proxy"
+        "🇫🇮 芬兰 (Finland) 18 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

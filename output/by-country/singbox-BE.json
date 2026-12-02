@@ -4,28 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🌐 其他地区 (Other) 01 - Chain-Proxy",
-      "server": "172.66.160.120",
-      "server_port": 2053,
-      "uuid": "235a314a-d480-520e-fcd2-9820cc7b57b9",
+      "type": "trojan",
+      "tag": "🇧🇪 比利时 (Belgium) 01 - Chain-Proxy",
+      "server": "muddy-frost-4e2d.vpnetwork3567.workers.dev",
+      "server_port": 443,
+      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
       "tls": {
         "enabled": true,
-        "server_name": "demsnp.welnax.ir",
+        "server_name": "muddy-frost-4e2d.vpnetwork3567.workers.dev",
         "insecure": false,
         "alpn": [
           "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        ]
       },
       "transport": {
         "type": "ws",
-        "path": "/d0420e4972",
+        "path": "/",
         "headers": {
-          "Host": "demsnp.welnax.ir"
+          "Host": "muddy-frost-4e2d.vpnetwork3567.workers.dev"
         }
       }
     },
@@ -34,14 +30,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - Chain-Proxy"
+        "🇧🇪 比利时 (Belgium) 01 - Chain-Proxy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - Chain-Proxy"
+        "🇧🇪 比利时 (Belgium) 01 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
