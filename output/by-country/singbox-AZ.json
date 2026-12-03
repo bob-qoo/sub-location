@@ -4,24 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇧🇪 比利时 (Belgium) 01 - Chain-Proxy",
-      "server": "muddy-frost-4e2d.vpnetwork3567.workers.dev",
+      "type": "vless",
+      "tag": "🇦🇿 阿塞拜疆 (Azerbaijan) 01 - Chain-Proxy",
+      "server": "104.239.72.115",
       "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "uuid": "50414e45-4c5f-5a45-5553-280b0a7588b1",
       "tls": {
         "enabled": true,
-        "server_name": "muddy-frost-4e2d.vpnetwork3567.workers.dev",
+        "server_name": "2rzim6eyu4cs.eizekdesu9es.workers.dev",
         "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/stream/PANEL_ZEUS/280b0a7588b1/loc-3",
         "headers": {
-          "Host": "muddy-frost-4e2d.vpnetwork3567.workers.dev"
+          "Host": "2rzim6eyu4cs.eizekdesu9es.workers.dev"
         }
       }
     },
@@ -30,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇪 比利时 (Belgium) 01 - Chain-Proxy"
+        "🇦🇿 阿塞拜疆 (Azerbaijan) 01 - Chain-Proxy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇪 比利时 (Belgium) 01 - Chain-Proxy"
+        "🇦🇿 阿塞拜疆 (Azerbaijan) 01 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

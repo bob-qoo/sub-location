@@ -13,9 +13,6 @@
         "enabled": true,
         "server_name": "1v5Vp5jsQ611A5dsm.PAges.dEV",
         "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -38,68 +35,75 @@
       "tls": {
         "enabled": true,
         "server_name": "a7x2a06a22.boredgamings.xyz",
-        "insecure": false
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ]
       }
     },
     {
-      "type": "hysteria2",
+      "type": "tuic",
       "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - Chain-Proxy",
-      "server": "7b0450c8-tmm5c0-trg4wh-z65w.hk3.hyhuawei.com",
+      "server": "8c09515a-tk7400-tlvq5w-1jcwu.pccw3.hyhuawei.com",
       "server_port": 443,
-      "password": "a2313fba-74a6-11ed-a8bf-f23c91cfbbc9",
+      "uuid": "f93486ce-cc84-11ed-9e98-f23c913c8d2b",
+      "password": "f93486ce-cc84-11ed-9e98-f23c913c8d2b",
+      "congestion_control": "bbr",
+      "udp_relay_mode": "native",
       "tls": {
         "enabled": true,
-        "server_name": "7b0450c8-tmm5c0-trg4wh-z65w.hk3.hyhuawei.com",
+        "server_name": "",
+        "insecure": false,
+        "alpn": [
+          "h3"
+        ]
+      }
+    },
+    {
+      "type": "tuic",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy",
+      "server": "0b72b57d-tpneo0-tqdv24-19xg1.pccw6.hyhuawei.com",
+      "server_port": 443,
+      "uuid": "e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9",
+      "password": "e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9",
+      "congestion_control": "bbr",
+      "udp_relay_mode": "native",
+      "tls": {
+        "enabled": true,
+        "server_name": "0b72b57d-tpneo0-tqdv24-19xg1.pccw6.hyhuawei.com",
+        "insecure": false,
+        "alpn": [
+          "h3"
+        ]
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy",
+      "server": "755802e4-tmm5c0-trnd2c-jjv2.hk3.hyhuawei.com",
+      "server_port": 443,
+      "password": "31676725-b0fd-fed2-c857-2da8ce5a6e4f",
+      "tls": {
+        "enabled": true,
+        "server_name": "755802e4-tmm5c0-trnd2c-jjv2.hk3.hyhuawei.com",
         "insecure": true
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy",
-      "server": "203.198.86.142",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - Chain-Proxy",
+      "server": "baa8300e-tpneo0-tug19l-1go3q.nw4.hyhuawei.com",
       "server_port": 443,
-      "password": "2ec58858-976b-11ea-82ef-f23c9164ca5d",
+      "password": "19dd9c70-e4a5-11ed-8347-f23c9164ca5d",
       "tls": {
         "enabled": true,
-        "server_name": "7358e0a3-tpneo0-tph9hh-tng5.nw4.hyhuawei.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - Chain-Proxy",
-      "server": "dog-tw.kunlun01dns.com",
-      "server_port": 21037,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
-    },
-    {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - Chain-Proxy",
-      "server": "er8u54dh.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "tls": {
-        "enabled": true,
-        "server_name": "px.ads.linkedin.com",
+        "server_name": "baa8300e-tpneo0-tug19l-1go3q.nw4.hyhuawei.com",
         "insecure": true
       }
     },
     {
       "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - Chain-Proxy",
-      "server": "rtifgjdr.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 08 (家宽) - Chain-Proxy",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - Chain-Proxy",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -111,8 +115,8 @@
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 09 (家宽) - Chain-Proxy",
-      "server": "ibsdsf.df6h451rh.xin",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - Chain-Proxy",
+      "server": "rtifgjdr.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
       "tls": {
@@ -122,26 +126,27 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 10 (家宽) - Chain-Proxy",
-      "server": "188.114.97.1",
+      "type": "anytls",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 09 (家宽) - Chain-Proxy",
+      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
       "server_port": 443,
-      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "password": "0324fbc29561",
       "tls": {
         "enabled": true,
-        "server_name": "orc.a56.me",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdnws",
-        "headers": {
-          "Host": "orc.a56.me"
-        }
+        "server_name": "px.ads.linkedin.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 10 (家宽) - Chain-Proxy",
+      "server": "a54ge.df6h451rh.xin",
+      "server_port": 443,
+      "password": "0324fbc29561",
+      "tls": {
+        "enabled": true,
+        "server_name": "docs.microsoft.com",
+        "insecure": true
       }
     },
     {
@@ -153,12 +158,12 @@
         "🇺🇸 美国 (United States) 02 (家宽) - Chain-Proxy",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - Chain-Proxy",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - Chain-Proxy",
-        "🇭🇰 中国香港 (Hong Kong) 08 (家宽) - Chain-Proxy",
-        "🇭🇰 中国香港 (Hong Kong) 09 (家宽) - Chain-Proxy",
-        "🇰🇷 韩国 (South Korea) 10 (家宽) - Chain-Proxy"
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy",
+        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - Chain-Proxy",
+        "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - Chain-Proxy",
+        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - Chain-Proxy",
+        "🇹🇼 中国台湾 (Taiwan) 09 (家宽) - Chain-Proxy",
+        "🇹🇼 中国台湾 (Taiwan) 10 (家宽) - Chain-Proxy"
       ]
     },
     {
@@ -169,12 +174,12 @@
         "🇺🇸 美国 (United States) 02 (家宽) - Chain-Proxy",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - Chain-Proxy",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - Chain-Proxy",
-        "🇭🇰 中国香港 (Hong Kong) 08 (家宽) - Chain-Proxy",
-        "🇭🇰 中国香港 (Hong Kong) 09 (家宽) - Chain-Proxy",
-        "🇰🇷 韩国 (South Korea) 10 (家宽) - Chain-Proxy"
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy",
+        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - Chain-Proxy",
+        "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - Chain-Proxy",
+        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - Chain-Proxy",
+        "🇹🇼 中国台湾 (Taiwan) 09 (家宽) - Chain-Proxy",
+        "🇹🇼 中国台湾 (Taiwan) 10 (家宽) - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -16,19 +16,32 @@ proxies:
     headers:
       Host: xn--alspeedtest.net.onlinewebsite24.ir
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
-  server: 5.1.40.51
-  port: 2083
+  server: 31.58.212.76
+  port: 8443
   udp: true
   type: vless
-  uuid: defca4fe-8922-40e6-8544-046b44ad2b4c
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
   tls: true
-  servername: onecloudstream.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vless-ws
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+  servername: frames.larchstatic.com
+  client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
+  server: 168.113.141.142
+  port: 443
+  udp: true
+  type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+  servername: frames.larchstatic.com
+  client-fingerprint: firefox
+- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy
   server: 104.21.75.4
   port: 443
   udp: true
@@ -51,6 +64,7 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -59,5 +73,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
+  - 🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy
 rules:
 - MATCH,PROXIES

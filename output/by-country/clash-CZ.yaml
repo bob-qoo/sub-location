@@ -31,18 +31,20 @@ proxies:
   ws-opts:
     path: /vless-ws
 - name: 🇨🇿 捷克 (Czech) 03 - Chain-Proxy
-  server: cz-next.mediastvor.cc
+  server: 5.253.189.215
   port: 443
   udp: true
   type: vless
-  uuid: 4f4bc670-df6b-4d6e-9e38-547199bd184c
+  uuid: 1c0250ec-2dbc-40be-bd18-90b5e812ceaa
   tls: true
-  servername: cz-next.mediastvor.cc
+  servername: pg.fm6dw.dpdns.org
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: r7Kp4mN9tQ2v
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: pg.fm6dw.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select

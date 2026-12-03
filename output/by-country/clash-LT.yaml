@@ -13,11 +13,11 @@ proxies:
   password: 37Z4TFCYhfxcpc9Q
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - Chain-Proxy
   server: 195.238.126.20
-  port: 9045
+  port: 9002
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
+  password: b8KkNDjEd5QqFyRm
 - name: 🇱🇹 立陶宛 (Lithuania) 03 - Chain-Proxy
   server: 195.238.126.20
   port: 9012
@@ -34,59 +34,32 @@ proxies:
   password: M3t2ZEQcMGRWBjRa
 - name: 🇱🇹 立陶宛 (Lithuania) 05 - Chain-Proxy
   server: 195.238.126.20
-  port: 9078
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: JCJpbRbQZNw9XFZG
-- name: 🇱🇹 立陶宛 (Lithuania) 06 - Chain-Proxy
-  server: 195.238.126.20
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
-- name: 🇱🇹 立陶宛 (Lithuania) 07 - Chain-Proxy
-  server: 195.238.126.20
   port: 9001
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: UkXRsXvR6buDMG2Y
-- name: 🇱🇹 立陶宛 (Lithuania) 08 - Chain-Proxy
-  server: 195.238.126.20
-  port: 9008
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: y9VURyNzJWNRYEGQ
-- name: 🇱🇹 立陶宛 (Lithuania) 09 - Chain-Proxy
+- name: 🇱🇹 立陶宛 (Lithuania) 06 - Chain-Proxy
   server: 195.238.126.84
   port: 9039
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: qYEN5HX4JKeVCdEC
-- name: 🇱🇹 立陶宛 (Lithuania) 10 - Chain-Proxy
+- name: 🇱🇹 立陶宛 (Lithuania) 07 - Chain-Proxy
   server: 195.238.126.20
-  port: 9002
+  port: 9008
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: b8KkNDjEd5QqFyRm
-- name: 🇱🇹 立陶宛 (Lithuania) 11 - Chain-Proxy
-  server: 45.15.179.54
-  port: 443
+  password: y9VURyNzJWNRYEGQ
+- name: 🇱🇹 立陶宛 (Lithuania) 08 - Chain-Proxy
+  server: 195.238.126.20
+  port: 9045
   udp: true
-  type: vless
-  uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho
-    short-id: 9c145a27121cb35b
-  servername: 8e6bb6t.lt4.h1clayd.click
-  client-fingerprint: firefox
+  type: ss
+  cipher: aes-256-cfb
+  password: Lp27rqyJq72bZsqX
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,9 +73,6 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 06 - Chain-Proxy
   - 🇱🇹 立陶宛 (Lithuania) 07 - Chain-Proxy
   - 🇱🇹 立陶宛 (Lithuania) 08 - Chain-Proxy
-  - 🇱🇹 立陶宛 (Lithuania) 09 - Chain-Proxy
-  - 🇱🇹 立陶宛 (Lithuania) 10 - Chain-Proxy
-  - 🇱🇹 立陶宛 (Lithuania) 11 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -116,8 +86,5 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 06 - Chain-Proxy
   - 🇱🇹 立陶宛 (Lithuania) 07 - Chain-Proxy
   - 🇱🇹 立陶宛 (Lithuania) 08 - Chain-Proxy
-  - 🇱🇹 立陶宛 (Lithuania) 09 - Chain-Proxy
-  - 🇱🇹 立陶宛 (Lithuania) 10 - Chain-Proxy
-  - 🇱🇹 立陶宛 (Lithuania) 11 - Chain-Proxy
 rules:
 - MATCH,PROXIES
