@@ -4,22 +4,37 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 - Chain-Proxy",
-      "server": "dog-tw.kunlun01dns.com",
-      "server_port": 21036,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
+      "server": "156.245.236.104",
+      "server_port": 59317,
+      "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
+      "transport": {
+        "type": "ws",
+        "path": "/adac6223"
+      }
     },
     {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy",
+      "server": "103.115.109.49",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - Chain-Proxy",
       "server": "160.187.100.109",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "off",
+        "server_name": "vpn-tw-002.fastervpn.world",
         "insecure": true
       }
     },
@@ -29,7 +44,8 @@
       "outbounds": [
         "auto",
         "🇹🇼 中国台湾 (Taiwan) 01 - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy"
+        "🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy",
+        "🇹🇼 中国台湾 (Taiwan) 03 - Chain-Proxy"
       ]
     },
     {
@@ -37,7 +53,8 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇼 中国台湾 (Taiwan) 01 - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy"
+        "🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy",
+        "🇹🇼 中国台湾 (Taiwan) 03 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
