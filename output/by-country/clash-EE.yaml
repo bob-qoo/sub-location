@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - Chain-Proxy
-  server: render.com
-  port: 2095
-  udp: true
-  type: vless
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
   server: 2.27.243.120
   port: 443
   udp: true
@@ -30,36 +19,17 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
-  server: 172.67.209.246
-  port: 443
-  udp: true
-  type: vless
-  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
-  tls: true
-  servername: rezblheru5ds.8cznx9eeukls.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
-    headers:
-      Host: rezblheru5ds.8cznx9eeukls.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - Chain-Proxy
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - Chain-Proxy
-  - 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
 rules:
 - MATCH,PROXIES

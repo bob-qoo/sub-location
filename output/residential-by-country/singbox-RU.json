@@ -5,20 +5,24 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 01 - Chain-Proxy",
-      "server": "162.159.160.72",
-      "server_port": 8443,
-      "uuid": "b69cf773-da16-486e-afce-a45b94f998b3",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 (家宽) - Chain-Proxy",
+      "server": "188.114.97.1",
+      "server_port": 443,
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
       "tls": {
         "enabled": true,
-        "server_name": "senflarelink-node-wj1gsa.pages.dev",
-        "insecure": false
+        "server_name": "orc.a56.me",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/flow=fp=chrome",
+        "path": "/cdnws",
         "headers": {
-          "Host": "senflarelink-node-wj1gsa.pages.dev"
+          "Host": "orc.a56.me"
         }
       }
     },
@@ -27,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 爱尔兰 (Ireland) 01 - Chain-Proxy"
+        "🇷🇺 俄罗斯 (Russia) 01 (家宽) - Chain-Proxy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 爱尔兰 (Ireland) 01 - Chain-Proxy"
+        "🇷🇺 俄罗斯 (Russia) 01 (家宽) - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

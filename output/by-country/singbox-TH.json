@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇨🇳 CN 01 - Chain-Proxy",
-      "server": "39.108.113.127",
-      "server_port": 10086,
-      "uuid": "a625d148-e988-4008-b957-e9051a6371d2",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
+      "type": "trojan",
+      "tag": "🇹🇭 泰国 (Thailand) 01 - Chain-Proxy",
+      "server": "sclass-01.catcat321.com",
+      "server_port": 20006,
+      "password": "7ad79fc1-d708-45cb-8bfc-a3cbe1400957",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com",
+        "insecure": false
       }
     },
     {
@@ -20,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇳 CN 01 - Chain-Proxy"
+        "🇹🇭 泰国 (Thailand) 01 - Chain-Proxy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇳 CN 01 - Chain-Proxy"
+        "🇹🇭 泰国 (Thailand) 01 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

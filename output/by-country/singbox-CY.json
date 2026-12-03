@@ -15,7 +15,7 @@
         "server_name": "f309e0t.fi24.h1clayd.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
