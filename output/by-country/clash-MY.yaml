@@ -5,18 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 马来西亚 (Malaysia) 01 - Chain-Proxy
-  server: my1.oh-node.com
+  server: 47.254.200.156
   port: 443
   udp: true
-  type: vless
-  uuid: 1eb1ab2f-15d1-4a99-b824-fc329ac45640
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PJjtKzpZHwxP7GD1fq_UkdWgHaW4IenVRcZuZEgMmmQ
-    short-id: c9873452e00ba0bd
-  servername: www.setel.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
 proxy-groups:
 - name: PROXIES
   type: select

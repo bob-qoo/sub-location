@@ -5,25 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
-  server: 37.221.76.116
-  port: 2090
+  server: 188.132.174.237
+  port: 55164
   udp: true
   type: vless
-  uuid: f131d292-d3c2-42b3-bcea-f9712c31b303
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  server: board-02.ddnskunlun.com
+  port: 11998
+  udp: true
+  type: vmess
+  uuid: 4fa65799-694e-316b-b2d3-30c793777cbf
+  alterId: 0
+  cipher: auto
+- name: 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
+  server: 37.221.76.116
+  port: 2092
+  udp: true
+  type: vless
+  uuid: ca21222b-caf1-4418-b404-345ea713daa4
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk
-    short-id: bb472a184677af64
+    public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
+    short-id: 716b7eba38125f3a
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
-  server: tr.subscriptionservice.ir
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +38,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
   - 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,5 +46,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
   - 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
 rules:
 - MATCH,PROXIES

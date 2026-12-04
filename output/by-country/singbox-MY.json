@@ -4,25 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01 - Chain-Proxy",
-      "server": "my1.oh-node.com",
+      "server": "47.254.200.156",
       "server_port": 443,
-      "uuid": "1eb1ab2f-15d1-4a99-b824-fc329ac45640",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.setel.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "PJjtKzpZHwxP7GD1fq_UkdWgHaW4IenVRcZuZEgMmmQ",
-          "short_id": "c9873452e00ba0bd"
-        }
-      }
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     },
     {
       "type": "selector",
