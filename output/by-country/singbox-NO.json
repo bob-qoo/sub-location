@@ -5,25 +5,25 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇧🇿 BZ 01 - Chain-Proxy",
-      "server": "104.21.26.207",
-      "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-647c99716a54",
+      "tag": "🇳🇴 挪威 (Norway) 01 - Chain-Proxy",
+      "server": "87.120.104.205",
+      "server_port": 8080,
+      "uuid": "b59f2a1e-e9a0-4faf-b04f-196a3ddabff3",
       "tls": {
         "enabled": true,
-        "server_name": "1pzep5e9up1s.b7zk1gewun8s.workers.dev",
-        "insecure": false,
+        "server_name": "cdn.shopify.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BdP6J16lFLZtQKwujGOU-EF0sDsKPxM6GREJTxo3mlE",
+          "short_id": "e4"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/647c99716a54/loc-0",
-        "headers": {
-          "Host": "1pzep5e9up1s.b7zk1gewun8s.workers.dev"
-        }
+        "type": "grpc"
       }
     },
     {
@@ -31,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇿 BZ 01 - Chain-Proxy"
+        "🇳🇴 挪威 (Norway) 01 - Chain-Proxy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇿 BZ 01 - Chain-Proxy"
+        "🇳🇴 挪威 (Norway) 01 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

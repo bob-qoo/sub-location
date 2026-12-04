@@ -5,68 +5,151 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - Chain-Proxy
-  server: 8.216.9.190
+  server: 8.216.17.19
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 02 - Chain-Proxy
-  server: 8.216.9.41
+  server: 8.216.9.217
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 03 - Chain-Proxy
-  server: 168.110.21.56
-  port: 18461
+  server: 8.216.15.30
+  port: 5555
   udp: true
-  type: vless
-  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 04 - Chain-Proxy
+  server: 168.138.205.100
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇯🇵 日本 (Japan) 05 - Chain-Proxy
+  server: 8.216.9.154
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 06 - Chain-Proxy
+  server: 8.216.8.176
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 07 - Chain-Proxy
+  server: 8.216.14.14
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 08 - Chain-Proxy
+  server: 8.209.236.164
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 09 - Chain-Proxy
   server: 47.74.9.21
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
-- name: 🇯🇵 日本 (Japan) 05 - Chain-Proxy
+- name: 🇯🇵 日本 (Japan) 10 - Chain-Proxy
+  server: 8.209.249.205
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 11 - Chain-Proxy
+  server: 8.211.174.60
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 12 - Chain-Proxy
+  server: 8.209.198.176
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 13 - Chain-Proxy
+  server: 8.209.222.150
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 14 - Chain-Proxy
+  server: 47.74.27.11
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 15 - Chain-Proxy
   server: 103.106.228.33
   port: 17938
   udp: true
   type: ss
   cipher: aes-128-gcm
   password: 2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3
-- name: 🇯🇵 日本 (Japan) 06 - Chain-Proxy
-  server: 104.105.139.38
+- name: 🇯🇵 日本 (Japan) 16 - Chain-Proxy
+  server: de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com
   port: 443
   udp: true
   type: tuic
   uuid: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
   password: cd1b0ae0-4010-11ee-953a-f23c9164ca5d
   sni: de0bc027-teisg0-thtg7i-1lkt0.jp5.hyhuawei.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   congestion-controller: bbr
   udp-relay-mode: native
   alpn:
   - h3
-- name: 🇯🇵 日本 (Japan) 07 - Chain-Proxy
-  server: jpa.123069.xyz
-  port: 53758
+- name: 🇯🇵 日本 (Japan) 17 - Chain-Proxy
+  server: 168.110.21.56
+  port: 18461
+  udp: true
+  type: vless
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
+- name: 🇯🇵 日本 (Japan) 18 - Chain-Proxy
+  server: 8.216.15.46
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 19 - Chain-Proxy
+  server: a.xstupid.com
+  port: 443
   udp: true
   type: ss
   cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: 🇯🇵 日本 (Japan) 08 - Chain-Proxy
-  server: glso9xa-g01.jp02-e3-vm0.entry.fr0528.art
-  port: 11773
+  password: nz5ZH0UdJ3ETvoF48hSwtxbp
+- name: 🇯🇵 日本 (Japan) 20 - Chain-Proxy
+  server: 84.247.155.196
+  port: 443
   udp: true
-  type: vmess
-  uuid: 1a9f857f-9a07-3a8c-a155-f9ab3c457343
-  alterId: 1
-  cipher: auto
-- name: 🇯🇵 日本 (Japan) 09 - Chain-Proxy
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵 日本 (Japan) 21 - Chain-Proxy
   server: 168.110.63.247
   port: 8081
   udp: true
@@ -77,7 +160,17 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-- name: 🇯🇵 日本 (Japan) 10 - Chain-Proxy
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 22 - Chain-Proxy
+  server: jpk.wentibuxiaobuda.xyz
+  port: 9443
+  udp: true
+  type: trojan
+  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
+  sni: jpk.wentibuxiaobuda.xyz
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 23 - Chain-Proxy
   server: 158.101.151.157
   port: 443
   udp: true
@@ -89,24 +182,8 @@ proxies:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 11 - Chain-Proxy
-  server: 209.33.171.73
-  port: 443
-  udp: true
-  type: hysteria2
-  password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
-  sni: counterorder.newbuzideas.org
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 12 - Chain-Proxy
-  server: jpk.wentibuxiaobuda.xyz
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
-  sni: jpk.wentibuxiaobuda.xyz
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 13 - Chain-Proxy
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 24 - Chain-Proxy
   server: 168.138.43.75
   port: 80
   udp: true
@@ -117,7 +194,17 @@ proxies:
   network: ws
   ws-opts:
     path: /cctv13.m3u8
-- name: 🇯🇵 日本 (Japan) 14 - Chain-Proxy
+    headers:
+      Host: jp01.a0a.xyz
+- name: 🇯🇵 日本 (Japan) 25 - Chain-Proxy
+  server: 156.246.93.237
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
+  sni: jpk.wentibuxiaobuda.xyz
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 26 - Chain-Proxy
   server: 161.33.20.255
   port: 8880
   udp: true
@@ -128,67 +215,15 @@ proxies:
   network: ws
   ws-opts:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 15 - Chain-Proxy
-  server: jpk.wentibuxiaobuda.xyz
-  port: 9443
+- name: 🇯🇵 日本 (Japan) 27 - Chain-Proxy
+  server: 209.33.171.73
+  port: 443
   udp: true
-  type: trojan
-  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
-  sni: jpk.wentibuxiaobuda.xyz
+  type: hysteria2
+  password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
+  sni: counterorder.newbuzideas.org
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 16 - Chain-Proxy
-  server: ddrr1.tube-cat.com
-  port: 15238
-  udp: true
-  type: trojan
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  sni: r.jp7.cat.bilibili.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 17 - Chain-Proxy
-  server: xinbulongdong.com
-  port: 443
-  udp: true
-  type: trojan
-  password: +vuY9gGdZ/h7Yk4Q
-  sni: xinbulongdong.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 18 - Chain-Proxy
-  server: 139.162.91.137
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  tls: true
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 19 - Chain-Proxy
-  server: 139.162.91.182
-  port: 443
-  udp: true
-  type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  tls: true
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 20 - Chain-Proxy
+- name: 🇯🇵 日本 (Japan) 28 - Chain-Proxy
   server: 139.162.91.247
   port: 443
   udp: true
@@ -205,56 +240,134 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 21 - Chain-Proxy
-  server: ddrr2.tube-cat.com
-  port: 31771
-  udp: true
-  type: trojan
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  sni: r.jp12.cat.bilibili.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 22 - Chain-Proxy
-  server: 45.32.57.15
-  port: 8443
+- name: 🇯🇵 日本 (Japan) 29 - Chain-Proxy
+  server: 139.162.91.137
+  port: 443
   udp: true
   type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
   tls: true
-  servername: senflarelink-node-nwz76h.pages.dev
-  skip-cert-verify: false
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /fp=chrome
+    path: /ws
     headers:
-      Host: senflarelink-node-nwz76h.pages.dev
-- name: 🇯🇵 日本 (Japan) 23 - Chain-Proxy
-  server: ddrr2.tube-cat.com
-  port: 40465
-  udp: true
-  type: trojan
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  sni: r.jp13.cat.bilibili.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 24 - Chain-Proxy
-  server: 84.247.155.196
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 30 - Chain-Proxy
+  server: 139.162.91.182
   port: 443
+  udp: true
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 31 - Chain-Proxy
+  server: 45.76.100.165
+  port: 443
+  udp: true
+  type: vless
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  tls: true
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 32 - Chain-Proxy
+  server: 84.247.155.196
+  port: 80
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
-- name: 🇯🇵 日本 (Japan) 25 - Chain-Proxy
-  server: gls7yp6-g01.jp03-j7-vm0.entry.fr0528.art
-  port: 21581
+- name: 🇯🇵 日本 (Japan) 33 - Chain-Proxy
+  server: 172.105.197.24
+  port: 443
+  udp: true
+  type: vless
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  tls: true
+  reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 34 - Chain-Proxy
+  server: 139.162.91.235
+  port: 443
+  udp: true
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  tls: true
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 35 - Chain-Proxy
+  server: dog-jp.kunlun01dns.com
+  port: 21014
   udp: true
   type: vmess
-  uuid: 1a9f857f-9a07-3a8c-a155-f9ab3c457343
-  alterId: 1
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
   cipher: auto
-  tls: true
-  servername: gls7yp6-g01.jp03-j7-vm0.entry.fr0528.art
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 26 - Chain-Proxy
-  server: 168.107.36.135
+- name: 🇯🇵 日本 (Japan) 36 - Chain-Proxy
+  server: jp.sth-outline.giize.com
+  port: 1081
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: JGDTowVz1zQjcA3II5u6mA
+- name: 🇯🇵 日本 (Japan) 37 - Chain-Proxy
+  server: dog-jp.kunlun01dns.com
+  port: 21016
+  udp: true
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+- name: 🇯🇵 日本 (Japan) 38 - Chain-Proxy
+  server: 172.111.146.64
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+- name: 🇯🇵 日本 (Japan) 39 - Chain-Proxy
+  server: 104.21.6.186
   port: 443
   udp: true
   type: vless
@@ -265,17 +378,10 @@ proxies:
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 27 - Chain-Proxy
-  server: 84.247.155.196
-  port: 80
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-- name: 🇯🇵 日本 (Japan) 28 - Chain-Proxy
+- name: 🇯🇵 日本 (Japan) 40 - Chain-Proxy
   server: 140.238.55.215
   port: 46935
   udp: true
@@ -288,25 +394,6 @@ proxies:
     short-id: e582410c5e3ccd68
   servername: yahoo.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 29 - Chain-Proxy
-  server: a.xstupid.com
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: nz5ZH0UdJ3ETvoF48hSwtxbp
-- name: 🇯🇵 日本 (Japan) 30 - Chain-Proxy
-  server: 153.51.181.39
-  port: 8564
-  udp: true
-  type: vless
-  uuid: 45e72885-29f1-4c0c-9438-25bf94be843f
-  tls: true
-  reality-opts:
-    public-key: Gpdne8YtXBkJPh6lUnFJrJWTr6TKV5M4jPu6PmtMcD0
-    short-id: a5e3f092
-  servername: www.kernel.org
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -342,6 +429,16 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 28 - Chain-Proxy
   - 🇯🇵 日本 (Japan) 29 - Chain-Proxy
   - 🇯🇵 日本 (Japan) 30 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 31 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 32 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 33 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 34 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 35 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 36 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 37 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 38 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 39 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 40 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -377,5 +474,15 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 28 - Chain-Proxy
   - 🇯🇵 日本 (Japan) 29 - Chain-Proxy
   - 🇯🇵 日本 (Japan) 30 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 31 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 32 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 33 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 34 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 35 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 36 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 37 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 38 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 39 - Chain-Proxy
+  - 🇯🇵 日本 (Japan) 40 - Chain-Proxy
 rules:
 - MATCH,PROXIES

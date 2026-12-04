@@ -6,22 +6,48 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
-      "server": "188.132.174.237",
-      "server_port": 55164,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+      "server": "107.181.155.169",
+      "server_port": 2053,
+      "uuid": "93178bce-030e-4a0a-b71e-db6af366b18c",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "YynIutFBi6ePQoPRDP8F4GM327aVUaMQ6hiUvhV20CA",
+          "short_id": "e0ff21cc0684170b"
+        }
+      }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
-      "server": "board-02.ddnskunlun.com",
-      "server_port": 11998,
-      "uuid": "4fa65799-694e-316b-b2d3-30c793777cbf",
-      "security": "auto"
+      "server": "37.221.76.117",
+      "server_port": 2088,
+      "uuid": "74821d64-581c-4461-b92d-d61827ab7452",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo",
+          "short_id": "66d62ef550107695"
+        }
+      }
     },
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
-      "server": "37.221.76.116",
+      "server": "37.221.76.117",
       "server_port": 2092,
       "uuid": "ca21222b-caf1-4418-b404-345ea713daa4",
       "flow": "xtls-rprx-vision",
@@ -40,13 +66,35 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+      "server": "37.221.76.116",
+      "server_port": 2092,
+      "uuid": "ca21222b-caf1-4418-b404-345ea713daa4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI",
+          "short_id": "716b7eba38125f3a"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
-        "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy"
+        "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy"
       ]
     },
     {
@@ -55,7 +103,8 @@
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
-        "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy"
+        "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
