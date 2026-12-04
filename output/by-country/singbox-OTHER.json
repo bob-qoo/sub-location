@@ -6,7 +6,7 @@
     {
       "type": "vmess",
       "tag": "🌐 其他地区 (Other) 01 - Chain-Proxy",
-      "server": "104.21.80.180",
+      "server": "188.114.96.3",
       "server_port": 443,
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
       "security": "auto",
@@ -26,77 +26,20 @@
     {
       "type": "vmess",
       "tag": "🌐 其他地区 (Other) 02 - Chain-Proxy",
-      "server": "172.67.156.116",
+      "server": "188.114.96.3",
       "server_port": 443,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
       "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
+        "server_name": "oliv.beauty",
         "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/ws",
+        "path": "linkvws",
         "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 03 - Chain-Proxy",
-      "server": "104.27.0.1",
-      "server_port": 443,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 04 - Chain-Proxy",
-      "server": "104.27.0.1",
-      "server_port": 443,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 05 - Chain-Proxy",
-      "server": "104.27.0.1",
-      "server_port": 443,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
+          "Host": "oliv.beauty"
         }
       }
     },
@@ -106,10 +49,7 @@
       "outbounds": [
         "auto",
         "🌐 其他地区 (Other) 01 - Chain-Proxy",
-        "🌐 其他地区 (Other) 02 - Chain-Proxy",
-        "🌐 其他地区 (Other) 03 - Chain-Proxy",
-        "🌐 其他地区 (Other) 04 - Chain-Proxy",
-        "🌐 其他地区 (Other) 05 - Chain-Proxy"
+        "🌐 其他地区 (Other) 02 - Chain-Proxy"
       ]
     },
     {
@@ -117,10 +57,7 @@
       "tag": "auto",
       "outbounds": [
         "🌐 其他地区 (Other) 01 - Chain-Proxy",
-        "🌐 其他地区 (Other) 02 - Chain-Proxy",
-        "🌐 其他地区 (Other) 03 - Chain-Proxy",
-        "🌐 其他地区 (Other) 04 - Chain-Proxy",
-        "🌐 其他地区 (Other) 05 - Chain-Proxy"
+        "🌐 其他地区 (Other) 02 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

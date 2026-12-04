@@ -15,7 +15,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -25,35 +25,14 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy",
-      "server": "188.225.78.4",
-      "server_port": 443,
-      "uuid": "84b37a7d-9197-4468-8db2-bf43946ea038",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "s4.lorecloude.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "OYVtWnqVgPRCwPtEjE9pWX-iy_fdXtuDn1DfkvsXNB0",
-          "short_id": ""
-        }
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy",
       "server": "185.156.44.99",
       "server_port": 443,
       "password": "gf1:gfhysteria2024",
       "tls": {
         "enabled": true,
-        "server_name": "www.amazon.com",
+        "server_name": "185.156.44.99",
         "insecure": true
       }
     },
@@ -63,8 +42,7 @@
       "outbounds": [
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy",
-        "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy",
-        "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy"
+        "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy"
       ]
     },
     {
@@ -72,8 +50,7 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy",
-        "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy",
-        "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy"
+        "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

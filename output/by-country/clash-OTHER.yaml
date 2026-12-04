@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - Chain-Proxy
-  server: 104.21.80.180
+  server: 188.114.96.3
   port: 443
   udp: true
   type: vmess
@@ -21,67 +21,21 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 02 - Chain-Proxy
-  server: 172.67.156.116
+  server: 188.114.96.3
   port: 443
   udp: true
   type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   alterId: 0
   cipher: auto
   tls: true
-  servername: vmess.lbw666.dpdns.org
+  servername: oliv.beauty
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /ws
+    path: linkvws
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 03 - Chain-Proxy
-  server: 104.27.0.1
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - Chain-Proxy
-  server: 104.27.0.1
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🌐 其他地区 (Other) 05 - Chain-Proxy
-  server: 104.27.0.1
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: oliv.beauty
 proxy-groups:
 - name: PROXIES
   type: select
@@ -89,9 +43,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - Chain-Proxy
   - 🌐 其他地区 (Other) 02 - Chain-Proxy
-  - 🌐 其他地区 (Other) 03 - Chain-Proxy
-  - 🌐 其他地区 (Other) 04 - Chain-Proxy
-  - 🌐 其他地区 (Other) 05 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -99,8 +50,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - Chain-Proxy
   - 🌐 其他地区 (Other) 02 - Chain-Proxy
-  - 🌐 其他地区 (Other) 03 - Chain-Proxy
-  - 🌐 其他地区 (Other) 04 - Chain-Proxy
-  - 🌐 其他地区 (Other) 05 - Chain-Proxy
 rules:
 - MATCH,PROXIES

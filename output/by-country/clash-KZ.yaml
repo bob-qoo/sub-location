@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - Chain-Proxy
+  server: kz1.my-cdn.org
+  port: 443
+  udp: true
+  type: hysteria2
+  password: b71c9fb5-fcdd-427e-816a-15dd2e511829
+  sni: kz1.my-cdn.org
+  skip-cert-verify: false
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy
   server: 109.248.170.119
   port: 13447
   udp: true
@@ -15,22 +23,7 @@ proxies:
     public-key: _0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE
     short-id: '83'
   servername: yahoo.com
-  client-fingerprint: chrome
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy
-  server: 3h-kazakhstan1.09vpn.com
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
-  tls: true
-  servername: 3h-kazakhstan1.09vpn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

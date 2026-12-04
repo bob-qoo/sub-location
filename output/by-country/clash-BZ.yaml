@@ -4,31 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 (家宽) - Chain-Proxy
-  server: 172.64.88.98
+- name: 🇧🇿 BZ 01 - Chain-Proxy
+  server: 104.21.26.207
   port: 443
   udp: true
   type: vless
-  uuid: afa524de-2b93-4be9-b846-6bc88d8a2ce1
+  uuid: 50414e45-4c5f-5a45-5553-647c99716a54
   tls: true
-  servername: 1v5Vp5jsQ611A5dsm.PAges.dEV
+  servername: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /vl/fbo164EXEqNcjQ9WdWcK?ed=2560fp=chrome
+    path: /stream/PANEL_ZEUS/647c99716a54/loc-0
     headers:
-      Host: 1v5Vp5jsQ611A5dsm.PAges.dEV
+      Host: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 (家宽) - Chain-Proxy
+  - 🇧🇿 BZ 01 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 (家宽) - Chain-Proxy
+  - 🇧🇿 BZ 01 - Chain-Proxy
 rules:
 - MATCH,PROXIES

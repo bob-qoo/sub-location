@@ -27,32 +27,6 @@ proxies:
   grpc-opts:
     grpc-service-name: stats.v1.MetricsService
 - name: 🇸🇪 瑞典 (Sweden) 03 - Chain-Proxy
-  server: 5.178.109.174
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
-- name: 🇸🇪 瑞典 (Sweden) 04 - Chain-Proxy
-  server: f1a8d9g.se5.h1clayd.shop
-  port: 443
-  udp: true
-  type: vless
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
-  tls: true
-  reality-opts:
-    public-key: 69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg
-    short-id: 4a77484861415543
-  servername: f1a8d9g.se5.h1clayd.shop
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5cf02f416c89
-- name: 🇸🇪 瑞典 (Sweden) 05 - Chain-Proxy
   server: 62.93.166.184
   port: 1270
   udp: true
@@ -63,8 +37,32 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 04 - Chain-Proxy
+  server: 62.93.166.155
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ios
+- name: 🇸🇪 瑞典 (Sweden) 05 - Chain-Proxy
+  server: 138.199.55.230
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 06 - Chain-Proxy
-  server: 138.199.55.246
+  server: 62.93.166.168
   port: 52014
   udp: true
   type: vless
@@ -77,31 +75,20 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 07 - Chain-Proxy
-  server: 62.93.166.168
-  port: 52014
+  server: 144.31.179.230
+  port: 2053
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 623727ae-abe1-45e8-b839-e338289d8b9a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
+    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
+    short-id: cc981b746a300649
+  servername: www.samsung.com
+  client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 08 - Chain-Proxy
-  server: 138.199.55.230
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 09 - Chain-Proxy
-  server: 62.93.166.155
+  server: 138.199.55.246
   port: 52014
   udp: true
   type: vless
@@ -112,8 +99,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇪 瑞典 (Sweden) 10 - Chain-Proxy
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 09 - Chain-Proxy
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -126,18 +113,17 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 11 - Chain-Proxy
-  server: 6d0d3ct.se1.h1clayd.click
-  port: 443
+- name: 🇸🇪 瑞典 (Sweden) 10 - Chain-Proxy
+  server: 5.178.109.174
+  port: 14430
   udp: true
   type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  tls: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se1.h1clayd.click
-  client-fingerprint: ''
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 5.178.109.174
 proxy-groups:
 - name: PROXIES
   type: select
@@ -153,7 +139,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 08 - Chain-Proxy
   - 🇸🇪 瑞典 (Sweden) 09 - Chain-Proxy
   - 🇸🇪 瑞典 (Sweden) 10 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 11 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -169,6 +154,5 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 08 - Chain-Proxy
   - 🇸🇪 瑞典 (Sweden) 09 - Chain-Proxy
   - 🇸🇪 瑞典 (Sweden) 10 - Chain-Proxy
-  - 🇸🇪 瑞典 (Sweden) 11 - Chain-Proxy
 rules:
 - MATCH,PROXIES
