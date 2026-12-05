@@ -4,12 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇨🇳 CN 01 - Chain-Proxy",
-      "server": "103.115.17.193",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "3f0WaDdGrH08WaAjYUSHsn"
+      "server": "39.108.113.127",
+      "server_port": 10086,
+      "uuid": "7875fe17-1cd0-400c-a693-feb163f3b24a",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
+      }
     },
     {
       "type": "vmess",

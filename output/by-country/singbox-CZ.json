@@ -4,43 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 01 - Chain-Proxy",
-      "server": "89.105.219.106",
-      "server_port": 8443,
-      "password": "2f0fccb6-4a86-4d9f-9e03-a2dfee6ed7f5",
-      "tls": {
-        "enabled": true,
-        "server_name": "speedtestmark.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 02 - Chain-Proxy",
-      "server": "153.76.190.31",
-      "server_port": 2083,
-      "uuid": "d6eb8a46-e6a4-4891-b22e-dfaa609c6afd",
-      "tls": {
-        "enabled": true,
-        "server_name": "speedtestmark.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless-ws",
-        "headers": {
-          "Host": "speedtestmark.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 03 - Chain-Proxy",
       "server": "109.238.94.140",
       "server_port": 8443,
       "uuid": "4fa0ca1b-0742-419d-8fd2-3f698e06b206",
@@ -60,13 +25,36 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 02 - Chain-Proxy",
+      "server": "187.52.45.179",
+      "server_port": 34812,
+      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
+      "tls": {
+        "enabled": true,
+        "server_name": "cz2.jetstoreapp.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU",
+          "short_id": "8643513c64b7f35e"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "7acacc2cc9d3"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇨🇿 捷克 (Czech) 01 - Chain-Proxy",
-        "🇨🇿 捷克 (Czech) 02 - Chain-Proxy",
-        "🇨🇿 捷克 (Czech) 03 - Chain-Proxy"
+        "🇨🇿 捷克 (Czech) 02 - Chain-Proxy"
       ]
     },
     {
@@ -74,8 +62,7 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇿 捷克 (Czech) 01 - Chain-Proxy",
-        "🇨🇿 捷克 (Czech) 02 - Chain-Proxy",
-        "🇨🇿 捷克 (Czech) 03 - Chain-Proxy"
+        "🇨🇿 捷克 (Czech) 02 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

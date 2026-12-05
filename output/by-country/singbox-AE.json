@@ -72,21 +72,25 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 06 - Chain-Proxy",
-      "server": "93.77.191.33",
-      "server_port": 8560,
-      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+      "server": "135.126.63.88",
+      "server_port": 38812,
+      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
       "tls": {
         "enabled": true,
-        "server_name": "www.asus.com",
+        "server_name": "ae.jetstoreapp.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM",
-          "short_id": "d8fb7d63"
+          "public_key": "OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk",
+          "short_id": "caf16a472b63e11b"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "8b42df25bd3a"
       }
     },
     {

@@ -6,82 +6,69 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - Chain-Proxy
   server: 5.188.181.201
-  port: 9020
+  port: 9042
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: BNmAXXxAHYpTRdzu
+  password: S7KwUu7yBy58S3Ga
 - name: 🇪🇸 西班牙 (Spain) 02 - Chain-Proxy
   server: 5.188.181.201
-  port: 9001
+  port: 9054
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
+  password: VcFuyXvND2yQWSFY
 - name: 🇪🇸 西班牙 (Spain) 03 - Chain-Proxy
-  server: 5.188.181.201
-  port: 9027
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
-- name: 🇪🇸 西班牙 (Spain) 04 - Chain-Proxy
-  server: 5.188.181.201
-  port: 9019
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
-- name: 🇪🇸 西班牙 (Spain) 05 - Chain-Proxy
-  server: 5.188.181.201
-  port: 9011
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-- name: 🇪🇸 西班牙 (Spain) 06 - Chain-Proxy
-  server: 5.188.181.201
-  port: 9003
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
-- name: 🇪🇸 西班牙 (Spain) 07 - Chain-Proxy
-  server: 5.188.181.201
-  port: 9000
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: a3GFYt36Sm82Vys9
-- name: 🇪🇸 西班牙 (Spain) 08 - Chain-Proxy
-  server: 108.181.121.178
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 09 - Chain-Proxy
-  server: 5.188.181.201
-  port: 9037
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: TN2YqghxeFDKZfLU
-- name: 🇪🇸 西班牙 (Spain) 10 - Chain-Proxy
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 11 - Chain-Proxy
+- name: 🇪🇸 西班牙 (Spain) 04 - Chain-Proxy
+  server: 108.181.121.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+- name: 🇪🇸 西班牙 (Spain) 05 - Chain-Proxy
   server: 5.188.181.201
-  port: 9029
+  port: 9020
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: dU3DSNS8wYPXzEKw
-- name: 🇪🇸 西班牙 (Spain) 12 - Chain-Proxy
+  password: BNmAXXxAHYpTRdzu
+- name: 🇪🇸 西班牙 (Spain) 06 - Chain-Proxy
+  server: 5.188.181.201
+  port: 9000
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: a3GFYt36Sm82Vys9
+- name: 🇪🇸 西班牙 (Spain) 07 - Chain-Proxy
+  server: 5.188.181.201
+  port: 9005
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: ZET59LF6DvCC8KVt
+- name: 🇪🇸 西班牙 (Spain) 08 - Chain-Proxy
+  server: 196.245.52.173
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  tls: true
+  reality-opts:
+    public-key: oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU
+    short-id: a682bd9b1dc20feb
+  servername: 035677g.es2.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: fd7b2ebfdde7
+- name: 🇪🇸 西班牙 (Spain) 09 - Chain-Proxy
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -92,8 +79,8 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 13 - Chain-Proxy
+  client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 10 - Chain-Proxy
   server: 212.227.235.66
   port: 8445
   udp: true
@@ -103,14 +90,7 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: BRSoROSPGCIHlaUB
-- name: 🇪🇸 西班牙 (Spain) 14 - Chain-Proxy
-  server: 5.188.181.201
-  port: 9014
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: KnJGad3FqTvjqbaX
-- name: 🇪🇸 西班牙 (Spain) 15 - Chain-Proxy
+- name: 🇪🇸 西班牙 (Spain) 11 - Chain-Proxy
   server: 196.242.3.9
   port: 443
   udp: true
@@ -122,59 +102,20 @@ proxies:
     short-id: 81aa48dc17a132ee
   servername: c12d96t.es7.h1clayd.click
   client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 16 - Chain-Proxy
-  server: 46.28.71.247
-  port: 443
+- name: 🇪🇸 西班牙 (Spain) 12 - Chain-Proxy
+  server: 13.143.137.15
+  port: 31001
   udp: true
   type: vless
-  uuid: 12c53e32-e589-47d6-b857-e4132294f767
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
-    short-id: 0dfc23fe80778c00
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 17 - Chain-Proxy
-  server: 46.28.71.247
-  port: 443
-  udp: true
-  type: vless
-  uuid: 12c53e32-e589-47d6-b857-e4132294f767
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
-    short-id: 0dfc23fe80778c00
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇪🇸 西班牙 (Spain) 18 - Chain-Proxy
-  server: 46.28.71.247
-  port: 443
-  udp: true
-  type: vless
-  uuid: 12c53e32-e589-47d6-b857-e4132294f767
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
-    short-id: 0dfc23fe80778c00
-  servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇪🇸 西班牙 (Spain) 19 - Chain-Proxy
-  server: 46.28.71.247
-  port: 443
-  udp: true
-  type: vless
-  uuid: 12c53e32-e589-47d6-b857-e4132294f767
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
-    short-id: 0dfc23fe80778c00
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 20 - Chain-Proxy
+    public-key: 2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc
+    short-id: 5bc6cbb663c9561d
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+  client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 13 - Chain-Proxy
   server: 46.28.71.247
   port: 443
   udp: true
@@ -205,13 +146,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 11 - Chain-Proxy
   - 🇪🇸 西班牙 (Spain) 12 - Chain-Proxy
   - 🇪🇸 西班牙 (Spain) 13 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 14 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 15 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 16 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 17 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 18 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 19 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 20 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -230,12 +164,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 11 - Chain-Proxy
   - 🇪🇸 西班牙 (Spain) 12 - Chain-Proxy
   - 🇪🇸 西班牙 (Spain) 13 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 14 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 15 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 16 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 17 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 18 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 19 - Chain-Proxy
-  - 🇪🇸 西班牙 (Spain) 20 - Chain-Proxy
 rules:
 - MATCH,PROXIES
