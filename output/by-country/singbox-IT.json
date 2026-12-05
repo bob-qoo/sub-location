@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 (Italy) 01 - Chain-Proxy",
-      "server": "202.50.253.63",
+      "server": "202.50.253.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 (Italy) 02 - Chain-Proxy",
-      "server": "202.50.253.72",
+      "server": "202.50.253.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,46 +30,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 (Italy) 04 - Chain-Proxy",
-      "server": "202.50.253.45",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 05 - Chain-Proxy",
-      "server": "202.50.253.54",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 06 - Chain-Proxy",
-      "server": "202.50.253.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 07 - Chain-Proxy",
-      "server": "202.50.253.27",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 08 - Chain-Proxy",
-      "server": "202.50.253.99",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 09 - Chain-Proxy",
       "server": "202.50.253.81",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -77,8 +37,48 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 05 - Chain-Proxy",
+      "server": "202.50.253.99",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 06 - Chain-Proxy",
+      "server": "185.164.175.81",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 07 - Chain-Proxy",
+      "server": "202.50.253.63",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 08 - Chain-Proxy",
+      "server": "202.50.253.72",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 09 - Chain-Proxy",
+      "server": "202.50.253.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇮🇹 意大利 (Italy) 10 - Chain-Proxy",
-      "server": "202.50.253.36",
+      "server": "202.50.253.54",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -86,6 +86,27 @@
     {
       "type": "vless",
       "tag": "🇮🇹 意大利 (Italy) 11 - Chain-Proxy",
+      "server": "217.60.56.76",
+      "server_port": 8443,
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "maps.larchstatic.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Z7M--MGYTA0aCYFr7hLafPyDxpNCagrCUh5Ra6ywHCI",
+          "short_id": "3fe053968bc3e763"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇹 意大利 (Italy) 12 - Chain-Proxy",
       "server": "217.60.57.76",
       "server_port": 8443,
       "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
@@ -106,7 +127,35 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 12 - Chain-Proxy",
+      "tag": "🇮🇹 意大利 (Italy) 13 - Chain-Proxy",
+      "server": "91.201.65.122",
+      "server_port": 9065,
+      "method": "aes-256-cfb",
+      "password": "PeHSHm5SqEjBuEXE"
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇹 意大利 (Italy) 14 - Chain-Proxy",
+      "server": "57.131.38.163",
+      "server_port": 2053,
+      "uuid": "06184d34-c8c0-403b-9df7-f5cbd865650f",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI",
+          "short_id": "26add55edd7d1e11"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 15 - Chain-Proxy",
       "server": "91.201.65.122",
       "server_port": 9092,
       "method": "aes-256-cfb",
@@ -114,7 +163,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 13 - Chain-Proxy",
+      "tag": "🇮🇹 意大利 (Italy) 16 - Chain-Proxy",
       "server": "91.201.65.122",
       "server_port": 9070,
       "method": "aes-256-cfb",
@@ -122,15 +171,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 14 - Chain-Proxy",
-      "server": "91.201.65.122",
-      "server_port": 9050,
-      "method": "aes-256-cfb",
-      "password": "FG5ddLsMPbV5CutE"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 15 - Chain-Proxy",
+      "tag": "🇮🇹 意大利 (Italy) 17 - Chain-Proxy",
       "server": "91.201.65.122",
       "server_port": 9039,
       "method": "aes-256-cfb",
@@ -138,31 +179,44 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 16 - Chain-Proxy",
-      "server": "91.201.65.122",
-      "server_port": 9059,
-      "method": "aes-256-cfb",
-      "password": "9XwYyZsK8SNzQDtY"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 17 - Chain-Proxy",
-      "server": "91.201.65.122",
-      "server_port": 9074,
-      "method": "aes-256-cfb",
-      "password": "p5wSkb2uM3pKSS3j"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇮🇹 意大利 (Italy) 18 - Chain-Proxy",
       "server": "91.201.65.122",
-      "server_port": 9065,
+      "server_port": 9053,
       "method": "aes-256-cfb",
-      "password": "PeHSHm5SqEjBuEXE"
+      "password": "SBM7R883jBmnqe6C"
     },
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 (Italy) 19 - Chain-Proxy",
+      "server": "202.50.253.36",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇹 意大利 (Italy) 20 - Chain-Proxy",
+      "server": "82.118.16.187",
+      "server_port": 443,
+      "uuid": "dc2259c4-388e-4285-ba18-df619b6672b6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
+          "short_id": "cd6065902eea7a02"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 21 - Chain-Proxy",
       "server": "91.201.65.122",
       "server_port": 9097,
       "method": "aes-256-cfb",
@@ -170,7 +224,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇹 意大利 (Italy) 20 - Chain-Proxy",
+      "tag": "🇮🇹 意大利 (Italy) 22 - Chain-Proxy",
       "server": "82.118.16.189",
       "server_port": 443,
       "uuid": "29f178f7-f96f-46ba-8fc0-bbcd690ba788",
@@ -180,7 +234,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "ios"
         },
         "reality": {
           "enabled": true,
@@ -191,40 +245,103 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 21 - Chain-Proxy",
+      "tag": "🇮🇹 意大利 (Italy) 23 - Chain-Proxy",
       "server": "91.201.65.122",
-      "server_port": 9053,
+      "server_port": 9059,
       "method": "aes-256-cfb",
-      "password": "SBM7R883jBmnqe6C"
+      "password": "9XwYyZsK8SNzQDtY"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 24 - Chain-Proxy",
+      "server": "91.201.65.122",
+      "server_port": 9050,
+      "method": "aes-256-cfb",
+      "password": "FG5ddLsMPbV5CutE"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 25 - Chain-Proxy",
+      "server": "91.201.65.122",
+      "server_port": 9074,
+      "method": "aes-256-cfb",
+      "password": "p5wSkb2uM3pKSS3j"
     },
     {
       "type": "vless",
-      "tag": "🇮🇹 意大利 (Italy) 22 - Chain-Proxy",
-      "server": "168.113.143.31",
+      "tag": "🇮🇹 意大利 (Italy) 26 - Chain-Proxy",
+      "server": "194.58.60.215",
       "server_port": 443,
-      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173",
-      "flow": "xtls-rprx-vision",
+      "uuid": "bbb7325b-e324-4bc5-a84c-d63bc1980891",
       "tls": {
         "enabled": true,
-        "server_name": "glyphs.larchstatic.com",
+        "server_name": "node43.lmdscdn.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM",
-          "short_id": "c41e35299956dfb4"
+          "public_key": "PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA",
+          "short_id": "3875a0b21c03c557"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "livestreamcontent"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇹 意大利 (Italy) 27 - Chain-Proxy",
+      "server": "93.77.191.33",
+      "server_port": 8553,
+      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.samsung.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI",
+          "short_id": "0c519095"
         }
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 23 - Chain-Proxy",
-      "server": "185.164.175.81",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "tag": "🇮🇹 意大利 (Italy) 28 - Chain-Proxy",
+      "server": "thumbs.plumstatic.com",
+      "server_port": 443,
+      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+      "tls": {
+        "enabled": true,
+        "server_name": "thumbs.plumstatic.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇮🇹 意大利 (Italy) 29 - Chain-Proxy",
+      "server": "152.89.168.51",
+      "server_port": 40000,
+      "password": "2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a",
+      "tls": {
+        "enabled": true,
+        "server_name": "genshin-v4-italy.damaoooo.com",
+        "insecure": false
+      }
     },
     {
       "type": "selector",
@@ -253,7 +370,13 @@
         "🇮🇹 意大利 (Italy) 20 - Chain-Proxy",
         "🇮🇹 意大利 (Italy) 21 - Chain-Proxy",
         "🇮🇹 意大利 (Italy) 22 - Chain-Proxy",
-        "🇮🇹 意大利 (Italy) 23 - Chain-Proxy"
+        "🇮🇹 意大利 (Italy) 23 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 24 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 25 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 26 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 27 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 28 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 29 - Chain-Proxy"
       ]
     },
     {
@@ -282,7 +405,13 @@
         "🇮🇹 意大利 (Italy) 20 - Chain-Proxy",
         "🇮🇹 意大利 (Italy) 21 - Chain-Proxy",
         "🇮🇹 意大利 (Italy) 22 - Chain-Proxy",
-        "🇮🇹 意大利 (Italy) 23 - Chain-Proxy"
+        "🇮🇹 意大利 (Italy) 23 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 24 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 25 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 26 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 27 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 28 - Chain-Proxy",
+        "🇮🇹 意大利 (Italy) 29 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

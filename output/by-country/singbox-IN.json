@@ -14,7 +14,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -31,7 +31,10 @@
       "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
       "transport": {
         "type": "ws",
-        "path": "/vless"
+        "path": "/vless",
+        "headers": {
+          "Host": "13.140.56.100"
+        }
       }
     },
     {
@@ -45,7 +48,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -57,6 +60,26 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 04 - Chain-Proxy",
+      "server": "cdn2.plumstatic.com",
+      "server_port": 443,
+      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn2.plumstatic.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 05 - Chain-Proxy",
       "server": "13.140.74.242",
       "server_port": 443,
       "uuid": "06a5afa1-2bbc-a5d1-1770-becd1089c636",
@@ -85,7 +108,8 @@
         "🇮🇳 印度 (India) 01 - Chain-Proxy",
         "🇮🇳 印度 (India) 02 - Chain-Proxy",
         "🇮🇳 印度 (India) 03 - Chain-Proxy",
-        "🇮🇳 印度 (India) 04 - Chain-Proxy"
+        "🇮🇳 印度 (India) 04 - Chain-Proxy",
+        "🇮🇳 印度 (India) 05 - Chain-Proxy"
       ]
     },
     {
@@ -95,7 +119,8 @@
         "🇮🇳 印度 (India) 01 - Chain-Proxy",
         "🇮🇳 印度 (India) 02 - Chain-Proxy",
         "🇮🇳 印度 (India) 03 - Chain-Proxy",
-        "🇮🇳 印度 (India) 04 - Chain-Proxy"
+        "🇮🇳 印度 (India) 04 - Chain-Proxy",
+        "🇮🇳 印度 (India) 05 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,13 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - Chain-Proxy
-  server: 117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com
+  server: 203.198.86.142
   port: 443
   udp: true
   type: hysteria2
-  password: 861726bb-c61a-b0e0-99fa-5ddfdcf21902
-  sni: 117776f2-tmm5c0-ttxkqc-e06r.hk3.hyhuawei.com
-  skip-cert-verify: true
+  password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
+  sni: d1d96090-tpneo0-tsr0v9-4lg6.nw4.hyhuawei.com
+  skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Chain-Proxy
   server: ibsdsf.df6h451rh.xin
   port: 443
@@ -28,6 +28,14 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy
+  server: 119.236.249.180
+  port: 443
+  udp: true
+  type: hysteria2
+  password: e3fdbd22-8c17-11ee-ace4-f23c913c8d2b
+  sni: 63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,6 +44,7 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +53,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy
 rules:
 - MATCH,PROXIES

@@ -15,7 +15,7 @@ proxies:
     public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇮🇳 印度 (India) 02 - Chain-Proxy
   server: 13.140.56.100
   port: 14430
@@ -25,6 +25,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
+    headers:
+      Host: 13.140.56.100
 - name: 🇮🇳 印度 (India) 03 - Chain-Proxy
   server: 178.212.35.198
   port: 443
@@ -36,8 +38,21 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: ''
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 04 - Chain-Proxy
+  server: cdn2.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  tls: true
+  servername: cdn2.plumstatic.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇮🇳 印度 (India) 05 - Chain-Proxy
   server: 13.140.74.242
   port: 443
   udp: true
@@ -61,6 +76,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - Chain-Proxy
   - 🇮🇳 印度 (India) 03 - Chain-Proxy
   - 🇮🇳 印度 (India) 04 - Chain-Proxy
+  - 🇮🇳 印度 (India) 05 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,5 +86,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - Chain-Proxy
   - 🇮🇳 印度 (India) 03 - Chain-Proxy
   - 🇮🇳 印度 (India) 04 - Chain-Proxy
+  - 🇮🇳 印度 (India) 05 - Chain-Proxy
 rules:
 - MATCH,PROXIES

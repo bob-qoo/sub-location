@@ -15,7 +15,7 @@
         "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -27,25 +27,6 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - Chain-Proxy",
-      "server": "45.145.56.134",
-      "server_port": 443,
-      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
-      "tls": {
-        "enabled": true,
-        "server_name": "de5.omgcloud.ru",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy",
       "server": "45.145.56.45",
       "server_port": 443,
       "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
@@ -67,21 +48,40 @@
     },
     {
       "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy",
+      "server": "45.145.56.134",
+      "server_port": 443,
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
+      "tls": {
+        "enabled": true,
+        "server_name": "de5.omgcloud.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy",
-      "server": "e89a95t.es4.nodegate.club",
+      "server": "ea22e7t.es4.nodegate.club",
       "server_port": 443,
       "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
       "tls": {
         "enabled": true,
-        "server_name": "e89a95t.es4.nodegate.club",
+        "server_name": "ea22e7t.es4.nodegate.club",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM",
-          "short_id": "8723d5f85a95359d"
+          "public_key": "tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8",
+          "short_id": "efe2b02155fac1e4"
         }
       }
     },
