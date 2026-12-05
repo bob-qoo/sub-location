@@ -13,14 +13,13 @@
         "enabled": true,
         "server_name": "1v5Vp5jsQ611A5dsm.PAges.dEV",
         "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "alpn": [
+          "http/1.1"
+        ]
       },
       "transport": {
         "type": "ws",
-        "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560",
+        "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560fp=chrome",
         "headers": {
           "Host": "1v5Vp5jsQ611A5dsm.PAges.dEV"
         }

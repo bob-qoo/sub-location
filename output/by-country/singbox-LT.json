@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - Chain-Proxy",
-      "server": "195.238.126.20",
-      "server_port": 9001,
-      "method": "aes-256-cfb",
-      "password": "UkXRsXvR6buDMG2Y"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - Chain-Proxy",
       "server": "195.238.126.84",
       "server_port": 9039,
       "method": "aes-256-cfb",
@@ -21,11 +13,19 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 03 - Chain-Proxy",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - Chain-Proxy",
       "server": "195.238.126.20",
       "server_port": 9002,
       "method": "aes-256-cfb",
       "password": "b8KkNDjEd5QqFyRm"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 03 - Chain-Proxy",
+      "server": "195.238.126.20",
+      "server_port": 9001,
+      "method": "aes-256-cfb",
+      "password": "UkXRsXvR6buDMG2Y"
     },
     {
       "type": "shadowsocks",
@@ -39,29 +39,21 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 05 - Chain-Proxy",
       "server": "195.238.126.20",
-      "server_port": 9011,
-      "method": "aes-256-cfb",
-      "password": "M3t2ZEQcMGRWBjRa"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 06 - Chain-Proxy",
-      "server": "195.238.126.20",
       "server_port": 9068,
       "method": "aes-256-cfb",
       "password": "mwgRg9hRq3b4Qnwb"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 07 - Chain-Proxy",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 06 - Chain-Proxy",
       "server": "195.238.126.20",
-      "server_port": 9008,
+      "server_port": 9045,
       "method": "aes-256-cfb",
-      "password": "y9VURyNzJWNRYEGQ"
+      "password": "Lp27rqyJq72bZsqX"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 08 - Chain-Proxy",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 07 - Chain-Proxy",
       "server": "195.238.126.20",
       "server_port": 9012,
       "method": "aes-256-cfb",
@@ -69,52 +61,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 09 - Chain-Proxy",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 08 - Chain-Proxy",
       "server": "195.238.126.20",
-      "server_port": 9045,
+      "server_port": 9011,
       "method": "aes-256-cfb",
-      "password": "Lp27rqyJq72bZsqX"
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 10 - Chain-Proxy",
-      "server": "89.40.0.183",
-      "server_port": 443,
-      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
-      "tls": {
-        "enabled": true,
-        "server_name": "bdc5a0t.lt3.h1clayd.click",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
-          "short_id": "0b7a02ad3ef5b4e3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 11 - Chain-Proxy",
-      "server": "185.192.247.74",
-      "server_port": 2096,
-      "uuid": "ccf2ef24-e32b-5835-8dc1-8aa5497d374b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "timeweb.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "VlENbph-nv4ew_PNa88YYatzzLNdZpiYa4y_ACiz5Ss",
-          "short_id": "3350508d"
-        }
-      }
+      "password": "M3t2ZEQcMGRWBjRa"
     },
     {
       "type": "selector",
@@ -128,10 +79,7 @@
         "🇱🇹 立陶宛 (Lithuania) 05 - Chain-Proxy",
         "🇱🇹 立陶宛 (Lithuania) 06 - Chain-Proxy",
         "🇱🇹 立陶宛 (Lithuania) 07 - Chain-Proxy",
-        "🇱🇹 立陶宛 (Lithuania) 08 - Chain-Proxy",
-        "🇱🇹 立陶宛 (Lithuania) 09 - Chain-Proxy",
-        "🇱🇹 立陶宛 (Lithuania) 10 - Chain-Proxy",
-        "🇱🇹 立陶宛 (Lithuania) 11 - Chain-Proxy"
+        "🇱🇹 立陶宛 (Lithuania) 08 - Chain-Proxy"
       ]
     },
     {
@@ -145,10 +93,7 @@
         "🇱🇹 立陶宛 (Lithuania) 05 - Chain-Proxy",
         "🇱🇹 立陶宛 (Lithuania) 06 - Chain-Proxy",
         "🇱🇹 立陶宛 (Lithuania) 07 - Chain-Proxy",
-        "🇱🇹 立陶宛 (Lithuania) 08 - Chain-Proxy",
-        "🇱🇹 立陶宛 (Lithuania) 09 - Chain-Proxy",
-        "🇱🇹 立陶宛 (Lithuania) 10 - Chain-Proxy",
-        "🇱🇹 立陶宛 (Lithuania) 11 - Chain-Proxy"
+        "🇱🇹 立陶宛 (Lithuania) 08 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

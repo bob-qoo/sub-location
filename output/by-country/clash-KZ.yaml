@@ -5,6 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - Chain-Proxy
+  server: 94.183.195.212
+  port: 20044
+  udp: true
+  type: vless
+  uuid: 1c5bd7a5-319e-47fa-9454-e60e6acb8f39
+  tls: true
+  reality-opts:
+    public-key: EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8
+    short-id: 1ed136481e0ede74
+  servername: eu124.cdn77.icu
+  client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy
   server: 185.224.210.89
   port: 443
   udp: true
@@ -16,7 +28,7 @@ proxies:
     short-id: '31'
   servername: google.com
   client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - Chain-Proxy
   server: 109.248.170.119
   port: 13447
   udp: true
@@ -27,20 +39,19 @@ proxies:
     public-key: _0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE
     short-id: '83'
   servername: yahoo.com
-  client-fingerprint: chrome
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - Chain-Proxy
+  client-fingerprint: firefox
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - Chain-Proxy
   server: 38.107.234.57
-  port: 80
+  port: 8443
   udp: true
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  servername: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
+    path: /vless/
 proxy-groups:
 - name: PROXIES
   type: select
@@ -49,6 +60,7 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - Chain-Proxy
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - Chain-Proxy
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -57,5 +69,6 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - Chain-Proxy
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - Chain-Proxy
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - Chain-Proxy
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - Chain-Proxy
 rules:
 - MATCH,PROXIES

@@ -28,15 +28,14 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy
-  server: 103.88.243.142
-  port: 11592
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124
-  skip-cert-verify: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
 - name: 🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy
   server: 212.233.90.78
   port: 443
@@ -49,8 +48,16 @@ proxies:
     public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
     short-id: 2c6df23e
   servername: birch-ledger.justext.space
-  client-fingerprint: edge
+  client-fingerprint: safari
 - name: 🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
   server: 176.57.215.54
   port: 37508
   udp: true
@@ -65,8 +72,8 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
-  server: 145.249.109.248
+- name: 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
+  server: mcsp.67resserv67.info
   port: 443
   udp: true
   type: vless
@@ -77,44 +84,19 @@ proxies:
     public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
     short-id: 29455a3a790acbd0
   servername: mcsp.67resserv67.info
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
-  server: d-vrutw-don.vktunnel.com
-  port: 443
+  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
+  server: 185.192.247.74
+  port: 2096
   udp: true
   type: vless
-  uuid: ac6f6d18-6322-4344-829f-550ba28bc45d
+  uuid: ccf2ef24-e32b-5835-8dc1-8aa5497d374b
   flow: xtls-rprx-vision
   tls: true
-  servername: m-vruaz-ed.mvpstr.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
-  server: 13.141.36.10
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
   reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
-- name: 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
-  server: 93.77.191.33
-  port: 8562
-  udp: true
-  type: vless
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-  tls: true
-  reality-opts:
-    public-key: YLdhxvr3IyUZTGHCV18PYp3qC9f_9mVSitL9oX11VEI
-    short-id: f31bb8dc
-  servername: www.adobe.com
+    public-key: VlENbph-nv4ew_PNa88YYatzzLNdZpiYa4y_ACiz5Ss
+    short-id: 3350508d
+  servername: timeweb.com
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -129,7 +111,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
-  - 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -143,6 +124,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
-  - 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
 rules:
 - MATCH,PROXIES
