@@ -18,13 +18,6 @@ proxies:
   grpc-opts:
     grpc-service-name: yjeyys0xs3d98qcd
 - name: 🇷🇺 俄罗斯 (Russia) 02 - Chain-Proxy
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy
   server: edge.bookmai.com
   port: 443
   udp: true
@@ -35,8 +28,44 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124
+  skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy
+  server: 212.233.90.78
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9548ef84-b54d-41dc-b17c-9da21d52ba82
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
+    short-id: 2c6df23e
+  servername: birch-ledger.justext.space
+  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy
+  server: 176.57.215.54
+  port: 37508
+  udp: true
+  type: vless
+  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
+  tls: true
+  reality-opts:
+    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
+    short-id: d3
+  servername: www.oracle.com
+  client-fingerprint: ''
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
   server: 145.249.109.248
   port: 443
   udp: true
@@ -49,8 +78,19 @@ proxies:
     short-id: 29455a3a790acbd0
   servername: mcsp.67resserv67.info
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy
-  server: 196.245.153.104
+- name: 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
+  server: d-vrutw-don.vktunnel.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: ac6f6d18-6322-4344-829f-550ba28bc45d
+  flow: xtls-rprx-vision
+  tls: true
+  servername: m-vruaz-ed.mvpstr.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
+  server: 13.141.36.10
   port: 443
   udp: true
   type: vless
@@ -64,17 +104,17 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 5b79e8a94241
-- name: 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
+- name: 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
   server: 93.77.191.33
-  port: 8560
+  port: 8562
   udp: true
   type: vless
   uuid: c9c0a897-3a9a-461d-9185-50654ed88180
   tls: true
   reality-opts:
-    public-key: NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM
-    short-id: d8fb7d63
-  servername: www.asus.com
+    public-key: YLdhxvr3IyUZTGHCV18PYp3qC9f_9mVSitL9oX11VEI
+    short-id: f31bb8dc
+  servername: www.adobe.com
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -87,6 +127,9 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -98,5 +141,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
 rules:
 - MATCH,PROXIES

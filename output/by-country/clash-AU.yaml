@@ -24,19 +24,6 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: b42d90fa667942aebc734d60
-- name: 🇦🇺 澳大利亚 (Australia) 03 - Chain-Proxy
-  server: z3ph.mediastok.shop
-  port: 2409
-  udp: true
-  type: vless
-  uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4
-    short-id: 85a933120af08de3
-  servername: z3ph.mediastok.shop
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -44,7 +31,6 @@ proxy-groups:
   - AUTO
   - 🇦🇺 澳大利亚 (Australia) 01 - Chain-Proxy
   - 🇦🇺 澳大利亚 (Australia) 02 - Chain-Proxy
-  - 🇦🇺 澳大利亚 (Australia) 03 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -52,6 +38,5 @@ proxy-groups:
   proxies:
   - 🇦🇺 澳大利亚 (Australia) 01 - Chain-Proxy
   - 🇦🇺 澳大利亚 (Australia) 02 - Chain-Proxy
-  - 🇦🇺 澳大利亚 (Australia) 03 - Chain-Proxy
 rules:
 - MATCH,PROXIES

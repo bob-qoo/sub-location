@@ -36,34 +36,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇦🇺 澳大利亚 (Australia) 03 - Chain-Proxy",
-      "server": "z3ph.mediastok.shop",
-      "server_port": 2409,
-      "uuid": "71fc1517-a797-459d-9b01-ab495dbe17e6",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "z3ph.mediastok.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
-          "short_id": "85a933120af08de3"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇦🇺 澳大利亚 (Australia) 01 - Chain-Proxy",
-        "🇦🇺 澳大利亚 (Australia) 02 - Chain-Proxy",
-        "🇦🇺 澳大利亚 (Australia) 03 - Chain-Proxy"
+        "🇦🇺 澳大利亚 (Australia) 02 - Chain-Proxy"
       ]
     },
     {
@@ -71,8 +49,7 @@
       "tag": "auto",
       "outbounds": [
         "🇦🇺 澳大利亚 (Australia) 01 - Chain-Proxy",
-        "🇦🇺 澳大利亚 (Australia) 02 - Chain-Proxy",
-        "🇦🇺 澳大利亚 (Australia) 03 - Chain-Proxy"
+        "🇦🇺 澳大利亚 (Australia) 02 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

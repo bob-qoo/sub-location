@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇷 CR 01 - Chain-Proxy
-  server: 104.21.75.4
+  server: 172.67.209.246
   port: 443
   udp: true
   type: vless
@@ -13,7 +13,6 @@ proxies:
   tls: true
   servername: rezblheru5ds.8cznx9eeukls.workers.dev
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0

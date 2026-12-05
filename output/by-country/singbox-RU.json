@@ -27,16 +27,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - Chain-Proxy",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
-    },
-    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - Chain-Proxy",
       "server": "edge.bookmai.com",
       "server_port": 443,
       "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
@@ -46,7 +38,7 @@
         "server_name": "mother-earth.fyi",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -56,8 +48,64 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "srv-17e124",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy",
+      "server": "212.233.90.78",
+      "server_port": 443,
+      "uuid": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "birch-ledger.justext.space",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
+          "short_id": "2c6df23e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
+      "server": "176.57.215.54",
+      "server_port": 37508,
+      "uuid": "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.oracle.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8",
+          "short_id": "d3"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy",
       "server": "145.249.109.248",
       "server_port": 443,
       "uuid": "85efb161-05b3-4329-a061-4a9acf11cd0c",
@@ -78,8 +126,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
-      "server": "196.245.153.104",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
+      "server": "d-vrutw-don.vktunnel.com",
+      "server_port": 443,
+      "uuid": "ac6f6d18-6322-4344-829f-550ba28bc45d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "m-vruaz-ed.mvpstr.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
+      "server": "13.141.36.10",
       "server_port": 443,
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
@@ -102,21 +170,21 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy",
       "server": "93.77.191.33",
-      "server_port": 8560,
+      "server_port": 8562,
       "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
       "tls": {
         "enabled": true,
-        "server_name": "www.asus.com",
+        "server_name": "www.adobe.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM",
-          "short_id": "d8fb7d63"
+          "public_key": "YLdhxvr3IyUZTGHCV18PYp3qC9f_9mVSitL9oX11VEI",
+          "short_id": "f31bb8dc"
         }
       }
     },
@@ -130,7 +198,10 @@
         "🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
-        "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy"
+        "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy"
       ]
     },
     {
@@ -142,7 +213,10 @@
         "🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
-        "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy"
+        "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

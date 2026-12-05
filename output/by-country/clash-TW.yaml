@@ -18,14 +18,22 @@ proxies:
   servername: www.apple.com
   client-fingerprint: firefox
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy
+  server: 103.115.109.49
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - Chain-Proxy
   server: 160.187.100.109
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 160.187.100.109
+  sni: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - Chain-Proxy
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - Chain-Proxy
   server: 156.245.236.104
   port: 59317
   udp: true
@@ -34,7 +42,7 @@ proxies:
   network: ws
   ws-opts:
     path: /adac6223
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - Chain-Proxy
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - Chain-Proxy
   server: 202.160.76.247
   port: 51121
   udp: true
@@ -56,6 +64,7 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 03 - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 04 - Chain-Proxy
+  - 🇹🇼 中国台湾 (Taiwan) 05 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,5 +74,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 03 - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 04 - Chain-Proxy
+  - 🇹🇼 中国台湾 (Taiwan) 05 - Chain-Proxy
 rules:
 - MATCH,PROXIES
