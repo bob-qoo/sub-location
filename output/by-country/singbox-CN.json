@@ -8,7 +8,7 @@
       "tag": "🇨🇳 CN 01 - Chain-Proxy",
       "server": "39.108.113.127",
       "server_port": 10086,
-      "uuid": "7875fe17-1cd0-400c-a693-feb163f3b24a",
+      "uuid": "a625d148-e988-4008-b957-e9051a6371d2",
       "security": "auto",
       "transport": {
         "type": "ws"
