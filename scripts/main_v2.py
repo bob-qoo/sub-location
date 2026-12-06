@@ -112,6 +112,10 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/HamoonSoleimani/Pr0xySh4rk/refs/heads/main/Pr0xySh4rk_SubBase64.txt",
     "https://raw.githubusercontent.com/liMilCo/v2r/main/sub/1.txt",
     "https://raw.githubusercontent.com/TelegaVPN/free-vpn-keys/main/sub/base64/all.txt",
+    "https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/all/configs_base64.txt",
+    "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity",
+    "https://cdn.jsdelivr.net/gh/LeilaoMi/AutoMergePublicNodes-Optimized@main/output/verified.txt",
+    "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt",
 ]
 
 OUTPUT_DIR = "output"
