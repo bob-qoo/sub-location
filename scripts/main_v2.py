@@ -100,7 +100,6 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/mehrtat/vless-collector/main/sub.txt",
     "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/vless",
     "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt",
-    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
     "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt",
     "https://raw.githubusercontent.com/ninjastrikers/v2ray-configs/main/Sub1.txt",
     "https://raw.githubusercontent.com/amirkma/My-Config-Collector/refs/heads/main/configs/mixed-all.txt",
