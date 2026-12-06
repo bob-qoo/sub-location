@@ -18,20 +18,6 @@ proxies:
   servername: w-mebel.pro
   client-fingerprint: firefox
 - name: 🇨🇿 捷克 (Czech) 02 - Chain-Proxy
-  server: 91.199.147.41
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
-  tls: true
-  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chrome
-    headers:
-      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-- name: 🇨🇿 捷克 (Czech) 03 - Chain-Proxy
   server: 187.52.45.179
   port: 34812
   udp: true
@@ -42,19 +28,11 @@ proxies:
     public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
     short-id: 8643513c64b7f35e
   servername: cz2.jetstoreapp.ru
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: 7acacc2cc9d3
-- name: 🇨🇿 捷克 (Czech) 04 - Chain-Proxy
-  server: 82.148.20.95
-  port: 443
-  udp: true
-  type: hysteria2
-  password: dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8
-  sni: vpn.line.sdcsduhsdhfgsdf.ru
-  skip-cert-verify: false
-- name: 🇨🇿 捷克 (Czech) 05 - Chain-Proxy
+- name: 🇨🇿 捷克 (Czech) 03 - Chain-Proxy
   server: vpn2.line.sdcsduhsdhfgsdf.ru
   port: 443
   udp: true
@@ -70,8 +48,6 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 01 - Chain-Proxy
   - 🇨🇿 捷克 (Czech) 02 - Chain-Proxy
   - 🇨🇿 捷克 (Czech) 03 - Chain-Proxy
-  - 🇨🇿 捷克 (Czech) 04 - Chain-Proxy
-  - 🇨🇿 捷克 (Czech) 05 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -80,7 +56,5 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 01 - Chain-Proxy
   - 🇨🇿 捷克 (Czech) 02 - Chain-Proxy
   - 🇨🇿 捷克 (Czech) 03 - Chain-Proxy
-  - 🇨🇿 捷克 (Czech) 04 - Chain-Proxy
-  - 🇨🇿 捷克 (Czech) 05 - Chain-Proxy
 rules:
 - MATCH,PROXIES

@@ -4,25 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - Chain-Proxy
-  server: 7358e0a3-tpneo0-tph9hh-tng5.nw4.hyhuawei.com
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - Chain-Proxy
+  server: 104.17.187.57
   port: 443
   udp: true
-  type: hysteria2
-  password: 2ec58858-976b-11ea-82ef-f23c9164ca5d
-  sni: 7358e0a3-tpneo0-tph9hh-tng5.nw4.hyhuawei.com
+  type: vless
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  tls: true
+  servername: tw1.bbusxxxh.top
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - Chain-Proxy
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  udp: true
-  type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
   network: ws
   ws-opts:
     path: /images
+    headers:
+      Host: tw1.bbusxxxh.top
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - Chain-Proxy
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - Chain-Proxy
   server: er8u54dh.df6h451rh.xin
   port: 443
@@ -31,15 +34,7 @@ proxies:
   password: 2902c46c8493
   sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - Chain-Proxy
-  server: a54ge.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -47,16 +42,8 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - Chain-Proxy
+- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy
   server: ibsdsf.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - Chain-Proxy
-  server: rtifgjdr.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
@@ -68,24 +55,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - Chain-Proxy
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - Chain-Proxy
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - Chain-Proxy
-  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - Chain-Proxy
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - Chain-Proxy
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - Chain-Proxy
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - Chain-Proxy
-  - 🇹🇼 中国台湾 (Taiwan) 07 (家宽) - Chain-Proxy
 rules:
 - MATCH,PROXIES
