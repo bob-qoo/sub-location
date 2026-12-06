@@ -11,33 +11,28 @@
       "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
-      "server": "37.221.76.116",
-      "server_port": 2092,
-      "uuid": "ca21222b-caf1-4418-b404-345ea713daa4",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI",
-          "short_id": "716b7eba38125f3a"
-        }
-      }
+      "server": "netherlandemg.zeromusix.top",
+      "server_port": 6464,
+      "method": "chacha20-ietf-poly1305",
+      "password": "I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM"
     },
     {
-      "type": "shadowsocks",
+      "type": "hysteria2",
       "tag": "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
-      "server": "194.87.41.228",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "JU2q16VbzePsdasZEbPXWT"
+      "server": "panel.autonetshop.ir",
+      "server_port": 43345,
+      "password": "d1gkicdgem3bsoaa",
+      "tls": {
+        "enabled": true,
+        "server_name": "panel.autonetshop.ir",
+        "insecure": false
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "km9oqmefh2km1i5n"
+      }
     },
     {
       "type": "shadowsocks",
@@ -48,6 +43,56 @@
       "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
+      "server": "194.87.41.228",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "JU2q16VbzePsdasZEbPXWT"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy",
+      "server": "37.221.76.116",
+      "server_port": 2093,
+      "uuid": "8b7a8f61-74c0-491f-bbba-ea153edb1a4b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM",
+          "short_id": "8a9725533854a7e8"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 07 - Chain-Proxy",
+      "server": "37.221.76.116",
+      "server_port": 2088,
+      "uuid": "74821d64-581c-4461-b92d-d61827ab7452",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo",
+          "short_id": "66d62ef550107695"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -55,7 +100,10 @@
         "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
-        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy"
+        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 07 - Chain-Proxy"
       ]
     },
     {
@@ -65,7 +113,10 @@
         "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
-        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy"
+        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 07 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

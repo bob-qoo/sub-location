@@ -6,49 +6,6 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - Chain-Proxy",
-      "server": "201.4.100.9",
-      "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "betmenvpn.store",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
-          "short_id": "29ec2393169cc890"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - Chain-Proxy",
-      "server": "45.145.56.45",
-      "server_port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy",
       "server": "45.145.56.87",
       "server_port": 443,
       "uuid": "6ff8a124-831e-457f-b63b-1a87f82fe2cf",
@@ -70,14 +27,42 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy",
-      "server": "45.145.56.134",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - Chain-Proxy",
+      "server": "201.4.100.9",
       "server_port": 443,
-      "uuid": "58c0d8ca-e32a-4601-be90-793378349d1e",
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "de5.omgcloud.ru",
-        "insecure": false
+        "server_name": "betmenvpn.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
+          "short_id": "29ec2393169cc890"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy",
+      "server": "45.145.56.45",
+      "server_port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "grpc"
@@ -85,7 +70,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 05 - Chain-Proxy",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy",
       "server": "196.199.122.3",
       "server_port": 25661,
       "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
@@ -105,35 +90,37 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 06 - Chain-Proxy",
-      "server": "156.226.174.41",
-      "server_port": 8773,
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 05 - Chain-Proxy",
+      "server": "45.145.56.134",
+      "server_port": 443,
+      "uuid": "58c0d8ca-e32a-4601-be90-793378349d1e",
       "tls": {
         "enabled": true,
-        "server_name": "t21.emnode.top",
+        "server_name": "de5.omgcloud.ru",
         "insecure": false
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 07 - Chain-Proxy",
-      "server": "1cdc5at.es4.nodegate.club",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 06 - Chain-Proxy",
+      "server": "196.242.3.5",
       "server_port": 443,
       "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "1cdc5at.es4.nodegate.club",
+        "server_name": "ea22e7t.es4.nodegate.club",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "R3qz4EGhV19ZuadMRyVOLYYDS2HAVOKYIBfwdVps8EA",
-          "short_id": "d0507e0658fdb450"
+          "public_key": "tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8",
+          "short_id": "efe2b02155fac1e4"
         }
       }
     },
@@ -147,8 +134,7 @@
         "🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy",
         "🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy",
         "🇸🇨 塞舌尔 (Seychelles) 05 - Chain-Proxy",
-        "🇸🇨 塞舌尔 (Seychelles) 06 - Chain-Proxy",
-        "🇸🇨 塞舌尔 (Seychelles) 07 - Chain-Proxy"
+        "🇸🇨 塞舌尔 (Seychelles) 06 - Chain-Proxy"
       ]
     },
     {
@@ -160,8 +146,7 @@
         "🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy",
         "🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy",
         "🇸🇨 塞舌尔 (Seychelles) 05 - Chain-Proxy",
-        "🇸🇨 塞舌尔 (Seychelles) 06 - Chain-Proxy",
-        "🇸🇨 塞舌尔 (Seychelles) 07 - Chain-Proxy"
+        "🇸🇨 塞舌尔 (Seychelles) 06 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

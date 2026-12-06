@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01 - Chain-Proxy
-  server: 34.253.72.154
+  server: 3.250.223.188
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 🇮🇪 爱尔兰 (Ireland) 02 - Chain-Proxy
-  server: 3.250.223.188
+  server: 34.253.72.154
   port: 443
   udp: true
   type: ss
@@ -25,6 +25,18 @@ proxies:
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - Chain-Proxy
+  server: 3.253.19.74
+  port: 443
+  udp: true
+  type: vless
+  uuid: fad6c240-14d0-47ce-9264-21c5f18689c1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ZODw0ijKEfbSpHjvQqTyYzsbLpnlnA3j9Io5PfmZ-Ts
+  servername: www.amazon.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +45,7 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 01 - Chain-Proxy
   - 🇮🇪 爱尔兰 (Ireland) 02 - Chain-Proxy
   - 🇮🇪 爱尔兰 (Ireland) 03 - Chain-Proxy
+  - 🇮🇪 爱尔兰 (Ireland) 04 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -41,5 +54,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 01 - Chain-Proxy
   - 🇮🇪 爱尔兰 (Ireland) 02 - Chain-Proxy
   - 🇮🇪 爱尔兰 (Ireland) 03 - Chain-Proxy
+  - 🇮🇪 爱尔兰 (Ireland) 04 - Chain-Proxy
 rules:
 - MATCH,PROXIES

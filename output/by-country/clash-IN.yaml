@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - Chain-Proxy
-  server: 172.105.39.124
-  port: 7002
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
-- name: 🇮🇳 印度 (India) 02 - Chain-Proxy
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -22,8 +15,8 @@ proxies:
     public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 03 - Chain-Proxy
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 02 - Chain-Proxy
   server: 178.212.35.198
   port: 443
   udp: true
@@ -34,7 +27,18 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
+- name: 🇮🇳 印度 (India) 03 - Chain-Proxy
+  server: 13.140.56.100
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
 - name: 🇮🇳 印度 (India) 04 - Chain-Proxy
   server: img2.plumstatic.com
   port: 443
@@ -44,22 +48,24 @@ proxies:
   tls: true
   servername: img2.plumstatic.com
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇮🇳 印度 (India) 05 - Chain-Proxy
-  server: cdn2.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-  tls: true
-  servername: cdn2.plumstatic.com
-  skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
+- name: 🇮🇳 印度 (India) 05 - Chain-Proxy
+  server: 172.67.209.246
+  port: 443
+  udp: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  tls: true
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
+    headers:
+      Host: rezblheru5ds.8cznx9eeukls.workers.dev
 - name: 🇮🇳 印度 (India) 06 - Chain-Proxy
   server: 13.140.74.242
   port: 443
