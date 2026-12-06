@@ -29,7 +29,7 @@
       "tag": "🇨🇿 捷克 (Czech) 02 - Chain-Proxy",
       "server": "187.52.45.179",
       "server_port": 34812,
-      "uuid": "abf51bb0-d189-457f-b081-efc15a10a45d",
+      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
       "tls": {
         "enabled": true,
         "server_name": "cz2.jetstoreapp.ru",
@@ -49,25 +49,12 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇨🇿 捷克 (Czech) 03 - Chain-Proxy",
-      "server": "vpn2.line.sdcsduhsdhfgsdf.ru",
-      "server_port": 443,
-      "password": "deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn.line.sdcsduhsdhfgsdf.ru",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇨🇿 捷克 (Czech) 01 - Chain-Proxy",
-        "🇨🇿 捷克 (Czech) 02 - Chain-Proxy",
-        "🇨🇿 捷克 (Czech) 03 - Chain-Proxy"
+        "🇨🇿 捷克 (Czech) 02 - Chain-Proxy"
       ]
     },
     {
@@ -75,8 +62,7 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇿 捷克 (Czech) 01 - Chain-Proxy",
-        "🇨🇿 捷克 (Czech) 02 - Chain-Proxy",
-        "🇨🇿 捷克 (Czech) 03 - Chain-Proxy"
+        "🇨🇿 捷克 (Czech) 02 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

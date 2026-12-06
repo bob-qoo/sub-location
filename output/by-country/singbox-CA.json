@@ -4,12 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 01 - Chain-Proxy",
-      "server": "23.162.200.198",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto"
+      "server": "137.184.174.93",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "shadowsocks",
@@ -22,38 +22,22 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 03 - Chain-Proxy",
-      "server": "192.99.151.230",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
+      "server": "54.39.96.233",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "gpw3chbi1bquce0s"
     },
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 04 - Chain-Proxy",
-      "server": "184.107.106.78",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "itzvpn@321"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 05 - Chain-Proxy",
-      "server": "137.184.174.93",
+      "server": "138.197.141.58",
       "server_port": 8080,
       "method": "rc4-md5",
       "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 06 - Chain-Proxy",
-      "server": "51.222.136.236",
-      "server_port": 8882,
-      "method": "aes-256-gcm",
-      "password": "kDWvXYZoTBcGkC4"
-    },
-    {
       "type": "vmess",
-      "tag": "🇨🇦 加拿大 (Canada) 07 - Chain-Proxy",
+      "tag": "🇨🇦 加拿大 (Canada) 05 - Chain-Proxy",
       "server": "134.195.196.211",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
@@ -61,15 +45,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 08 - Chain-Proxy",
-      "server": "54.39.96.233",
-      "server_port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "gpw3chbi1bquce0s"
+      "tag": "🇨🇦 加拿大 (Canada) 06 - Chain-Proxy",
+      "server": "192.99.151.230",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 07 - Chain-Proxy",
+      "server": "23.162.200.198",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto"
     },
     {
       "type": "hysteria2",
-      "tag": "🇨🇦 加拿大 (Canada) 09 - Chain-Proxy",
+      "tag": "🇨🇦 加拿大 (Canada) 08 - Chain-Proxy",
       "server": "66.70.179.198",
       "server_port": 8444,
       "password": "capadm0121188a:mF0JwWCUwwH2iVUJLhUfDL20",
@@ -81,6 +73,26 @@
       "obfs": {
         "type": "salamander",
         "password": "B50trH7TnbvvBsqf"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 09 - Chain-Proxy",
+      "server": "66.70.179.198",
+      "server_port": 2053,
+      "uuid": "54e63e71-e69e-4955-ad51-20b8dcb23587",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU",
+          "short_id": "d9706edfd06bbdd1"
+        }
       }
     },
     {
@@ -113,68 +125,44 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 12 - Chain-Proxy",
-      "server": "66.70.179.198",
-      "server_port": 2053,
-      "uuid": "54e63e71-e69e-4955-ad51-20b8dcb23587",
+      "server": "51.222.136.236",
+      "server_port": 8882,
+      "method": "aes-256-gcm",
+      "password": "kDWvXYZoTBcGkC4"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 13 - Chain-Proxy",
+      "server": "avgobeat.org",
+      "server_port": 443,
+      "uuid": "ee716238-0808-4db5-a6be-145dab475114",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "www.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU",
-          "short_id": "d9706edfd06bbdd1"
+        "server_name": "avgobeat.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/linkvws",
+        "headers": {
+          "Host": "avgobeat.org"
         }
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 13 - Chain-Proxy",
-      "server": "51.222.12.127",
-      "server_port": 445,
-      "method": "aes-256-gcm",
-      "password": "zDNVedRFPQexG9v"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 14 - Chain-Proxy",
-      "server": "138.197.141.58",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 15 - Chain-Proxy",
-      "server": "51.79.64.198",
-      "server_port": 8119,
-      "method": "aes-256-gcm",
-      "password": "cdBIDV42DCwnfIN"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 16 - Chain-Proxy",
-      "server": "51.222.200.165",
-      "server_port": 5000,
-      "method": "aes-256-gcm",
-      "password": "Y6R9pAtvxxzmGC"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 17 - Chain-Proxy",
-      "server": "184.107.106.77",
+      "server": "184.107.106.78",
       "server_port": 8388,
       "method": "aes-256-gcm",
       "password": "itzvpn@321"
     },
     {
       "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 18 - Chain-Proxy",
+      "tag": "🇨🇦 加拿大 (Canada) 15 - Chain-Proxy",
       "server": "103.106.229.177",
       "server_port": 21002,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
@@ -183,7 +171,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -194,7 +182,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 19 - Chain-Proxy",
+      "tag": "🇨🇦 加拿大 (Canada) 16 - Chain-Proxy",
       "server": "103.106.229.177",
       "server_port": 21003,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
@@ -203,7 +191,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -214,7 +202,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 20 - Chain-Proxy",
+      "tag": "🇨🇦 加拿大 (Canada) 17 - Chain-Proxy",
       "server": "103.106.229.177",
       "server_port": 21004,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
@@ -223,7 +211,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -234,7 +222,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 21 - Chain-Proxy",
+      "tag": "🇨🇦 加拿大 (Canada) 18 - Chain-Proxy",
       "server": "103.106.229.177",
       "server_port": 21001,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
@@ -243,7 +231,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -254,7 +242,139 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 19 - Chain-Proxy",
+      "server": "51.79.64.198",
+      "server_port": 8119,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 20 - Chain-Proxy",
+      "server": "184.107.106.77",
+      "server_port": 8388,
+      "method": "aes-256-gcm",
+      "password": "itzvpn@321"
+    },
+    {
+      "type": "anytls",
+      "tag": "🇨🇦 加拿大 (Canada) 21 - Chain-Proxy",
+      "server": "im.lovehk.xyz",
+      "server_port": 443,
+      "password": "186f91b5-400a-40aa-9c47-d811865a358c",
+      "tls": {
+        "enabled": true,
+        "server_name": "im.lovehk.xyz",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 22 - Chain-Proxy",
+      "server": "51.222.12.127",
+      "server_port": 445,
+      "method": "aes-256-gcm",
+      "password": "zDNVedRFPQexG9v"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 23 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 24 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 25 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 26 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 27 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 28 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 29 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 30 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 31 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 32 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 33 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 34 - Chain-Proxy",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 35 - Chain-Proxy",
       "server": "212.193.6.205",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -286,7 +406,20 @@
         "🇨🇦 加拿大 (Canada) 19 - Chain-Proxy",
         "🇨🇦 加拿大 (Canada) 20 - Chain-Proxy",
         "🇨🇦 加拿大 (Canada) 21 - Chain-Proxy",
-        "🇨🇦 加拿大 (Canada) 22 - Chain-Proxy"
+        "🇨🇦 加拿大 (Canada) 22 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 23 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 24 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 25 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 26 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 27 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 28 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 29 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 30 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 31 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 32 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 33 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 34 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 35 - Chain-Proxy"
       ]
     },
     {
@@ -314,7 +447,20 @@
         "🇨🇦 加拿大 (Canada) 19 - Chain-Proxy",
         "🇨🇦 加拿大 (Canada) 20 - Chain-Proxy",
         "🇨🇦 加拿大 (Canada) 21 - Chain-Proxy",
-        "🇨🇦 加拿大 (Canada) 22 - Chain-Proxy"
+        "🇨🇦 加拿大 (Canada) 22 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 23 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 24 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 25 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 26 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 27 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 28 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 29 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 30 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 31 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 32 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 33 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 34 - Chain-Proxy",
+        "🇨🇦 加拿大 (Canada) 35 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

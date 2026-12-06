@@ -53,21 +53,7 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 06 - Chain-Proxy
-  server: static.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: static.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇦🇪 阿联酋 (UAE) 07 - Chain-Proxy
   server: blob.plumstatic.com
   port: 443
   udp: true
@@ -80,20 +66,21 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: 🇦🇪 阿联酋 (UAE) 08 - Chain-Proxy
-  server: 93.77.191.33
-  port: 8560
+- name: 🇦🇪 阿联酋 (UAE) 07 - Chain-Proxy
+  server: static.plumstatic.com
+  port: 443
   udp: true
   type: vless
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   tls: true
-  reality-opts:
-    public-key: NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM
-    short-id: d8fb7d63
-  servername: www.asus.com
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 09 - Chain-Proxy
-  server: uae.unixzone.us
+  servername: static.plumstatic.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇦🇪 阿联酋 (UAE) 08 - Chain-Proxy
+  server: 84.235.244.108
   port: 22573
   udp: true
   type: vless
@@ -101,6 +88,15 @@ proxies:
   network: ws
   ws-opts:
     path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 09 - Chain-Proxy
+  server: 89.125.151.127
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
 proxy-groups:
 - name: PROXIES
   type: select
