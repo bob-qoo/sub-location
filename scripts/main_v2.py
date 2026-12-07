@@ -116,6 +116,12 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity",
     "https://cdn.jsdelivr.net/gh/LeilaoMi/AutoMergePublicNodes-Optimized@main/output/verified.txt",
     "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/light.txt",
+    "https://raw.githubusercontent.com/ninjastrikers/v2ray-configs/main/Sub2.txt",
+    "https://raw.githubusercontent.com/heliataromi/ConfigHub/subscription/mixed_lite.txt",
+    "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/main/Config/vless.txt",
+    "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs",
+    "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/verified/configs_base64.txt",
+    "https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.txt",
 ]
 
 OUTPUT_DIR = "output"
