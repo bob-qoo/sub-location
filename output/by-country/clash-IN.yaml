@@ -5,33 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - Chain-Proxy
-  server: 194.61.31.126
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
-  tls: true
-  reality-opts:
-    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
-    short-id: 83877c9bc8b1934e
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 02 - Chain-Proxy
-  server: wallweb-fae2.shipzo.tech
+  server: 178.212.35.198
   port: 443
   udp: true
   type: vless
-  uuid: 6b08d5f8-26dc-4188-9367-08383530a4a2
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
   tls: true
-  servername: wallweb-fae2.shipzo.tech
-  skip-cert-verify: false
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: wallweb-fae2.shipzo.tech
-- name: 🇮🇳 印度 (India) 03 - Chain-Proxy
+- name: 🇮🇳 印度 (India) 02 - Chain-Proxy
   server: img2.plumstatic.com
   port: 443
   udp: true
@@ -43,6 +28,18 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
+- name: 🇮🇳 印度 (India) 03 - Chain-Proxy
+  server: 194.61.31.126
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
+  tls: true
+  reality-opts:
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+    short-id: 83877c9bc8b1934e
+  servername: www.apple.com
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 04 - Chain-Proxy
   server: 104.21.75.4
   port: 443
@@ -52,35 +49,11 @@ proxies:
   tls: true
   servername: rezblheru5ds.8cznx9eeukls.workers.dev
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
     headers:
       Host: rezblheru5ds.8cznx9eeukls.workers.dev
-- name: 🇮🇳 印度 (India) 05 - Chain-Proxy
-  server: 178.212.35.198
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  tls: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 06 - Chain-Proxy
-  server: 13.140.56.100
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
 proxy-groups:
 - name: PROXIES
   type: select
@@ -90,8 +63,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - Chain-Proxy
   - 🇮🇳 印度 (India) 03 - Chain-Proxy
   - 🇮🇳 印度 (India) 04 - Chain-Proxy
-  - 🇮🇳 印度 (India) 05 - Chain-Proxy
-  - 🇮🇳 印度 (India) 06 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -101,7 +72,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 02 - Chain-Proxy
   - 🇮🇳 印度 (India) 03 - Chain-Proxy
   - 🇮🇳 印度 (India) 04 - Chain-Proxy
-  - 🇮🇳 印度 (India) 05 - Chain-Proxy
-  - 🇮🇳 印度 (India) 06 - Chain-Proxy
 rules:
 - MATCH,PROXIES

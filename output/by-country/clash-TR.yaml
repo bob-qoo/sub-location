@@ -11,11 +11,12 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
-  server: 188.132.174.237
-  port: 55164
+  server: trtn.fusetea.ir
+  port: 4050
   udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: iVd4_gzSSRLTplp7b7xeCXSl4XsluTip
 - name: 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
   server: tr.subscriptionservice.ir
   port: 2089
