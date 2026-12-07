@@ -11,6 +11,19 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  server: 188.132.174.237
+  port: 55164
+  udp: true
+  type: vless
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
+  server: tr.subscriptionservice.ir
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+- name: 🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy
   server: 194.87.41.228
   port: 443
   udp: true
@@ -24,6 +37,8 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
   - 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -31,5 +46,7 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
   - 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
+  - 🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy
 rules:
 - MATCH,PROXIES
