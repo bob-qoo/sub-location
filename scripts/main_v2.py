@@ -122,6 +122,10 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs",
     "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/verified/configs_base64.txt",
     "https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.txt",
+    "https://raw.githubusercontent.com/3000S-HTTP/sNSub/main/output/best59_base64.txt",
+    "https://raw.githubusercontent.com/hezhanleiok/freesub/main/output/v2ray.txt",
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub1.txt",
+    "https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/main/sub.txt",
 ]
 
 OUTPUT_DIR = "output"
