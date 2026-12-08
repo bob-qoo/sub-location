@@ -19,14 +19,46 @@ proxies:
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 🇰🇷 韩国 (South Korea) 03 - Chain-Proxy
+  server: 129.154.61.196
+  port: 800
+  udp: true
+  type: vmess
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+- name: 🇰🇷 韩国 (South Korea) 04 - Chain-Proxy
+  server: 161.118.136.62
+  port: 23620
+  udp: true
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇰🇷 韩国 (South Korea) 05 - Chain-Proxy
+  server: 132.145.80.230
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: kr02.a0a.xyz
+- name: 🇰🇷 韩国 (South Korea) 06 - Chain-Proxy
   server: 152.70.237.123
   port: 2053
   udp: true
   type: hysteria2
   password: maintell
-  sni: bing.comsocks5://152.70.237.238:3128
+  sni: 152.70.237.123
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 04 - Chain-Proxy
+- name: 🇰🇷 韩国 (South Korea) 07 - Chain-Proxy
   server: 193.122.106.29
   port: 20000
   udp: true
@@ -36,16 +68,23 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: C0DD7bgChaltqnh/T2az6ijM
-- name: 🇰🇷 韩国 (South Korea) 05 - Chain-Proxy
-  server: 152.69.226.63
-  port: 25555
+- name: 🇰🇷 韩国 (South Korea) 08 - Chain-Proxy
+  server: 152.69.231.175
+  port: 50160
   udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇰🇷 韩国 (South Korea) 06 - Chain-Proxy
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: 152.69.231.175
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 09 - Chain-Proxy
+  server: 132.226.226.189
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  sni: 132.226.226.189
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 10 - Chain-Proxy
   server: 151.245.106.49
   port: 2053
   udp: true
@@ -56,69 +95,24 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 07 - Chain-Proxy
-  server: 168.107.51.109
-  port: 34727
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 11 - Chain-Proxy
+  server: starlink-kr1.251313.xyz
+  port: 443
   udp: true
-  type: hysteria2
-  password: a6bcc2f8-0526-465d-8254-6a0f852aba44
+  type: trojan
+  password: ya-5J_WiHKymL-bowVHNsEvs
   sni: www.cloudflare.com
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 08 - Chain-Proxy
-  server: 152.67.200.82
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: speedtest.tinkoff.ru
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 09 - Chain-Proxy
-  server: 129.154.61.196
-  port: 800
-  udp: true
-  type: vmess
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-- name: 🇰🇷 韩国 (South Korea) 10 - Chain-Proxy
-  server: 131.186.22.95
-  port: 8443
-  udp: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  tls: true
-  servername: senflarelink-node-il65vh.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-il65vh.pages.dev
-- name: 🇰🇷 韩国 (South Korea) 11 - Chain-Proxy
-  server: 140.245.78.119
-  port: 8443
-  udp: true
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  tls: true
-  servername: senflarelink-node-4ov84o.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-4ov84o.pages.dev
 - name: 🇰🇷 韩国 (South Korea) 12 - Chain-Proxy
-  server: 150-230-252-217.liao.kdns.fr
-  port: 50160
+  server: 152.69.226.63
+  port: 25555
   udp: true
-  type: hysteria2
-  password: 9cfc9458e48c028ec03ff86ebc71c744
-  sni: 127.0.0.1
-  skip-cert-verify: true
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
 - name: 🇰🇷 韩国 (South Korea) 13 - Chain-Proxy
   server: 8.220.198.29
   port: 443

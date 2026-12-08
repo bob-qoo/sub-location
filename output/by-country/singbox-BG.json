@@ -12,24 +12,8 @@
       "password": "PRBf4BS2HvJqtWxY"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - Chain-Proxy",
-      "server": "213.183.63.60",
-      "server_port": 9030,
-      "method": "aes-256-cfb",
-      "password": "GeregetR8cvQHzYr"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - Chain-Proxy",
-      "server": "213.183.63.60",
-      "server_port": 9066,
-      "method": "aes-256-cfb",
-      "password": "2KUaE2a8NWTvuCZ3"
-    },
-    {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - Chain-Proxy",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - Chain-Proxy",
       "server": "170.168.43.28",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -50,7 +34,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - Chain-Proxy",
       "server": "195.123.226.21",
       "server_port": 443,
       "uuid": "6589c320-db68-43cd-a273-b46299bab355",
@@ -71,7 +55,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 - Chain-Proxy",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - Chain-Proxy",
       "server": "194.147.88.91",
       "server_port": 20116,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -91,43 +75,18 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 07 - Chain-Proxy",
-      "server": "mirror.plumstatic.com",
+      "type": "hysteria2",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy",
+      "server": "131.123.42.245",
       "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+      "password": "93cd9d9c-5cb8-4377-8604-0c366d424282",
       "tls": {
         "enabled": true,
-        "server_name": "mirror.plumstatic.com",
+        "server_name": "bg.santexsaratov.com",
         "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 08 - Chain-Proxy",
-      "server": "assets2.plumstatic.com",
-      "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-      "tls": {
-        "enabled": true,
-        "server_name": "assets2.plumstatic.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
+        "alpn": [
+          "h3"
+        ]
       }
     },
     {
@@ -139,10 +98,7 @@
         "🇧🇬 保加利亚 (Bulgaria) 02 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 03 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 04 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 06 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 07 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 08 - Chain-Proxy"
+        "🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy"
       ]
     },
     {
@@ -153,10 +109,7 @@
         "🇧🇬 保加利亚 (Bulgaria) 02 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 03 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 04 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 06 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 07 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 08 - Chain-Proxy"
+        "🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -13,13 +13,6 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
-      "server": "188.132.174.237",
-      "server_port": 55164,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
       "server": "144.31.130.96",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -29,7 +22,7 @@
         "server_name": "tr1.nfnpx.online",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -40,11 +33,58 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
       "server": "tr.subscriptionservice.ir",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
       "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+      "server": "direct-turkey.gamecenter-apple.info",
+      "server_port": 443,
+      "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
+      "tls": {
+        "enabled": true,
+        "server_name": "direct-turkey.gamecenter-apple.info",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/2PDrNF7CCXQrRUSXflJ1Mw3l",
+        "headers": {
+          "Host": "direct-turkey.gamecenter-apple.info"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
+      "server": "193.233.223.232",
+      "server_port": 443,
+      "uuid": "a7970b8b-800b-45b6-8533-0ba6c37bd18b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "tr.staticedge.cloud",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4",
+          "short_id": "3019a6f3ed332ef1"
+        }
+      }
     },
     {
       "type": "selector",
@@ -54,7 +94,8 @@
         "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
-        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy"
+        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy"
       ]
     },
     {
@@ -64,7 +105,8 @@
         "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
-        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy"
+        "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

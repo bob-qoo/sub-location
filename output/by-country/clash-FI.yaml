@@ -5,21 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - Chain-Proxy
-  server: 45.14.201.96
-  port: 443
-  udp: true
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  tls: true
-  reality-opts:
-    public-key: 0k-0Xj7IeDFQQ13Qeb-bekHNIi6KPr4Ef-EVFa5JQUA
-    short-id: 90c8f85c290a5705
-  servername: 04ca25g.fi7.nodegate.club
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: e4c119f45dcb
-- name: 🇫🇮 芬兰 (Finland) 02 - Chain-Proxy
   server: 85.192.48.101
   port: 443
   udp: true
@@ -32,20 +17,20 @@ proxies:
     short-id: c47eebaddf019503
   servername: fin1.nfnpx.online
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 03 - Chain-Proxy
-  server: 144.31.119.115
-  port: 4443
+- name: 🇫🇮 芬兰 (Finland) 02 - Chain-Proxy
+  server: 45.14.201.96
+  port: 443
   udp: true
   type: vless
-  uuid: a7c34591-cc3c-49fb-a270-6f4ef8e12de3
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
-    short-id: b6e0c5d0f2d5f45d
-  servername: bobaibiba.site
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - Chain-Proxy
+    public-key: mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE
+    short-id: 470f6bb244a06faa
+  servername: c3b9d8t.fi7.nodegate.club
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 03 - Chain-Proxy
   server: 95.216.27.15
   port: 2054
   udp: true
@@ -57,36 +42,18 @@ proxies:
     short-id: abc0f18b2c98bc7e
   servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - Chain-Proxy
-  server: fi-hel-1.opentun.net
-  port: 8443
-  udp: true
-  type: vless
-  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: opentun-grpc
-- name: 🇫🇮 芬兰 (Finland) 06 - Chain-Proxy
-  server: 77.232.140.7
+- name: 🇫🇮 芬兰 (Finland) 04 - Chain-Proxy
+  server: 143.246.200.104
   port: 443
   udp: true
   type: vless
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  uuid: 8de4d0ce-9cef-4192-b579-f88066d0101b
+  flow: xtls-rprx-vision
   tls: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  servername: fi3.yndx-game.com
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929f
-    headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
-- name: 🇫🇮 芬兰 (Finland) 07 - Chain-Proxy
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 05 - Chain-Proxy
   server: 45.144.234.157
   port: 14430
   udp: true
@@ -97,30 +64,59 @@ proxies:
     path: /vless
     headers:
       Host: 45.144.234.157
-- name: 🇫🇮 芬兰 (Finland) 08 - Chain-Proxy
-  server: 196.196.204.138
-  port: 25353
+- name: 🇫🇮 芬兰 (Finland) 06 - Chain-Proxy
+  server: 196.198.111.206
+  port: 8443
   udp: true
   type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
-    short-id: 664b92f5168dd1b4
-  servername: storage-finland.peregrine-sub.net
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 09 - Chain-Proxy
-  server: 5.222.50.86
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: true
+  client-fingerprint: edge
+- name: 🇫🇮 芬兰 (Finland) 07 - Chain-Proxy
+  server: 13.32.121.54
   port: 443
   udp: true
-  type: trojan
-  password: ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs
-  sni: 5.222.50.86
+  type: vless
+  uuid: 656823aa-f266-4698-b462-1c7d68076d14
+  tls: true
+  servername: d9xprvjncssd7.cloudfront.net
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /connect/c793b4d749868ce5ebc23da06570f20e
+    path: /
+    headers:
+      Host: d9xprvjncssd7.cloudfront.net
+- name: 🇫🇮 芬兰 (Finland) 08 - Chain-Proxy
+  server: fi-hel-1.opentun.net
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: opentun-grpc
+- name: 🇫🇮 芬兰 (Finland) 09 - Chain-Proxy
+  server: 45.92.161.166
+  port: 25570
+  udp: true
+  type: vless
+  uuid: 75417c09-ed27-49d4-9197-bd7e05e53f95
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
+  servername: kookas.fi
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 10 - Chain-Proxy
   server: 201.24.125.191
   port: 25570
@@ -135,31 +131,19 @@ proxies:
   servername: kookas.fi
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 11 - Chain-Proxy
-  server: 45.92.161.166
-  port: 25570
+  server: 196.196.204.164
+  port: 25353
   udp: true
   type: vless
-  uuid: 75417c09-ed27-49d4-9197-bd7e05e53f95
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: 43dcff53849b81e6
-  servername: kookas.fi
+    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
+    short-id: 664b92f5168dd1b4
+  servername: storage-finland.peregrine-sub.net
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 12 - Chain-Proxy
-  server: docs.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: docs.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇫🇮 芬兰 (Finland) 13 - Chain-Proxy
   server: 77.83.247.149
   port: 443
   udp: true
@@ -189,7 +173,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 10 - Chain-Proxy
   - 🇫🇮 芬兰 (Finland) 11 - Chain-Proxy
   - 🇫🇮 芬兰 (Finland) 12 - Chain-Proxy
-  - 🇫🇮 芬兰 (Finland) 13 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -207,6 +190,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 10 - Chain-Proxy
   - 🇫🇮 芬兰 (Finland) 11 - Chain-Proxy
   - 🇫🇮 芬兰 (Finland) 12 - Chain-Proxy
-  - 🇫🇮 芬兰 (Finland) 13 - Chain-Proxy
 rules:
 - MATCH,PROXIES

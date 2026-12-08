@@ -33,33 +33,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇦🇹 奥地利 (Austria) 04 - Chain-Proxy",
-      "server": "92.112.48.142",
-      "server_port": 8443,
-      "uuid": "b69cf773-da16-486e-afce-a45b94f998b3",
-      "tls": {
-        "enabled": true,
-        "server_name": "senflarelink-node-wj1gsa.pages.dev",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/flow=fp=chrome",
-        "headers": {
-          "Host": "senflarelink-node-wj1gsa.pages.dev"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇦🇹 奥地利 (Austria) 01 - Chain-Proxy",
         "🇦🇹 奥地利 (Austria) 02 - Chain-Proxy",
-        "🇦🇹 奥地利 (Austria) 03 - Chain-Proxy",
-        "🇦🇹 奥地利 (Austria) 04 - Chain-Proxy"
+        "🇦🇹 奥地利 (Austria) 03 - Chain-Proxy"
       ]
     },
     {
@@ -68,8 +48,7 @@
       "outbounds": [
         "🇦🇹 奥地利 (Austria) 01 - Chain-Proxy",
         "🇦🇹 奥地利 (Austria) 02 - Chain-Proxy",
-        "🇦🇹 奥地利 (Austria) 03 - Chain-Proxy",
-        "🇦🇹 奥地利 (Austria) 04 - Chain-Proxy"
+        "🇦🇹 奥地利 (Austria) 03 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

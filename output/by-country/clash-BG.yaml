@@ -12,20 +12,6 @@ proxies:
   cipher: aes-256-cfb
   password: PRBf4BS2HvJqtWxY
 - name: 🇧🇬 保加利亚 (Bulgaria) 02 - Chain-Proxy
-  server: 213.183.63.60
-  port: 9030
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
-- name: 🇧🇬 保加利亚 (Bulgaria) 03 - Chain-Proxy
-  server: 213.183.63.60
-  port: 9066
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 2KUaE2a8NWTvuCZ3
-- name: 🇧🇬 保加利亚 (Bulgaria) 04 - Chain-Proxy
   server: 170.168.43.28
   port: 443
   udp: true
@@ -38,7 +24,7 @@ proxies:
     short-id: c8ac2d3510a3907b
   servername: betmenvpn.store
   client-fingerprint: chrome
-- name: 🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy
+- name: 🇧🇬 保加利亚 (Bulgaria) 03 - Chain-Proxy
   server: 195.123.226.21
   port: 443
   udp: true
@@ -51,7 +37,7 @@ proxies:
     short-id: 77bb0d07bddbc832
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- name: 🇧🇬 保加利亚 (Bulgaria) 06 - Chain-Proxy
+- name: 🇧🇬 保加利亚 (Bulgaria) 04 - Chain-Proxy
   server: 194.147.88.91
   port: 20116
   udp: true
@@ -64,32 +50,14 @@ proxies:
     short-id: c8ac2d3510a3907b
   servername: betmenvpn.store
   client-fingerprint: firefox
-- name: 🇧🇬 保加利亚 (Bulgaria) 07 - Chain-Proxy
-  server: mirror.plumstatic.com
+- name: 🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy
+  server: 131.123.42.245
   port: 443
   udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: mirror.plumstatic.com
+  type: hysteria2
+  password: 93cd9d9c-5cb8-4377-8604-0c366d424282
+  sni: bg.santexsaratov.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇧🇬 保加利亚 (Bulgaria) 08 - Chain-Proxy
-  server: assets2.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: assets2.plumstatic.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,9 +68,6 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 03 - Chain-Proxy
   - 🇧🇬 保加利亚 (Bulgaria) 04 - Chain-Proxy
   - 🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy
-  - 🇧🇬 保加利亚 (Bulgaria) 06 - Chain-Proxy
-  - 🇧🇬 保加利亚 (Bulgaria) 07 - Chain-Proxy
-  - 🇧🇬 保加利亚 (Bulgaria) 08 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -113,8 +78,5 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 03 - Chain-Proxy
   - 🇧🇬 保加利亚 (Bulgaria) 04 - Chain-Proxy
   - 🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy
-  - 🇧🇬 保加利亚 (Bulgaria) 06 - Chain-Proxy
-  - 🇧🇬 保加利亚 (Bulgaria) 07 - Chain-Proxy
-  - 🇧🇬 保加利亚 (Bulgaria) 08 - Chain-Proxy
 rules:
 - MATCH,PROXIES

@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇨🇾 塞浦路斯 (Cyprus) 01 - Chain-Proxy",
-      "server": "132.243.242.216",
+      "server": "195.133.93.227",
       "server_port": 9543,
       "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
       "flow": "xtls-rprx-vision",
@@ -27,6 +27,27 @@
     {
       "type": "vless",
       "tag": "🇨🇾 塞浦路斯 (Cyprus) 02 - Chain-Proxy",
+      "server": "132.243.242.216",
+      "server_port": 9543,
+      "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy",
       "server": "3ac64dg.msk5.hopnode.icu",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -49,56 +70,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy",
-      "server": "195.133.93.227",
-      "server_port": 9543,
-      "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇾 塞浦路斯 (Cyprus) 04 - Chain-Proxy",
-      "server": "vde.b.qaz.it.com",
-      "server_port": 9543,
-      "uuid": "ff893538-4260-4236-8a20-055e9d45c0ce",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage.yandexcloud.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
-          "short_id": "123abcdf"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇨🇾 塞浦路斯 (Cyprus) 01 - Chain-Proxy",
         "🇨🇾 塞浦路斯 (Cyprus) 02 - Chain-Proxy",
-        "🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy",
-        "🇨🇾 塞浦路斯 (Cyprus) 04 - Chain-Proxy"
+        "🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy"
       ]
     },
     {
@@ -107,8 +85,7 @@
       "outbounds": [
         "🇨🇾 塞浦路斯 (Cyprus) 01 - Chain-Proxy",
         "🇨🇾 塞浦路斯 (Cyprus) 02 - Chain-Proxy",
-        "🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy",
-        "🇨🇾 塞浦路斯 (Cyprus) 04 - Chain-Proxy"
+        "🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

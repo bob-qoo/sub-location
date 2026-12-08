@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇾 塞浦路斯 (Cyprus) 01 - Chain-Proxy
-  server: 132.243.242.216
+  server: 195.133.93.227
   port: 9543
   udp: true
   type: vless
@@ -18,6 +18,19 @@ proxies:
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
 - name: 🇨🇾 塞浦路斯 (Cyprus) 02 - Chain-Proxy
+  server: 132.243.242.216
+  port: 9543
+  udp: true
+  type: vless
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy
   server: 3ac64dg.msk5.hopnode.icu
   port: 443
   udp: true
@@ -32,32 +45,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: df15f9ab7ee1
-- name: 🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy
-  server: 195.133.93.227
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇨🇾 塞浦路斯 (Cyprus) 04 - Chain-Proxy
-  server: vde.b.qaz.it.com
-  port: 9543
-  udp: true
-  type: vless
-  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -66,7 +53,6 @@ proxy-groups:
   - 🇨🇾 塞浦路斯 (Cyprus) 01 - Chain-Proxy
   - 🇨🇾 塞浦路斯 (Cyprus) 02 - Chain-Proxy
   - 🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 04 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -75,6 +61,5 @@ proxy-groups:
   - 🇨🇾 塞浦路斯 (Cyprus) 01 - Chain-Proxy
   - 🇨🇾 塞浦路斯 (Cyprus) 02 - Chain-Proxy
   - 🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 04 - Chain-Proxy
 rules:
 - MATCH,PROXIES

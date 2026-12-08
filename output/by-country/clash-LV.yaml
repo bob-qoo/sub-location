@@ -6,67 +6,81 @@ log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - Chain-Proxy
   server: 185.135.86.175
-  port: 9007
+  port: 9036
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
+  password: hbtvgUz5uNYyB3Rf
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - Chain-Proxy
-  server: 185.135.86.175
-  port: 9094
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: rpgbNnU9rDDU4aWZ
-- name: 🇱🇻 拉脱维亚 (Latvia) 03 - Chain-Proxy
-  server: 185.135.86.175
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
-- name: 🇱🇻 拉脱维亚 (Latvia) 04 - Chain-Proxy
-  server: 185.135.86.175
-  port: 9082
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 45xgMgm386pjWjTx
-- name: 🇱🇻 拉脱维亚 (Latvia) 05 - Chain-Proxy
-  server: 185.135.86.175
-  port: 9033
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UTJA57ypk2XKQpnm
-- name: 🇱🇻 拉脱维亚 (Latvia) 06 - Chain-Proxy
-  server: 185.135.86.175
-  port: 9086
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇻 拉脱维亚 (Latvia) 07 - Chain-Proxy
-  server: 185.135.86.175
-  port: 9017
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: HAVAdE3nXhqA5nHp
-- name: 🇱🇻 拉脱维亚 (Latvia) 08 - Chain-Proxy
   server: 185.135.86.175
   port: 9034
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: Yg4MbdXFQ9HFFVY6
-- name: 🇱🇻 拉脱维亚 (Latvia) 09 - Chain-Proxy
+- name: 🇱🇻 拉脱维亚 (Latvia) 03 - Chain-Proxy
   server: 185.135.86.175
-  port: 9036
+  port: 9086
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: hbtvgUz5uNYyB3Rf
+  password: 37Z4TFCYhfxcpc9Q
+- name: 🇱🇻 拉脱维亚 (Latvia) 04 - Chain-Proxy
+  server: 185.135.86.175
+  port: 9068
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mwgRg9hRq3b4Qnwb
+- name: 🇱🇻 拉脱维亚 (Latvia) 05 - Chain-Proxy
+  server: 185.135.86.175
+  port: 9082
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 45xgMgm386pjWjTx
+- name: 🇱🇻 拉脱维亚 (Latvia) 06 - Chain-Proxy
+  server: 185.135.86.175
+  port: 9033
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: UTJA57ypk2XKQpnm
+- name: 🇱🇻 拉脱维亚 (Latvia) 07 - Chain-Proxy
+  server: 185.135.86.175
+  port: 9007
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: kSPmvwdFzGMMW5pY
+- name: 🇱🇻 拉脱维亚 (Latvia) 08 - Chain-Proxy
+  server: 91.108.189.10
+  port: 443
+  udp: true
+  type: vless
+  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
+  tls: true
+  reality-opts:
+    public-key: Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M
+    short-id: cf24c8ef2fb0a005
+  servername: 91-108-189-10.sslip.io
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇱🇻 拉脱维亚 (Latvia) 09 - Chain-Proxy
+  server: 131.123.13.211
+  port: 443
+  udp: true
+  type: vless
+  uuid: d5b9b669-40f8-4cbb-9920-073e63301391
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk
+    short-id: fd68f2d46eb72c06
+  servername: fi-sn.shelter-vpn.site
+  client-fingerprint: firefox
 - name: 🇱🇻 拉脱维亚 (Latvia) 10 - Chain-Proxy
   server: 104.165.205.42
   port: 8443
@@ -76,6 +90,14 @@ proxies:
   sni: speedtestmark.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 11 - Chain-Proxy
+  server: 141.98.164.138
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 8f25ca56-090e-4a74-b7cd-89222a0bdfb0
+  sni: media.embrofree.org
+  skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 (Latvia) 12 - Chain-Proxy
   server: 195.123.213.28
   port: 443
   udp: true
@@ -87,31 +109,7 @@ proxies:
     public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
     short-id: 5c256336e3b673fa
   servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇱🇻 拉脱维亚 (Latvia) 12 - Chain-Proxy
-  server: s3.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: s3.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇱🇻 拉脱维亚 (Latvia) 13 - Chain-Proxy
-  server: 45.38.143.210
-  port: 30584
-  udp: true
-  type: vless
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-  tls: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-    short-id: 67ece882d65d0f1a
-  servername: m.vk.com
-  client-fingerprint: edge
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -129,7 +127,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 10 - Chain-Proxy
   - 🇱🇻 拉脱维亚 (Latvia) 11 - Chain-Proxy
   - 🇱🇻 拉脱维亚 (Latvia) 12 - Chain-Proxy
-  - 🇱🇻 拉脱维亚 (Latvia) 13 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -147,6 +144,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 10 - Chain-Proxy
   - 🇱🇻 拉脱维亚 (Latvia) 11 - Chain-Proxy
   - 🇱🇻 拉脱维亚 (Latvia) 12 - Chain-Proxy
-  - 🇱🇻 拉脱维亚 (Latvia) 13 - Chain-Proxy
 rules:
 - MATCH,PROXIES

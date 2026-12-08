@@ -18,14 +18,56 @@ proxies:
   grpc-opts:
     grpc-service-name: 3fa1cdac1830d911
 - name: 🇷🇺 俄罗斯 (Russia) 02 - Chain-Proxy
-  server: 130.49.189.158
-  port: 43558
+  server: xinnusvpn.duckdns.org
+  port: 8443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  skip-cert-verify: false
+  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy
-  server: 195.206.235.232
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy
+  server: 194.67.120.41
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4b7f39c2-9d94-4fe2-aa11-127eaa15f04f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5ygCWXb78QD_GC07Ena8p0coHAaVSHasncE8v5bCG0U
+    short-id: aeecbe07
+  servername: max.ru
+  client-fingerprint: random
+- name: 🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy
+  server: 194.67.120.41
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4b7f39c2-9d94-4fe2-aa11-127eaa15f04f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 5ygCWXb78QD_GC07Ena8p0coHAaVSHasncE8v5bCG0U
+    short-id: aeecbe07
+  servername: max.ru
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
+  server: 201.8.64.254
   port: 443
   udp: true
   type: vless
@@ -36,128 +78,22 @@ proxies:
     short-id: 361d0dd59c70516f
   servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy
-  server: 103.88.243.142
-  port: 11592
+- name: 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
+  server: 45.152.113.35
+  port: 443
   udp: true
   type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy
-  server: xinnusvpn.duckdns.org
-  port: 8443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xinnusvpn.duckdns.org
+  password: 760604fe-5938-0001-9650-68f9642415d2
+  sni: svrwuvoncuaapgubkr.fcloudservices.site
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /wsnl
-- name: 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
-  server: 176.57.215.54
-  port: 37508
-  udp: true
-  type: vless
-  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
-  tls: true
-  reality-opts:
-    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
-    short-id: d3
-  servername: www.oracle.com
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
-  server: 45.10.43.219
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: xzhridtnihtmtgdoic.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: xzhridtnihtmtgdoic.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
-  server: 95.129.234.108
-  port: 8443
-  udp: true
-  type: vless
-  uuid: d86e6fda-e519-46ab-98eb-9ff9a9da5984
-  tls: true
-  servername: rowan-quay.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: android
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 01ef4cdceb3b3439
 - name: 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: d39eefdc-8e5a-0001-8bde-b333b1f03519
-  tls: true
-  servername: api.14887277.xyz
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7a321b5c-521a-0001-a902-32716218a804
-  tls: true
-  servername: api.14887277.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 11 - Chain-Proxy
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
-  tls: true
-  servername: sw-api.telemetryapi.org
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /api/v2/client/session/connect
-- name: 🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy
-  server: api.14887277.xyz
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy
   server: 185.178.208.167
   port: 443
   udp: true
@@ -172,19 +108,21 @@ proxies:
     path: /session
     headers:
       Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy
-  server: 147.45.97.130
-  port: 2066
+- name: 🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy
+  server: 185.178.208.167
+  port: 443
   udp: true
   type: vless
-  uuid: 4bec3709-0954-4173-ae59-3dee6cb8b961
-  flow: xtls-rprx-vision
+  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
   tls: true
-  reality-opts:
-    public-key: kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg
-    short-id: 1b2a3f
-  servername: google.com
-  client-fingerprint: random
+  servername: sw-api.telemetryapi.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/v2/client/session/connect
+    headers:
+      Host: sw-api.telemetryapi.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -200,10 +138,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy
-  - 🇷🇺 俄罗斯 (Russia) 11 - Chain-Proxy
-  - 🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy
-  - 🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy
-  - 🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -219,9 +153,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy
-  - 🇷🇺 俄罗斯 (Russia) 11 - Chain-Proxy
-  - 🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy
-  - 🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy
-  - 🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy
 rules:
 - MATCH,PROXIES
