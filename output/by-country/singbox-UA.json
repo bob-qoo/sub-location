@@ -5,23 +5,20 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 01 (家宽) - Chain-Proxy",
-      "server": "172.64.88.98",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 01 - Chain-Proxy",
+      "server": "139.100.213.31",
       "server_port": 443,
-      "uuid": "afa524de-2b93-4be9-b846-6bc88d8a2ce1",
+      "uuid": "6f34a071-9a87-0082-b01a-4b5a5c95e552",
       "tls": {
         "enabled": true,
-        "server_name": "1v5Vp5jsQ611A5dsm.PAges.dEV",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
+        "server_name": "shmyak-game.com",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560fp=chrome",
+        "path": "/ws-d3dce97ffc67ffae781a6122",
         "headers": {
-          "Host": "1v5Vp5jsQ611A5dsm.PAges.dEV"
+          "Host": "shmyak-game.com"
         }
       }
     },
@@ -30,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (家宽) - Chain-Proxy"
+        "🇺🇦 乌克兰 (Ukraine) 01 - Chain-Proxy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (家宽) - Chain-Proxy"
+        "🇺🇦 乌克兰 (Ukraine) 01 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

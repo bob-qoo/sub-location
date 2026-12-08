@@ -5,18 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - Chain-Proxy
-  server: 196.198.111.197
-  port: 8443
-  udp: true
-  type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: false
-  client-fingerprint: edge
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
-  server: 104.16.90.120
+  server: 216.24.57.1
   port: 2095
   udp: true
   type: vless
@@ -26,7 +15,7 @@ proxies:
     path: /
     headers:
       Host: xn--alspeedtest.net.onlinewebsite24.ir
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
   server: 2.27.243.120
   port: 443
   udp: true
@@ -35,27 +24,23 @@ proxies:
   tls: true
   servername: germanyhetz.onlineblog.ir
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: httpupgrade
   httpupgrade-opts:
     path: /
     headers:
       Host: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy
-  server: 185.255.115.82
-  port: 443
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
+  server: 196.198.111.206
+  port: 8443
   udp: true
   type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk
-    short-id: 387cae96238a0ff2
-  servername: 0ae841g.ee3.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c202f45df63d
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: true
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -64,7 +49,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,6 +57,5 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - Chain-Proxy
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - Chain-Proxy
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 - Chain-Proxy
 rules:
 - MATCH,PROXIES
