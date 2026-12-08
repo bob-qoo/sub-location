@@ -15,7 +15,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -33,18 +33,26 @@
       "tls": {
         "enabled": true,
         "server_name": "buch-3.turbo-tunnel.com",
-        "insecure": false
+        "insecure": true
       }
     },
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy",
+      "server": "82.152.132.211",
+      "server_port": 8044,
+      "method": "chacha20-ietf-poly1305",
+      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 04 - Chain-Proxy",
       "server": "185.156.44.99",
       "server_port": 443,
       "password": "gf1:gfhysteria2024",
       "tls": {
         "enabled": true,
-        "server_name": "whatsapp.com",
+        "server_name": "185.156.44.99",
         "insecure": true
       }
     },
@@ -55,7 +63,8 @@
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy",
         "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy",
-        "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy"
+        "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy",
+        "🇷🇴 罗马尼亚 (Romania) 04 - Chain-Proxy"
       ]
     },
     {
@@ -64,7 +73,8 @@
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy",
         "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy",
-        "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy"
+        "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy",
+        "🇷🇴 罗马尼亚 (Romania) 04 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

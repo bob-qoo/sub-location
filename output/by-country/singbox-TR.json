@@ -7,7 +7,7 @@
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
       "server": "188.132.174.237",
-      "server_port": 44309,
+      "server_port": 55164,
       "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
@@ -22,7 +22,7 @@
         "server_name": "tr1.nfnpx.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -32,16 +32,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
       "server": "direct-turkey.gamecenter-apple.info",
       "server_port": 443,
       "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
@@ -66,23 +58,31 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+    },
+    {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
-      "server": "193.233.223.232",
-      "server_port": 443,
-      "uuid": "a7970b8b-800b-45b6-8533-0ba6c37bd18b",
+      "server": "131.123.13.211",
+      "server_port": 2096,
+      "uuid": "d5b9b669-40f8-4cbb-9920-073e63301391",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "tr.staticedge.cloud",
+        "server_name": "fi-sn.shelter-vpn.site",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4",
-          "short_id": "3019a6f3ed332ef1"
+          "public_key": "CrbrmnQIxwg3zNLzvT6D1osJg9Q_wDCYSFWtRL4GbS0",
+          "short_id": "34c1b24258bd35f4"
         }
       }
     },

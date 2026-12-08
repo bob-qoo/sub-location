@@ -19,21 +19,21 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: r7P6eQcp+Ta0r4761Gn6rsQ/72NWuGfUueF6OoPBHxk=
 - name: 🇳🇱 荷兰 (Netherlands) 03 - Chain-Proxy
-  server: 213.176.16.147
-  port: 1080
+  server: 82.38.31.162
+  port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇳🇱 荷兰 (Netherlands) 04 - Chain-Proxy
-  server: 82.38.31.213
+  server: 82.38.31.157
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇳🇱 荷兰 (Netherlands) 05 - Chain-Proxy
-  server: 82.38.31.182
+  server: 82.38.31.215
   port: 8080
   udp: true
   type: ss
@@ -47,177 +47,160 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: 6daLqV3AjUb3
 - name: 🇳🇱 荷兰 (Netherlands) 07 - Chain-Proxy
-  server: 82.38.31.211
+  server: 82.38.31.181
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 08 - Chain-Proxy
-  server: 82.38.31.187
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 09 - Chain-Proxy
-  server: 82.38.31.179
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 10 - Chain-Proxy
-  server: 193.29.139.235
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 11 - Chain-Proxy
-  server: 82.38.31.191
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 12 - Chain-Proxy
-  server: 82.38.31.198
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 13 - Chain-Proxy
   server: 82.38.31.195
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 14 - Chain-Proxy
-  server: 82.38.31.202
-  port: 8080
+- name: 🇳🇱 荷兰 (Netherlands) 09 - Chain-Proxy
+  server: 108.181.122.170
+  port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 15 - Chain-Proxy
-  server: 82.38.31.156
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 16 - Chain-Proxy
-  server: 82.38.31.49
-  port: 8080
+  password: CJmTCCx7Ltud
+- name: 🇳🇱 荷兰 (Netherlands) 10 - Chain-Proxy
+  server: 82.38.31.165
+  port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 17 - Chain-Proxy
-  server: 82.38.31.178
+- name: 🇳🇱 荷兰 (Netherlands) 11 - Chain-Proxy
+  server: 193.29.139.223
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 18 - Chain-Proxy
-  server: 82.38.31.206
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 19 - Chain-Proxy
-  server: 82.38.31.204
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 20 - Chain-Proxy
+- name: 🇳🇱 荷兰 (Netherlands) 12 - Chain-Proxy
   server: 82.38.31.66
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 21 - Chain-Proxy
-  server: 82.38.31.61
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 22 - Chain-Proxy
-  server: 82.38.31.162
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 23 - Chain-Proxy
+- name: 🇳🇱 荷兰 (Netherlands) 13 - Chain-Proxy
   server: 82.38.31.62
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 24 - Chain-Proxy
-  server: 82.38.31.35
+- name: 🇳🇱 荷兰 (Netherlands) 14 - Chain-Proxy
+  server: 82.38.31.207
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 15 - Chain-Proxy
+  server: 82.38.31.49
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 25 - Chain-Proxy
+- name: 🇳🇱 荷兰 (Netherlands) 16 - Chain-Proxy
+  server: 82.38.31.203
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 17 - Chain-Proxy
+  server: 82.38.31.201
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 18 - Chain-Proxy
+  server: 82.38.31.61
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 荷兰 (Netherlands) 19 - Chain-Proxy
+  server: 193.29.139.212
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+- name: 🇳🇱 荷兰 (Netherlands) 20 - Chain-Proxy
   server: 82.38.31.46
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 26 - Chain-Proxy
-  server: 82.38.31.218
+- name: 🇳🇱 荷兰 (Netherlands) 21 - Chain-Proxy
+  server: 82.38.31.212
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 27 - Chain-Proxy
-  server: 152.53.106.143
-  port: 2342
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 2bueDRvM0TvY7ttZCGy9AB
-- name: 🇳🇱 荷兰 (Netherlands) 28 - Chain-Proxy
-  server: 82.38.31.217
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 29 - Chain-Proxy
+- name: 🇳🇱 荷兰 (Netherlands) 22 - Chain-Proxy
   server: 82.38.31.39
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 30 - Chain-Proxy
-  server: 51.15.16.68
-  port: 8447
+- name: 🇳🇱 荷兰 (Netherlands) 23 - Chain-Proxy
+  server: 82.38.31.187
+  port: 8080
   udp: true
-  type: hysteria2
-  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: HVD1C0uyo38mMz8B
-- name: 🇳🇱 荷兰 (Netherlands) 31 - Chain-Proxy
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 24 - Chain-Proxy
+  server: 193.29.139.198
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 25 - Chain-Proxy
+  server: 82.38.31.35
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 荷兰 (Netherlands) 26 - Chain-Proxy
+  server: 51.15.16.68
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 2e7c6265-6933-4a91-bd43-b4fd2e9566c8
+  tls: true
+  reality-opts:
+    public-key: nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o
+    short-id: e9272cf492b43a48
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 27 - Chain-Proxy
+  server: 163.172.213.174
+  port: 80
+  udp: true
+  type: vless
+  uuid: e73df646-1f62-41bf-8c50-653497d603d0
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇳🇱 荷兰 (Netherlands) 28 - Chain-Proxy
   server: 51.158.206.26
   port: 23576
   udp: true
@@ -230,64 +213,54 @@ proxies:
     short-id: '01'
   servername: fuck.rkn
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 32 - Chain-Proxy
-  server: 51.15.16.68
-  port: 2053
+- name: 🇳🇱 荷兰 (Netherlands) 29 - Chain-Proxy
+  server: 82.38.31.183
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 30 - Chain-Proxy
+  server: 94.156.117.24
+  port: 8443
   udp: true
   type: vless
-  uuid: 2e7c6265-6933-4a91-bd43-b4fd2e9566c8
+  uuid: a23ac1b5-6644-4140-901f-bb5b2d509578
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o
-    short-id: e9272cf492b43a48
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇳🇱 荷兰 (Netherlands) 33 - Chain-Proxy
-  server: 146.103.102.187
-  port: 443
+    public-key: UgBNdBS7YfeljIxXEoYkvEysQ-_s0yxDWwmiCIQAeVY
+    short-id: 8e9933a75e506f
+  servername: www.google.com
+  client-fingerprint: qq
+- name: 🇳🇱 荷兰 (Netherlands) 31 - Chain-Proxy
+  server: 82.38.31.211
+  port: 8080
   udp: true
-  type: hysteria2
-  password: 9acefc01-f649-42f8-a09e-9d62414f140b
-  sni: docs.blog-forme.ru
-  skip-cert-verify: true
-- name: 🇳🇱 荷兰 (Netherlands) 34 - Chain-Proxy
-  server: 51.15.16.68
-  port: 8444
-  udp: true
-  type: hysteria2
-  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: HVD1C0uyo38mMz8B
-- name: 🇳🇱 荷兰 (Netherlands) 35 - Chain-Proxy
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 32 - Chain-Proxy
   server: 171.22.183.158
   port: 42848
   udp: true
   type: hysteria2
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   sni: 171.22.183.158
-  skip-cert-verify: true
-- name: 🇳🇱 荷兰 (Netherlands) 36 - Chain-Proxy
-  server: 51.15.16.68
-  port: 8445
-  udp: true
-  type: hysteria2
-  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: HVD1C0uyo38mMz8B
-- name: 🇳🇱 荷兰 (Netherlands) 37 - Chain-Proxy
-  server: 163.172.214.188
-  port: 80
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 33 - Chain-Proxy
+  server: 2.59.183.167
+  port: 443
   udp: true
   type: vless
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-  network: ws
-  ws-opts:
-    path: /vless/
-- name: 🇳🇱 荷兰 (Netherlands) 38 - Chain-Proxy
+  uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
+  tls: true
+  reality-opts:
+    public-key: OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4
+    short-id: a1b2c3d4
+  servername: www.samsung.com
+  client-fingerprint: random
+- name: 🇳🇱 荷兰 (Netherlands) 34 - Chain-Proxy
   server: 177.3.219.101
   port: 443
   udp: true
@@ -302,116 +275,51 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇳🇱 荷兰 (Netherlands) 39 - Chain-Proxy
-  server: 209.38.42.238
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 40 - Chain-Proxy
-  server: 135.126.12.63
+- name: 🇳🇱 荷兰 (Netherlands) 35 - Chain-Proxy
+  server: 146.103.102.187
   port: 443
-  udp: true
-  type: vless
-  uuid: ef425596-cebf-4b9a-a717-e8723a9af17c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RKk0ZI_HLCIcKazpSNmHMj8ZSAS9zMbkJyEEOSgGFDs
-    short-id: 06160f2c28b98314
-  servername: nl11.haar.lol
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 41 - Chain-Proxy
-  server: 51.158.206.34
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 42 - Chain-Proxy
-  server: 147.45.61.144
-  port: 443
-  udp: true
-  type: vless
-  uuid: 04812b68-47ad-48ee-b96d-ab9127679634
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs
-    short-id: b725584749527b07
-  servername: s2.frenchymyrsep.click
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 43 - Chain-Proxy
-  server: 150.251.142.35
-  port: 8443
   udp: true
   type: hysteria2
-  password: ad34d129-3ba6-4c2b-a3d4-b0c05a05bca7
-  sni: speedtestmark.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 44 - Chain-Proxy
-  server: 141.101.115.1
+  password: 9acefc01-f649-42f8-a09e-9d62414f140b
+  sni: docs.blog-forme.ru
+  skip-cert-verify: true
+- name: 🇳🇱 荷兰 (Netherlands) 36 - Chain-Proxy
+  server: nl.alpheratzz.org
   port: 8443
   udp: true
   type: vless
-  uuid: 027076da-bc18-4782-9bd0-507d0c02710f
-  tls: true
-  servername: cf-config-panel.sukot.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /?ed=2048fp=android
-    headers:
-      Host: cf-config-panel.sukot.workers.dev
-- name: 🇳🇱 荷兰 (Netherlands) 45 - Chain-Proxy
-  server: 178.254.168.56
-  port: 443
-  udp: true
-  type: vless
-  uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  servername: brointelengence.com
+  servername: api-v2-6b128932.vmagnum.win
+  skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 46 - Chain-Proxy
-  server: 9.247.54.211
+- name: 🇳🇱 荷兰 (Netherlands) 37 - Chain-Proxy
+  server: 193.148.253.75
   port: 443
   udp: true
   type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   tls: true
   reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 47 - Chain-Proxy
-  server: 188.166.81.135
-  port: 1270
+    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
+    short-id: 8956c57cb4c4f8d2
+  servername: f0d7aft.nl13.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 38 - Chain-Proxy
+  server: 163.172.214.188
+  port: 8443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 48 - Chain-Proxy
-  server: 216.57.105.110
+  servername: SC-TheNetherlands1.09vpn.com
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇳🇱 荷兰 (Netherlands) 39 - Chain-Proxy
+  server: 89.124.99.206
   port: 443
   udp: true
   type: vless
@@ -421,28 +329,9 @@ proxies:
   reality-opts:
     public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
     short-id: 76fcb5564b425e62
-  servername: nl2.nfnpx.online
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 49 - Chain-Proxy
-  server: 2.59.183.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
-  tls: true
-  reality-opts:
-    public-key: OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4
-  servername: www.samsung.com
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 50 - Chain-Proxy
-  server: 5.129.235.85
-  port: 443
-  udp: true
-  type: hysteria2
-  password: gf1:gfhysteria2024
-  sni: 5.129.235.85
-  skip-cert-verify: true
-- name: 🇳🇱 荷兰 (Netherlands) 51 - Chain-Proxy
+  servername: nl3.nfnpx.online
+  client-fingerprint: safari
+- name: 🇳🇱 荷兰 (Netherlands) 40 - Chain-Proxy
   server: 163.172.213.174
   port: 8443
   udp: true
@@ -454,57 +343,7 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇳🇱 荷兰 (Netherlands) 52 - Chain-Proxy
-  server: 185.134.203.106
-  port: 443
-  udp: true
-  type: vless
-  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-    short-id: db04ce8bdb8900f1
-  servername: 1.3.3.7
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 53 - Chain-Proxy
-  server: 87.199.205.28
-  port: 443
-  udp: true
-  type: vless
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: a9c11b06829163c9
-  servername: vkvd754.okcdn.ru
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 54 - Chain-Proxy
-  server: 79.182.70.192
-  port: 443
-  udp: true
-  type: vless
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  tls: true
-  reality-opts:
-    public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
-    short-id: c71118d9399fb8c2
-  servername: 15d7fft.nl11.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 55 - Chain-Proxy
-  server: 153.56.229.81
-  port: 443
-  udp: true
-  type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-  tls: true
-  reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-  servername: 4d4f0et.ee5.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 56 - Chain-Proxy
+- name: 🇳🇱 荷兰 (Netherlands) 41 - Chain-Proxy
   server: nl1.nfnpx.online
   port: 443
   udp: true
@@ -517,93 +356,96 @@ proxies:
     short-id: 76fcb5564b425e62
   servername: nl1.nfnpx.online
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 57 - Chain-Proxy
-  server: nl-egl-1.opentun.net
+- name: 🇳🇱 荷兰 (Netherlands) 42 - Chain-Proxy
+  server: 216.57.105.110
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+  servername: nl2.nfnpx.online
+  client-fingerprint: random
+- name: 🇳🇱 荷兰 (Netherlands) 43 - Chain-Proxy
+  server: 150.251.142.35
   port: 8443
   udp: true
+  type: hysteria2
+  password: ad34d129-3ba6-4c2b-a3d4-b0c05a05bca7
+  sni: speedtestmark.com
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 44 - Chain-Proxy
+  server: 51.15.16.68
+  port: 8445
+  udp: true
+  type: hysteria2
+  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HVD1C0uyo38mMz8B
+- name: 🇳🇱 荷兰 (Netherlands) 45 - Chain-Proxy
+  server: 153.56.229.81
+  port: 443
+  udp: true
   type: vless
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
+  uuid: 63752397-93b6-4508-960e-d02af372e220
   tls: true
   reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  servername: 4d4f0et.ee5.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 46 - Chain-Proxy
+  server: 51.158.206.34
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 47 - Chain-Proxy
+  server: nl.angelinavpn.com
+  port: 14443
+  udp: true
+  type: hysteria2
+  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  sni: top8hs.online
+  skip-cert-verify: true
+- name: 🇳🇱 荷兰 (Netherlands) 48 - Chain-Proxy
+  server: 45.95.232.233
+  port: 8446
+  udp: true
+  type: vless
+  uuid: dac0e736-5c69-4b7c-8b1d-27cbbc3bd948
+  tls: true
+  reality-opts:
+    public-key: XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA
+    short-id: 555ac69b22424282
+  servername: 1c.hlclub.tech
   client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: opentun-grpc
-- name: 🇳🇱 荷兰 (Netherlands) 58 - Chain-Proxy
-  server: 89.40.70.197
-  port: 443
-  udp: true
-  type: hysteria2
-  password: a4b069f8-c87a-424a-a196-46743963f06c
-  sni: big2.cf-data-sync.ru
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 59 - Chain-Proxy
-  server: 5.23.53.44
-  port: 443
+    grpc-service-name: grpc-tunnel
+- name: 🇳🇱 荷兰 (Netherlands) 49 - Chain-Proxy
+  server: 163.172.214.188
+  port: 80
   udp: true
   type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
   network: ws
   ws-opts:
-    path: /
-- name: 🇳🇱 荷兰 (Netherlands) 60 - Chain-Proxy
-  server: 196.245.153.92
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-    short-id: d3bd772514c87d28
-  servername: 717252g.nl8.h1clayd.click
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 204adda7e3da
-- name: 🇳🇱 荷兰 (Netherlands) 61 - Chain-Proxy
-  server: 195.206.235.74
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
-    short-id: 8956c57cb4c4f8d2
-  servername: f0d7aft.nl13.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 62 - Chain-Proxy
-  server: 37.18.14.174
-  port: 8444
-  udp: true
-  type: hysteria2
-  password: 0d428835-f81a-4915-91bb-e450a4fafdf0
-  sni: o2.origincache.net
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 63 - Chain-Proxy
-  server: 164.5.225.144
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  tls: true
-  reality-opts:
-    public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-    short-id: fc8e5fe34703dbb7
-  servername: a5f590g.nl9.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 929bd1552ca3
-- name: 🇳🇱 荷兰 (Netherlands) 64 - Chain-Proxy
-  server: free-amsterdam-node-1.cloudwidecdn.com
+    path: /vless/
+- name: 🇳🇱 荷兰 (Netherlands) 50 - Chain-Proxy
+  server: 86.54.28.75
   port: 443
   udp: true
   type: vless
@@ -615,15 +457,61 @@ proxies:
     short-id: 1d86d17709852910
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 65 - Chain-Proxy
-  server: 138.16.143.47
+- name: 🇳🇱 荷兰 (Netherlands) 51 - Chain-Proxy
+  server: 51.15.16.68
+  port: 8444
+  udp: true
+  type: hysteria2
+  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HVD1C0uyo38mMz8B
+- name: 🇳🇱 荷兰 (Netherlands) 52 - Chain-Proxy
+  server: 82.38.31.219
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 53 - Chain-Proxy
+  server: 8d3887t.nl25.h1clayd.shop
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  tls: true
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 54 - Chain-Proxy
+  server: 5.129.235.85
   port: 443
   udp: true
   type: hysteria2
-  password: 63c1fb21-3462-4c4a-ab3c-27bbe5c0ea6b
-  sni: ne13847.cdn-video.pro
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 66 - Chain-Proxy
+  password: gf1:gfhysteria2024
+  sni: 5.129.235.85
+  skip-cert-verify: true
+- name: 🇳🇱 荷兰 (Netherlands) 55 - Chain-Proxy
+  server: 51.15.16.68
+  port: 8447
+  udp: true
+  type: hysteria2
+  password: capadmae6e0190:moJK4Js1rEdUv1eWIqyjX1QB
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HVD1C0uyo38mMz8B
+- name: 🇳🇱 荷兰 (Netherlands) 56 - Chain-Proxy
+  server: 213.176.16.147
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+- name: 🇳🇱 荷兰 (Netherlands) 57 - Chain-Proxy
   server: 130.12.242.106
   port: 443
   udp: true
@@ -635,25 +523,23 @@ proxies:
     public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
     short-id: 15affa0af66dfc79
   servername: deepl.com
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 67 - Chain-Proxy
-  server: 51.15.19.206
+  client-fingerprint: edge
+- name: 🇳🇱 荷兰 (Netherlands) 58 - Chain-Proxy
+  server: nl-egl-1.opentun.net
   port: 8443
   udp: true
-  type: hysteria2
-  password: HowdyHysteria2023w0W
-  sni: 51.15.19.206
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: HysteriaHowdy
-- name: 🇳🇱 荷兰 (Netherlands) 68 - Chain-Proxy
-  server: 140.82.56.38
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: iOaIXNsQXVIxwmkY
-- name: 🇳🇱 荷兰 (Netherlands) 69 - Chain-Proxy
+  type: vless
+  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
+  tls: true
+  reality-opts:
+    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
+    short-id: be7988e8
+  servername: www.bing.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: opentun-grpc
+- name: 🇳🇱 荷兰 (Netherlands) 59 - Chain-Proxy
   server: 1c.hlclub.tech
   port: 27020
   udp: true
@@ -664,10 +550,67 @@ proxies:
     public-key: XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA
     short-id: 555ac69b22424282
   servername: 1c.hlclub.tech
-  client-fingerprint: ios
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-tunnel
+- name: 🇳🇱 荷兰 (Netherlands) 60 - Chain-Proxy
+  server: 79.182.70.232
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 61 - Chain-Proxy
+  server: 178.254.168.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  servername: brointelengence.com
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 62 - Chain-Proxy
+  server: 82.38.31.198
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 63 - Chain-Proxy
+  server: 185.134.203.106
+  port: 443
+  udp: true
+  type: vless
+  uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+  servername: 1.3.3.7
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 64 - Chain-Proxy
+  server: 179.254.115.118
+  port: 443
+  udp: true
+  type: vless
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  tls: true
+  reality-opts:
+    public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
+    short-id: c71118d9399fb8c2
+  servername: 15d7fft.nl11.h1clayd.click
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -737,11 +680,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 62 - Chain-Proxy
   - 🇳🇱 荷兰 (Netherlands) 63 - Chain-Proxy
   - 🇳🇱 荷兰 (Netherlands) 64 - Chain-Proxy
-  - 🇳🇱 荷兰 (Netherlands) 65 - Chain-Proxy
-  - 🇳🇱 荷兰 (Netherlands) 66 - Chain-Proxy
-  - 🇳🇱 荷兰 (Netherlands) 67 - Chain-Proxy
-  - 🇳🇱 荷兰 (Netherlands) 68 - Chain-Proxy
-  - 🇳🇱 荷兰 (Netherlands) 69 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -811,10 +749,5 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 62 - Chain-Proxy
   - 🇳🇱 荷兰 (Netherlands) 63 - Chain-Proxy
   - 🇳🇱 荷兰 (Netherlands) 64 - Chain-Proxy
-  - 🇳🇱 荷兰 (Netherlands) 65 - Chain-Proxy
-  - 🇳🇱 荷兰 (Netherlands) 66 - Chain-Proxy
-  - 🇳🇱 荷兰 (Netherlands) 67 - Chain-Proxy
-  - 🇳🇱 荷兰 (Netherlands) 68 - Chain-Proxy
-  - 🇳🇱 荷兰 (Netherlands) 69 - Chain-Proxy
 rules:
 - MATCH,PROXIES
