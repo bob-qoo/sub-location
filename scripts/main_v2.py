@@ -126,6 +126,9 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/hezhanleiok/freesub/main/output/v2ray.txt",
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub1.txt",
     "https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/main/sub.txt",
+    "https://raw.githubusercontent.com/HosseinKoofi/GO_V2rayCollector/main/mixed_iran.txt",
+    "https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt",
+    "https://raw.githubusercontent.com/Subzio/subzio/main/HYSTERIA2.txt",
 ]
 
 OUTPUT_DIR = "output"
