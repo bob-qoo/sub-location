@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy
+  server: 72.5.43.195
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
+  sni: buch-3.turbo-tunnel.com
+  skip-cert-verify: false
+- name: 🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy
   server: 46.28.67.55
   port: 443
   udp: true
@@ -17,14 +25,14 @@ proxies:
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy
-  server: buch-3.turbo-tunnel.com
+- name: 🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy
+  server: 185.156.44.99
   port: 443
   udp: true
   type: hysteria2
-  password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
-  sni: buch-3.turbo-tunnel.com
-  skip-cert-verify: false
+  password: gf1:gfhysteria2024
+  sni: speedtest.tinkoff.ru
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,6 +40,7 @@ proxy-groups:
   - AUTO
   - 🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy
   - 🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy
+  - 🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -39,5 +48,6 @@ proxy-groups:
   proxies:
   - 🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy
   - 🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy
+  - 🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy
 rules:
 - MATCH,PROXIES

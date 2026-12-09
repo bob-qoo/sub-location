@@ -6,23 +6,9 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy",
-      "server": "144.31.130.96",
-      "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "tr1.nfnpx.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
-          "short_id": "76fcb5564b425e62"
-        }
-      }
+      "server": "188.132.174.237",
+      "server_port": 44309,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
       "type": "vless",
@@ -32,8 +18,29 @@
       "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
+      "server": "144.31.130.96",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "tr1.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+          "short_id": "76fcb5564b425e62"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
       "server": "tr-bur-01.theunknows.com",
       "server_port": 444,
       "password": "a8dffcbf-d83e-4711-8694-3a865c39704f",
@@ -45,7 +52,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
       "server": "78.135.73.190",
       "server_port": 443,
       "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
@@ -71,11 +78,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
+      "tag": "🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy",
       "server": "107.161.174.215",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
-      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
     },
     {
       "type": "selector",
@@ -86,7 +93,8 @@
         "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
-        "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy"
+        "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy"
       ]
     },
     {
@@ -97,7 +105,8 @@
         "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy",
         "🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy",
-        "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy"
+        "🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 06 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

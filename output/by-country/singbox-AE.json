@@ -12,8 +12,16 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 02 - Chain-Proxy",
+      "server": "151.241.19.29",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 - Chain-Proxy",
       "server": "31.59.169.173",
       "server_port": 443,
       "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
@@ -37,8 +45,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 03 - Chain-Proxy",
-      "server": "vde.b.qaz.it.com",
+      "tag": "🇦🇪 阿联酋 (UAE) 04 - Chain-Proxy",
+      "server": "212.192.3.237",
       "server_port": 9543,
       "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
       "flow": "xtls-rprx-vision",
@@ -58,36 +66,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 04 - Chain-Proxy",
-      "server": "144.31.130.140",
-      "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ae1.nfnpx.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo",
-          "short_id": "eda3fdbedf69a6a3"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 05 - Chain-Proxy",
-      "server": "151.241.19.29",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 06 - Chain-Proxy",
       "server": "212.192.3.63",
       "server_port": 9543,
       "uuid": "ff893538-4260-4236-8a20-055e9d45c0ce",
@@ -108,7 +87,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 07 - Chain-Proxy",
+      "tag": "🇦🇪 阿联酋 (UAE) 06 - Chain-Proxy",
       "server": "95.174.68.188",
       "server_port": 14430,
       "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
@@ -117,6 +96,27 @@
         "path": "/vless",
         "headers": {
           "Host": "95.174.68.188"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 07 - Chain-Proxy",
+      "server": "212.192.3.113",
+      "server_port": 9543,
+      "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
         }
       }
     },
