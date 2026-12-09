@@ -6,39 +6,39 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - Chain-Proxy
   server: 217.30.10.44
-  port: 9062
+  port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
+  password: U6qnYRhfyDmn8sgn
 - name: 🇵🇱 波兰 (Poland) 02 - Chain-Proxy
   server: 217.30.10.44
-  port: 9052
+  port: 9006
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: jt2ekBNc9HuVtm2a
+  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 (Poland) 03 - Chain-Proxy
-  server: 217.30.10.44
-  port: 9063
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: aQqJbtwFGcCCaeL3
-- name: 🇵🇱 波兰 (Poland) 04 - Chain-Proxy
   server: 217.30.10.44
   port: 9095
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: N7j3pdTYkKmsy8CR
-- name: 🇵🇱 波兰 (Poland) 05 - Chain-Proxy
+- name: 🇵🇱 波兰 (Poland) 04 - Chain-Proxy
   server: 217.30.10.44
-  port: 9099
+  port: 9042
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
+  password: S7KwUu7yBy58S3Ga
+- name: 🇵🇱 波兰 (Poland) 05 - Chain-Proxy
+  server: 217.30.10.44
+  port: 9062
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
 - name: 🇵🇱 波兰 (Poland) 06 - Chain-Proxy
   server: 217.30.10.44
   port: 9076
@@ -48,33 +48,47 @@ proxies:
   password: S2zDyyPcmZN2h8EC
 - name: 🇵🇱 波兰 (Poland) 07 - Chain-Proxy
   server: 217.30.10.44
+  port: 9063
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: aQqJbtwFGcCCaeL3
+- name: 🇵🇱 波兰 (Poland) 08 - Chain-Proxy
+  server: 217.30.10.44
+  port: 9052
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: jt2ekBNc9HuVtm2a
+- name: 🇵🇱 波兰 (Poland) 09 - Chain-Proxy
+  server: 217.30.10.44
   port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 08 - Chain-Proxy
-  server: 217.30.10.44
-  port: 9041
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 09 - Chain-Proxy
-  server: 217.30.10.44
-  port: 9006
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 (Poland) 10 - Chain-Proxy
-  server: 217.30.10.44
-  port: 9042
+  server: 51.83.225.123
+  port: 8443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
+  type: vmess
+  uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe
+  alterId: 0
+  cipher: auto
 - name: 🇵🇱 波兰 (Poland) 11 - Chain-Proxy
+  server: 144.31.171.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 12 - Chain-Proxy
   server: 45.194.66.177
   port: 443
   udp: true
@@ -84,9 +98,9 @@ proxies:
   tls: true
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 12 - Chain-Proxy
-  server: 144.31.4.91
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 13 - Chain-Proxy
+  server: media-pl2.starmy.store
   port: 443
   udp: true
   type: vless
@@ -97,38 +111,28 @@ proxies:
     public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
     short-id: c47eebaddf019503
   servername: pl2.nfnpx.online
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 13 - Chain-Proxy
-  server: 195.206.235.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
-    short-id: 5cbfeb6eeec6c9d0
-  servername: 85d9e9g.pl17.hopnode.icu
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: df97e0be0d84
 - name: 🇵🇱 波兰 (Poland) 14 - Chain-Proxy
-  server: 217.11.164.195
+  server: 77.83.198.35
   port: 443
   udp: true
   type: vless
-  uuid: 743aa979-b073-4884-a4fb-a67ad7683d25
+  uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: rUieohAZhBAPoON4i4OIOZiJexdEZfQEIaq5uDc7nH0
-    short-id: fc88b09e96dd89ad
-  servername: 8cb1f8g.pl5.hopnode.icu
+    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
+    short-id: ade1cf236f098397
+  servername: 6a64d6t.pl5.hopnode.icu
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: b5211231c2f7
 - name: 🇵🇱 波兰 (Poland) 15 - Chain-Proxy
+  server: 51.83.225.123
+  port: 1080
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: tQEAA77-kx0ciqh-3lu_pIlD
+- name: 🇵🇱 波兰 (Poland) 16 - Chain-Proxy
   server: 217.60.25.67
   port: 443
   udp: true
@@ -138,37 +142,26 @@ proxies:
   tls: true
   servername: docs.mediadocs.online
   skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 16 - Chain-Proxy
+- name: 🇵🇱 波兰 (Poland) 17 - Chain-Proxy
   server: 151.115.101.137
   port: 443
   udp: true
   type: trojan
-  password: h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR
-  sni: static.24ip.me
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 17 - Chain-Proxy
-  server: 51.83.225.123
-  port: 1080
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: tQEAA77-kx0ciqh-3lu_pIlD
+  password: Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v
+  sni: 151.115.101.137
+  skip-cert-verify: true
 - name: 🇵🇱 波兰 (Poland) 18 - Chain-Proxy
-  server: 153.56.231.249
+  server: 95e489t.pl17.hopnode.icu
   port: 443
   udp: true
   type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   tls: true
   reality-opts:
-    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-    short-id: 761e084bfa7e0c78
-  servername: b1fca7g.pl11.hopnode.icu
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 9de69a52a650
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+  servername: 95e489t.pl17.hopnode.icu
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 19 - Chain-Proxy
   server: 150.251.113.34
   port: 443
@@ -181,8 +174,31 @@ proxies:
     public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
     short-id: 150a627d15154cf2
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: edge
 - name: 🇵🇱 波兰 (Poland) 20 - Chain-Proxy
+  server: 144.31.4.91
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: pl2.nfnpx.online
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 21 - Chain-Proxy
+  server: credit.last-man-app.tokenized.name
+  port: 31502
+  udp: true
+  type: hysteria2
+  password: 3ixaw517cxml1y9v
+  sni: credit.last-man-app.tokenized.name
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: i1zyg5s73ltoqjtn
+- name: 🇵🇱 波兰 (Poland) 22 - Chain-Proxy
   server: 82.118.22.161
   port: 443
   udp: true
@@ -194,7 +210,7 @@ proxies:
     public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
     short-id: fa3ea655619a3e78
   servername: www.cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -220,6 +236,8 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 18 - Chain-Proxy
   - 🇵🇱 波兰 (Poland) 19 - Chain-Proxy
   - 🇵🇱 波兰 (Poland) 20 - Chain-Proxy
+  - 🇵🇱 波兰 (Poland) 21 - Chain-Proxy
+  - 🇵🇱 波兰 (Poland) 22 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -245,5 +263,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 18 - Chain-Proxy
   - 🇵🇱 波兰 (Poland) 19 - Chain-Proxy
   - 🇵🇱 波兰 (Poland) 20 - Chain-Proxy
+  - 🇵🇱 波兰 (Poland) 21 - Chain-Proxy
+  - 🇵🇱 波兰 (Poland) 22 - Chain-Proxy
 rules:
 - MATCH,PROXIES

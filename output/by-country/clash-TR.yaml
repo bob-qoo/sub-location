@@ -5,12 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - Chain-Proxy
-  server: 188.132.174.237
-  port: 55164
-  udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-- name: 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
   server: 144.31.130.96
   port: 443
   udp: true
@@ -23,8 +17,22 @@ proxies:
     short-id: 76fcb5564b425e62
   servername: tr1.nfnpx.online
   client-fingerprint: firefox
+- name: 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
+  server: 188.132.174.237
+  port: 55164
+  udp: true
+  type: vless
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 03 - Chain-Proxy
-  server: direct-turkey.gamecenter-apple.info
+  server: tr-bur-01.theunknows.com
+  port: 444
+  udp: true
+  type: hysteria2
+  password: a8dffcbf-d83e-4711-8694-3a865c39704f
+  sni: tr-bur-01.theunknows.com
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy
+  server: 78.135.73.190
   port: 443
   udp: true
   type: vless
@@ -32,32 +40,19 @@ proxies:
   tls: true
   servername: direct-turkey.gamecenter-apple.info
   skip-cert-verify: false
-  client-fingerprint: ios
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /2PDrNF7CCXQrRUSXflJ1Mw3l
     headers:
       Host: direct-turkey.gamecenter-apple.info
-- name: 🇹🇷 土耳其 (Turkey) 04 - Chain-Proxy
-  server: tr.subscriptionservice.ir
+- name: 🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy
+  server: 107.161.174.215
   port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-- name: 🇹🇷 土耳其 (Turkey) 05 - Chain-Proxy
-  server: 131.123.13.211
-  port: 2096
-  udp: true
-  type: vless
-  uuid: d5b9b669-40f8-4cbb-9920-073e63301391
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CrbrmnQIxwg3zNLzvT6D1osJg9Q_wDCYSFWtRL4GbS0
-    short-id: 34c1b24258bd35f4
-  servername: fi-sn.shelter-vpn.site
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

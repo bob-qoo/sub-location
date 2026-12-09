@@ -5,6 +5,81 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - Chain-Proxy
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - Chain-Proxy
+  server: 38.207.142.92
+  port: 3443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - Chain-Proxy
+  server: 64.90.20.188
+  port: 8388
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: WmpsNv9xvciLOghDncxbkA==
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - Chain-Proxy
+  server: 0:0:0:0:0:ffff:8d0b:9561
+  port: 666
+  udp: true
+  type: vmess
+  uuid: rootface
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /tg@rootface
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - Chain-Proxy
+  server: 154.64.249.76
+  port: 443
+  udp: true
+  type: vless
+  uuid: 906814df-0fa2-4c20-b061-d5c1a2131bdb
+  flow: xtls-rprx-vision
+  tls: true
+  servername: liangyan.top
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - Chain-Proxy
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - Chain-Proxy
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fclashv8%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - Chain-Proxy
+  server: 202.146.222.54
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - Chain-Proxy
+  server: 202.146.222.29
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/wangcai2�
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - Chain-Proxy
   server: 156.226.168.221
   port: 35193
   udp: true
@@ -17,88 +92,23 @@ proxies:
     short-id: e8daed2d
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - Chain-Proxy
-  server: 8.210.92.38
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  servername: www.ebay.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - Chain-Proxy
-  server: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  port: 443
-  udp: true
-  type: tuic
-  uuid: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  password: f02ee2b4-d760-11ec-bd7c-f23c913c8d2b
-  sni: 46b61821-tki800-tlwmty-1gevg.pccw3.hyhuawei.com
-  skip-cert-verify: false
-  congestion-controller: bbr
-  udp-relay-mode: native
-  alpn:
-  - h3
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - Chain-Proxy
-  server: 202.146.222.54
-  port: 443
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - Chain-Proxy
+  server: 152.32.254.68
+  port: 5010
   udp: true
   type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: 127.0.0.1
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - Chain-Proxy
-  server: 202.146.222.29
-  port: 443
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - Chain-Proxy
+  server: 47.242.116.137
+  port: 10612
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1%ef%a3%bf%c3%bc%c3%a1
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - Chain-Proxy
-  server: 202.146.222.89
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 'off'
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - Chain-Proxy
-  server: vpn-hk-004.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - Chain-Proxy
-  server: 0:0:0:0:0:ffff:8d0b:9561
-  port: 666
-  udp: true
-  type: vmess
-  uuid: rootface
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /tg@rootface
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - Chain-Proxy
-  server: 177.1.189.70
-  port: 2085
-  udp: true
-  type: vless
-  uuid: d5b9b669-40f8-4cbb-9920-073e63301391
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg
-    short-id: 19e7c4a5b3d2f841
-  servername: ams.shelter-vpn.site
-  client-fingerprint: firefox
+  type: ss
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -113,6 +123,9 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 07 - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 08 - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 09 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 10 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 11 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 12 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -127,5 +140,8 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 07 - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 08 - Chain-Proxy
   - 🇭🇰 中国香港 (Hong Kong) 09 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 10 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 11 - Chain-Proxy
+  - 🇭🇰 中国香港 (Hong Kong) 12 - Chain-Proxy
 rules:
 - MATCH,PROXIES

@@ -6,40 +6,41 @@
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - Chain-Proxy",
-      "server": "104.16.10.185",
-      "server_port": 443,
-      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp3.yohototo.top",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
+      "server": "188.114.97.3",
+      "server_port": 2052,
+      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
       "transport": {
         "type": "ws",
-        "path": "/tyxyws",
+        "path": "/rain1226",
         "headers": {
-          "Host": "jp3.yohototo.top"
+          "Host": "eu02.123450908.xyz"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🌐 其他地区 (Other) 02 - Chain-Proxy",
-      "server": "104.16.10.185",
+      "server": "188.114.97.3",
+      "server_port": 2052,
+      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
+      "transport": {
+        "type": "ws",
+        "path": "/rain1226",
+        "headers": {
+          "Host": "eu02.123450908.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 其他地区 (Other) 03 - Chain-Proxy",
+      "server": "188.114.99.137",
       "server_port": 443,
       "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "tls": {
         "enabled": true,
         "server_name": "jp3.yohototo.top",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -51,24 +52,43 @@
     },
     {
       "type": "vless",
-      "tag": "🌐 其他地区 (Other) 03 - Chain-Proxy",
-      "server": "104.16.10.185",
-      "server_port": 443,
-      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp3.yohototo.top",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
+      "tag": "🌐 其他地区 (Other) 04 - Chain-Proxy",
+      "server": "104.19.9.47",
+      "server_port": 2052,
+      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
       "transport": {
         "type": "ws",
-        "path": "/tyxyws",
+        "path": "/rain1226",
         "headers": {
-          "Host": "jp3.yohototo.top"
+          "Host": "eu02.123450908.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 其他地区 (Other) 05 - Chain-Proxy",
+      "server": "104.19.9.47",
+      "server_port": 2052,
+      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
+      "transport": {
+        "type": "ws",
+        "path": "/rain1226",
+        "headers": {
+          "Host": "eu02.123450908.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 其他地区 (Other) 06 - Chain-Proxy",
+      "server": "104.19.9.47",
+      "server_port": 2052,
+      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
+      "transport": {
+        "type": "ws",
+        "path": "/rain1226",
+        "headers": {
+          "Host": "eu02.123450908.xyz"
         }
       }
     },
@@ -79,7 +99,10 @@
         "auto",
         "🌐 其他地区 (Other) 01 - Chain-Proxy",
         "🌐 其他地区 (Other) 02 - Chain-Proxy",
-        "🌐 其他地区 (Other) 03 - Chain-Proxy"
+        "🌐 其他地区 (Other) 03 - Chain-Proxy",
+        "🌐 其他地区 (Other) 04 - Chain-Proxy",
+        "🌐 其他地区 (Other) 05 - Chain-Proxy",
+        "🌐 其他地区 (Other) 06 - Chain-Proxy"
       ]
     },
     {
@@ -88,7 +111,10 @@
       "outbounds": [
         "🌐 其他地区 (Other) 01 - Chain-Proxy",
         "🌐 其他地区 (Other) 02 - Chain-Proxy",
-        "🌐 其他地区 (Other) 03 - Chain-Proxy"
+        "🌐 其他地区 (Other) 03 - Chain-Proxy",
+        "🌐 其他地区 (Other) 04 - Chain-Proxy",
+        "🌐 其他地区 (Other) 05 - Chain-Proxy",
+        "🌐 其他地区 (Other) 06 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
