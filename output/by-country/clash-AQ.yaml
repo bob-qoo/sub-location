@@ -9,7 +9,7 @@ proxies:
   port: 443
   udp: true
   type: vless
-  uuid: cdfec011-66ee-4b1e-ace6-c8a73eced29b
+  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
   flow: xtls-rprx-vision
   tls: true
   reality-opts:

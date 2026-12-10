@@ -4,8 +4,49 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy",
+      "server": "82.152.132.211",
+      "server_port": 8044,
+      "method": "chacha20-ietf-poly1305",
+      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy",
+      "server": "185.156.44.99",
+      "server_port": 443,
+      "password": "gf1:gfhysteria2024",
+      "tls": {
+        "enabled": true,
+        "server_name": "css.rbxcdn.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy",
+      "server": "46.28.67.55",
+      "server_port": 443,
+      "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU",
+          "short_id": "d06d78e974491b6e"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 04 - Chain-Proxy",
       "server": "72.5.43.195",
       "server_port": 443,
       "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
@@ -17,35 +58,21 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy",
-      "server": "46.28.67.55",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 05 - Chain-Proxy",
+      "server": "rezblheru5ds.8cznx9eeukls.workers.dev",
       "server_port": 443,
-      "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
-      "flow": "xtls-rprx-vision",
+      "uuid": "50414e45-4c5f-5a45-5553-3491f38fc8f6",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU",
-          "short_id": "d06d78e974491b6e"
+        "server_name": "rezblheru5ds.8cznx9eeukls.workers.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/PANEL_ZEUS/3491f38fc8f6/loc-0",
+        "headers": {
+          "Host": "rezblheru5ds.8cznx9eeukls.workers.dev"
         }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy",
-      "server": "185.156.44.99",
-      "server_port": 443,
-      "password": "gf1:gfhysteria2024",
-      "tls": {
-        "enabled": true,
-        "server_name": "speedtest.tinkoff.ru",
-        "insecure": true
       }
     },
     {
@@ -55,7 +82,9 @@
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy",
         "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy",
-        "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy"
+        "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy",
+        "🇷🇴 罗马尼亚 (Romania) 04 - Chain-Proxy",
+        "🇷🇴 罗马尼亚 (Romania) 05 - Chain-Proxy"
       ]
     },
     {
@@ -64,7 +93,9 @@
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01 - Chain-Proxy",
         "🇷🇴 罗马尼亚 (Romania) 02 - Chain-Proxy",
-        "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy"
+        "🇷🇴 罗马尼亚 (Romania) 03 - Chain-Proxy",
+        "🇷🇴 罗马尼亚 (Romania) 04 - Chain-Proxy",
+        "🇷🇴 罗马尼亚 (Romania) 05 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

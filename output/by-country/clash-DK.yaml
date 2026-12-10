@@ -16,7 +16,7 @@ proxies:
     public-key: 2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg
     short-id: 3e58f1cd0d95a553
   servername: www.msftconnecttest.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

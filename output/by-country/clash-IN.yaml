@@ -5,18 +5,47 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - Chain-Proxy
-  server: 194.61.31.126
-  port: 2053
+  server: 172.105.39.124
+  port: 7002
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: 🇮🇳 印度 (India) 02 - Chain-Proxy
+  server: 178.212.35.198
+  port: 443
   udp: true
   type: vless
-  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
   tls: true
   reality-opts:
-    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
-    short-id: 83877c9bc8b1934e
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 02 - Chain-Proxy
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 03 - Chain-Proxy
+  server: 13.140.56.100
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
+- name: 🇮🇳 印度 (India) 04 - Chain-Proxy
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇮🇳 印度 (India) 05 - Chain-Proxy
   server: 93.152.217.175
   port: 443
   udp: true
@@ -29,52 +58,30 @@ proxies:
   network: ws
   ws-opts:
     path: /media/ws/
-- name: 🇮🇳 印度 (India) 03 - Chain-Proxy
-  server: 168.113.143.89
+- name: 🇮🇳 印度 (India) 06 - Chain-Proxy
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
   port: 443
   udp: true
   type: vless
-  uuid: 5788c099-b46c-470b-b984-11a31a67ac64
-  flow: xtls-rprx-vision
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
   tls: true
-  reality-opts:
-    public-key: oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU
-    short-id: 46da9a2868751b85
-  servername: rowan.gaznw.my
-  client-fingerprint: qq
-- name: 🇮🇳 印度 (India) 04 - Chain-Proxy
-  server: 13.140.56.100
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  network: ws
-  ws-opts:
-    path: /vless
-- name: 🇮🇳 印度 (India) 05 - Chain-Proxy
-  server: xray-ikmqcro3-rapid-river-6.cloady.io
-  port: 443
-  udp: true
-  type: vless
-  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
-  tls: true
-  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /c54a815e676d9acc
-- name: 🇮🇳 印度 (India) 06 - Chain-Proxy
-  server: in.smrtai.top
-  port: 443
+    path: /0175469f14317d82
+- name: 🇮🇳 印度 (India) 07 - Chain-Proxy
+  server: 194.61.31.126
+  port: 2053
   udp: true
   type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  uuid: 5417d0d9-ba23-42a1-9425-bba5567a85e3
   tls: true
   reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
+    short-id: 83877c9bc8b1934e
+  servername: www.apple.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -86,6 +93,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 04 - Chain-Proxy
   - 🇮🇳 印度 (India) 05 - Chain-Proxy
   - 🇮🇳 印度 (India) 06 - Chain-Proxy
+  - 🇮🇳 印度 (India) 07 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -97,5 +105,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 04 - Chain-Proxy
   - 🇮🇳 印度 (India) 05 - Chain-Proxy
   - 🇮🇳 印度 (India) 06 - Chain-Proxy
+  - 🇮🇳 印度 (India) 07 - Chain-Proxy
 rules:
 - MATCH,PROXIES

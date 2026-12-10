@@ -5,17 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇲 亚美尼亚 (Armenia) 01 - Chain-Proxy
-  server: 94.228.120.27
+  server: 157.228.64.73
   port: 443
   udp: true
   type: vless
-  uuid: f2075382-3d59-03e9-8e39-4f4b182a59f1
-  flow: xtls-rprx-vision
+  uuid: aa96f68a-f7db-5d37-a071-de1e5216228e
   tls: true
   reality-opts:
-    public-key: 7Cgg97ISPWUuXd5vEz0tDCmDVqSJ5hlaOwB8T8F6Chg
-    short-id: cc1b6561e8c9c8d4
-  servername: ru8.rupanel.top
+    public-key: 2YpmJrld7oOhI76U0LaU-orxCmPiyWKztRZctECUSR8
+    short-id: 6bd1201dde9fb11c
+  servername: aera-reserve.duckdns.org
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
