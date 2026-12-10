@@ -129,6 +129,10 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/HosseinKoofi/GO_V2rayCollector/main/mixed_iran.txt",
     "https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt",
     "https://raw.githubusercontent.com/Subzio/subzio/main/HYSTERIA2.txt",
+    "https://raw.githubusercontent.com/miladtahanian/Config-Collector/main/mixed_iran.txt",
+    "https://cdn.jsdelivr.net/gh/hezhanleiok/freesub@main/output/v2ray.txt",
+    "https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt",
+    "https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-20261209.txt",
 ]
 
 OUTPUT_DIR = "output"
