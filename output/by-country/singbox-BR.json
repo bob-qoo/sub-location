@@ -4,34 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 01 - Chain-Proxy",
-      "server": "103.88.232.55",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 02 - Chain-Proxy",
-      "server": "103.14.27.207",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇧🇷 巴西 (Brazil) 03 - Chain-Proxy",
+      "tag": "🇧🇷 巴西 (Brazil) 01 - Chain-Proxy",
       "server": "137.131.177.121",
       "server_port": 20000,
       "password": "z/yIxn3sBV03PkAxbnX8rg==",
@@ -47,7 +21,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇧🇷 巴西 (Brazil) 04 - Chain-Proxy",
+      "tag": "🇧🇷 巴西 (Brazil) 02 - Chain-Proxy",
       "server": "150.230.229.100",
       "server_port": 20000,
       "password": "CyG0RFxMjzs41uQD4OLuHQ==",
@@ -62,24 +36,29 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇧🇷 巴西 (Brazil) 05 - Chain-Proxy",
-      "server": "172.233.21.78",
-      "server_port": 65008,
-      "uuid": "bb7021de-934a-4d67-a339-9ca00c4ff2f3",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 (Brazil) 03 - Chain-Proxy",
+      "server": "103.14.27.207",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 (Brazil) 04 - Chain-Proxy",
+      "server": "103.88.232.55",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -90,8 +69,7 @@
         "🇧🇷 巴西 (Brazil) 01 - Chain-Proxy",
         "🇧🇷 巴西 (Brazil) 02 - Chain-Proxy",
         "🇧🇷 巴西 (Brazil) 03 - Chain-Proxy",
-        "🇧🇷 巴西 (Brazil) 04 - Chain-Proxy",
-        "🇧🇷 巴西 (Brazil) 05 - Chain-Proxy"
+        "🇧🇷 巴西 (Brazil) 04 - Chain-Proxy"
       ]
     },
     {
@@ -101,8 +79,7 @@
         "🇧🇷 巴西 (Brazil) 01 - Chain-Proxy",
         "🇧🇷 巴西 (Brazil) 02 - Chain-Proxy",
         "🇧🇷 巴西 (Brazil) 03 - Chain-Proxy",
-        "🇧🇷 巴西 (Brazil) 04 - Chain-Proxy",
-        "🇧🇷 巴西 (Brazil) 05 - Chain-Proxy"
+        "🇧🇷 巴西 (Brazil) 04 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

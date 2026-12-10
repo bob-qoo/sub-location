@@ -15,17 +15,17 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - Chain-Proxy",
       "server": "213.183.63.60",
-      "server_port": 9098,
+      "server_port": 9054,
       "method": "aes-256-cfb",
-      "password": "aLpQtfEZe445QyHk"
+      "password": "VcFuyXvND2yQWSFY"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - Chain-Proxy",
       "server": "213.183.63.60",
-      "server_port": 9029,
+      "server_port": 9049,
       "method": "aes-256-cfb",
-      "password": "dU3DSNS8wYPXzEKw"
+      "password": "PRBf4BS2HvJqtWxY"
     },
     {
       "type": "shadowsocks",
@@ -39,17 +39,17 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - Chain-Proxy",
       "server": "213.183.63.60",
-      "server_port": 9030,
+      "server_port": 9064,
       "method": "aes-256-cfb",
-      "password": "GeregetR8cvQHzYr"
+      "password": "cp8pRSUAyLhTfVWH"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 06 - Chain-Proxy",
       "server": "213.183.63.60",
-      "server_port": 9049,
+      "server_port": 9098,
       "method": "aes-256-cfb",
-      "password": "PRBf4BS2HvJqtWxY"
+      "password": "aLpQtfEZe445QyHk"
     },
     {
       "type": "shadowsocks",
@@ -60,16 +60,12 @@
       "password": "9ej82EKe2gq7gLAM"
     },
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 08 - Chain-Proxy",
-      "server": "131.123.42.245",
-      "server_port": 443,
-      "password": "93cd9d9c-5cb8-4377-8604-0c366d424282",
-      "tls": {
-        "enabled": true,
-        "server_name": "bg.santexsaratov.com",
-        "insecure": true
-      }
+      "server": "213.183.63.60",
+      "server_port": 9030,
+      "method": "aes-256-cfb",
+      "password": "GeregetR8cvQHzYr"
     },
     {
       "type": "vless",
@@ -93,6 +89,27 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 10 - Chain-Proxy",
+      "server": "leviko-bg7273.shopingggg.ir",
+      "server_port": 443,
+      "uuid": "6589c320-db68-43cd-a273-b46299bab355",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo",
+          "short_id": "77bb0d07bddbc832"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -105,7 +122,8 @@
         "🇧🇬 保加利亚 (Bulgaria) 06 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 07 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 08 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 09 - Chain-Proxy"
+        "🇧🇬 保加利亚 (Bulgaria) 09 - Chain-Proxy",
+        "🇧🇬 保加利亚 (Bulgaria) 10 - Chain-Proxy"
       ]
     },
     {
@@ -120,7 +138,8 @@
         "🇧🇬 保加利亚 (Bulgaria) 06 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 07 - Chain-Proxy",
         "🇧🇬 保加利亚 (Bulgaria) 08 - Chain-Proxy",
-        "🇧🇬 保加利亚 (Bulgaria) 09 - Chain-Proxy"
+        "🇧🇬 保加利亚 (Bulgaria) 09 - Chain-Proxy",
+        "🇧🇬 保加利亚 (Bulgaria) 10 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

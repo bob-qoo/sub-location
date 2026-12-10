@@ -9,7 +9,7 @@ proxies:
   port: 443
   udp: true
   type: vless
-  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
+  uuid: 7ea64823-220c-470d-80f4-ee157299e41f
   tls: true
   servername: alder-fen.cdn.cachefleet.com
   skip-cert-verify: false

@@ -5,18 +5,11 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - Chain-Proxy
-  server: 85.192.48.101
-  port: 443
+  server: 65.109.182.74
+  port: 8585
   udp: true
   type: vless
-  uuid: 4d8c4a3b-eb7a-139b-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: fin1.nfnpx.online
-  client-fingerprint: firefox
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 (Finland) 02 - Chain-Proxy
   server: 95.216.27.15
   port: 2054
@@ -30,7 +23,20 @@ proxies:
   servername: www.google.com
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 03 - Chain-Proxy
-  server: 84.75.64.127
+  server: 85.192.48.101
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-139b-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: fin1.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04 - Chain-Proxy
+  server: 196.196.204.138
   port: 25353
   udp: true
   type: vless
@@ -41,8 +47,8 @@ proxies:
     public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
     short-id: 664b92f5168dd1b4
   servername: storage-finland.peregrine-sub.net
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 04 - Chain-Proxy
+  client-fingerprint: random
+- name: 🇫🇮 芬兰 (Finland) 05 - Chain-Proxy
   server: 31.76.21.209
   port: 443
   udp: true
@@ -50,7 +56,20 @@ proxies:
   password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
   sni: pine60.gazette.help
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 05 - Chain-Proxy
+- name: 🇫🇮 芬兰 (Finland) 06 - Chain-Proxy
+  server: 201.24.125.191
+  port: 25570
+  udp: true
+  type: vless
+  uuid: 740b9c33-3f1a-4269-bd09-a9fa7e4a80c1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
+  servername: kookas.fi
+  client-fingerprint: ios
+- name: 🇫🇮 芬兰 (Finland) 07 - Chain-Proxy
   server: 77.83.247.149
   port: 443
   udp: true
@@ -63,46 +82,17 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 06 - Chain-Proxy
-  server: 84.75.64.253
-  port: 443
-  udp: true
-  type: vless
-  uuid: e42b7d8e-7754-462a-8385-577de9fd117b
-  tls: true
-  reality-opts:
-    public-key: rkax-LU-XEcZT3AWVKkSZPb17QpoSHJcU3yAGcQlmSo
-    short-id: 5b16341515b4d808
-  servername: ad6bb4g.fi21.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7fd13c9b9cee
-- name: 🇫🇮 芬兰 (Finland) 07 - Chain-Proxy
-  server: 201.24.125.191
-  port: 25570
-  udp: true
-  type: vless
-  uuid: 740b9c33-3f1a-4269-bd09-a9fa7e4a80c1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: 43dcff53849b81e6
-  servername: kookas.fi
-  client-fingerprint: edge
 - name: 🇫🇮 芬兰 (Finland) 08 - Chain-Proxy
-  server: 144.31.150.26
+  server: 84.75.64.57
   port: 443
   udp: true
   type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
+  uuid: bb64b41e-e4f8-4ebd-a83d-310fb5543068
   tls: true
   reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
-  servername: fi-outgress.cdn.msemse.ru
+    public-key: DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc
+    short-id: 235fd2228a7b1a19
+  servername: 6ae0866f.fi23.hopnode.icu
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES

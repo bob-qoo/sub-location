@@ -8,18 +8,11 @@
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - Chain-Proxy",
       "server": "222.167.237.236",
       "server_port": 443,
-      "uuid": "ec1df061-d747-4624-9bc6-439ddc5fa945",
+      "uuid": "6a5c4777-1341-47ac-acc2-edd4473df18d",
       "tls": {
         "enabled": true,
         "server_name": "tansy-crest.cdn.cachefleet.com",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
@@ -32,34 +25,11 @@
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy",
-      "server": "xinnusvpn.duckdns.org",
-      "server_port": 8443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-      "tls": {
-        "enabled": true,
-        "server_name": "xinnusvpn.duckdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsnl",
-        "headers": {
-          "Host": "xinnusvpn.duckdns.org"
-        }
-      }
+      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
     },
     {
       "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy",
       "server": "103.88.243.142",
       "server_port": 11592,
       "password": "41edb44c8e",
@@ -71,51 +41,26 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
-      "server": "176.57.215.54",
-      "server_port": 37508,
-      "uuid": "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
       "tls": {
         "enabled": true,
-        "server_name": "www.oracle.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8",
-          "short_id": "d3"
-        }
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false
       },
       "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy",
-      "server": "186.246.2.185",
-      "server_port": 5443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "anycast-download.msemse.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY",
-          "short_id": "089727d3"
+        "type": "ws",
+        "path": "/wsnl",
+        "headers": {
+          "Host": "xinnusvpn.duckdns.org"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
       "server": "9a7c6ct.msk5.hopnode.icu",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -125,12 +70,142 @@
         "server_name": "9a7c6ct.msk5.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
           "short_id": "2c88f347d4db6b6c"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy",
+      "server": "api.14887277.xyz",
+      "server_port": 443,
+      "uuid": "dfb211d7-570e-0001-8b42-5793fa0727d6",
+      "tls": {
+        "enabled": true,
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
+      "server": "91.215.43.114",
+      "server_port": 443,
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+      "tls": {
+        "enabled": true,
+        "server_name": "uplink.session.stream-stars.org",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v4/media/stream/620b926127",
+        "headers": {
+          "Host": "uplink.session.stream-stars.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
+      "server": "185.178.208.167",
+      "server_port": 443,
+      "uuid": "b996e06b-31b7-0001-b88b-bfa2fa1f8f40",
+      "tls": {
+        "enabled": true,
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy",
+      "server": "api.14887277.xyz",
+      "server_port": 443,
+      "uuid": "696c54e7-5da8-0001-b34a-42ac0725ff6e",
+      "tls": {
+        "enabled": true,
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy",
+      "server": "185.178.208.167",
+      "server_port": 443,
+      "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
+      "tls": {
+        "enabled": true,
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
         }
       }
     },
@@ -145,7 +220,10 @@
         "🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy",
-        "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy"
+        "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy"
       ]
     },
     {
@@ -158,7 +236,10 @@
         "🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy",
-        "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy"
+        "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,278 +5,79 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - Chain-Proxy
-  server: 104.21.0.1
-  port: 2052
+  server: 104.17.50.53
+  port: 443
   udp: true
   type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /tyxyws
     headers:
-      Host: eu02.123450908.xyz
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - Chain-Proxy
-  server: 104.21.0.1
-  port: 2052
+  server: 104.17.50.53
+  port: 443
   udp: true
   type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /tyxyws
     headers:
-      Host: eu02.123450908.xyz
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 03 - Chain-Proxy
-  server: 104.21.0.1
-  port: 2052
+  server: 104.17.50.53
+  port: 443
   udp: true
   type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: unsafe
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /tyxyws
     headers:
-      Host: eu02.123450908.xyz
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 04 - Chain-Proxy
-  server: 104.21.0.1
-  port: 2052
+  server: 104.17.50.53
+  port: 443
   udp: true
   type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: unsafe
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /tyxyws
     headers:
-      Host: eu02.123450908.xyz
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 05 - Chain-Proxy
-  server: 104.21.0.1
-  port: 2052
+  server: 104.17.50.53
+  port: 443
   udp: true
   type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /tyxyws
     headers:
-      Host: eu02.123450908.xyz
-- name: 🌐 其他地区 (Other) 06 - Chain-Proxy
-  server: chatgpt.com
-  port: 8443
-  udp: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 07 - Chain-Proxy
-  server: chatgpt.com
-  port: 8443
-  udp: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 08 - Chain-Proxy
-  server: chatgpt.com
-  port: 8443
-  udp: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 09 - Chain-Proxy
-  server: chatgpt.com
-  port: 8443
-  udp: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-- name: 🌐 其他地区 (Other) 10 - Chain-Proxy
-  server: chatgpt.com
-  port: 8443
-  udp: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-- name: 🌐 其他地区 (Other) 11 - Chain-Proxy
-  server: 172.66.203.67
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 12 - Chain-Proxy
-  server: 172.66.203.67
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🌐 其他地区 (Other) 13 - Chain-Proxy
-  server: 172.66.203.67
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 14 - Chain-Proxy
-  server: 172.66.203.67
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 15 - Chain-Proxy
-  server: 172.66.203.67
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 16 - Chain-Proxy
-  server: 172.66.203.67
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 17 - Chain-Proxy
-  server: 172.66.203.67
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 18 - Chain-Proxy
-  server: 172.66.203.67
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 19 - Chain-Proxy
-  server: 172.66.203.67
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -287,20 +88,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - Chain-Proxy
   - 🌐 其他地区 (Other) 04 - Chain-Proxy
   - 🌐 其他地区 (Other) 05 - Chain-Proxy
-  - 🌐 其他地区 (Other) 06 - Chain-Proxy
-  - 🌐 其他地区 (Other) 07 - Chain-Proxy
-  - 🌐 其他地区 (Other) 08 - Chain-Proxy
-  - 🌐 其他地区 (Other) 09 - Chain-Proxy
-  - 🌐 其他地区 (Other) 10 - Chain-Proxy
-  - 🌐 其他地区 (Other) 11 - Chain-Proxy
-  - 🌐 其他地区 (Other) 12 - Chain-Proxy
-  - 🌐 其他地区 (Other) 13 - Chain-Proxy
-  - 🌐 其他地区 (Other) 14 - Chain-Proxy
-  - 🌐 其他地区 (Other) 15 - Chain-Proxy
-  - 🌐 其他地区 (Other) 16 - Chain-Proxy
-  - 🌐 其他地区 (Other) 17 - Chain-Proxy
-  - 🌐 其他地区 (Other) 18 - Chain-Proxy
-  - 🌐 其他地区 (Other) 19 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -311,19 +98,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - Chain-Proxy
   - 🌐 其他地区 (Other) 04 - Chain-Proxy
   - 🌐 其他地区 (Other) 05 - Chain-Proxy
-  - 🌐 其他地区 (Other) 06 - Chain-Proxy
-  - 🌐 其他地区 (Other) 07 - Chain-Proxy
-  - 🌐 其他地区 (Other) 08 - Chain-Proxy
-  - 🌐 其他地区 (Other) 09 - Chain-Proxy
-  - 🌐 其他地区 (Other) 10 - Chain-Proxy
-  - 🌐 其他地区 (Other) 11 - Chain-Proxy
-  - 🌐 其他地区 (Other) 12 - Chain-Proxy
-  - 🌐 其他地区 (Other) 13 - Chain-Proxy
-  - 🌐 其他地区 (Other) 14 - Chain-Proxy
-  - 🌐 其他地区 (Other) 15 - Chain-Proxy
-  - 🌐 其他地区 (Other) 16 - Chain-Proxy
-  - 🌐 其他地区 (Other) 17 - Chain-Proxy
-  - 🌐 其他地区 (Other) 18 - Chain-Proxy
-  - 🌐 其他地区 (Other) 19 - Chain-Proxy
 rules:
 - MATCH,PROXIES
