@@ -12,89 +12,24 @@
       "password": "RexnBgU7EV5ADxG"
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇮🇳 印度 (India) 02 - Chain-Proxy",
-      "server": "178.212.35.198",
-      "server_port": 443,
-      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
+      "server": "194.61.31.126",
+      "server_port": 8446,
+      "password": "capadmf1d2526a:IsKN4g2zs8HJo5yTpNcg3YZ1",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
-          "short_id": "6bdc8320"
-        }
+        "server_name": "vpn.local",
+        "insecure": true
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "NJGeudnh1XyVY5AB"
       }
     },
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 03 - Chain-Proxy",
-      "server": "13.140.56.100",
-      "server_port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 04 - Chain-Proxy",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 05 - Chain-Proxy",
-      "server": "93.152.217.175",
-      "server_port": 443,
-      "uuid": "cb37b50d-6568-0003-a138-793bc34e02ca",
-      "tls": {
-        "enabled": true,
-        "server_name": "insightfailover.ratethatrestaurant.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/media/ws/"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 06 - Chain-Proxy",
-      "server": "xray-dmr3b3hy-calm-maple-7.cloady.io",
-      "server_port": 443,
-      "uuid": "06a5afa1-2bbc-a5d1-1770-becd1089c636",
-      "tls": {
-        "enabled": true,
-        "server_name": "xray-dmr3b3hy-calm-maple-7.cloady.io",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/0175469f14317d82"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 07 - Chain-Proxy",
       "server": "194.61.31.126",
       "server_port": 2053,
       "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
@@ -113,6 +48,762 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 04 - Chain-Proxy",
+      "server": "178.212.35.198",
+      "server_port": 443,
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+          "short_id": "6bdc8320"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 05 - Chain-Proxy",
+      "server": "13.140.56.100",
+      "server_port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "13.140.56.100"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 06 - Chain-Proxy",
+      "server": "93.152.217.175",
+      "server_port": 443,
+      "uuid": "cb37b50d-6568-0003-a138-793bc34e02ca",
+      "tls": {
+        "enabled": true,
+        "server_name": "insightfailover.ratethatrestaurant.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/media/ws/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 07 - Chain-Proxy",
+      "server": "xray-ikmqcro3-rapid-river-6.cloady.io",
+      "server_port": 443,
+      "uuid": "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b",
+      "tls": {
+        "enabled": true,
+        "server_name": "xray-ikmqcro3-rapid-river-6.cloady.io",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/c54a815e676d9acc"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 08 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 09 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "in-152.67.8.205-0278"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 10 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 11 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0179"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 12 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 13 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 14 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 15 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 16 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0200 | 0.0mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 17 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "152.67.8.205"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 18 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0279 | 3.849mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 19 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0204"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 20 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "152.67.8.205"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 21 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 22 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0158 | 2.771mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 23 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳IN-152.67.8.205-0278 | 0.164MB"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 24 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0191 | 0.0mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 25 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 26 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0184"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 27 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳IN-152.67.8.205-0193 | 1.166MB"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 28 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0297 | 3.97mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 29 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 30 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 31 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0112 | 0.031mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 32 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 33 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0250"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 34 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳IN-152.67.8.205-0278 | 0.158MB"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 35 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 36 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 37 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 38 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0128 | 0.582mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 39 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0242"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 40 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0179 | 0.0mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 41 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0179 | 0.0mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 42 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 43 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 44 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "152.67.8.205"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 45 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 46 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 47 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "in-152.67.8.205-0282"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 48 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0179"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 49 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 50 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0210 | 0.0mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 51 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0128 | 4.066mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 52 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0204"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 53 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "152.67.8.205"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 54 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0165 | 0.0mb"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 55 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳IN-152.67.8.205-0205 | 0.0MB"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 56 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0184"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 57 - Chain-Proxy",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "🇮🇳in-152.67.8.205-0132 | 3.18mb"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -123,7 +814,57 @@
         "🇮🇳 印度 (India) 04 - Chain-Proxy",
         "🇮🇳 印度 (India) 05 - Chain-Proxy",
         "🇮🇳 印度 (India) 06 - Chain-Proxy",
-        "🇮🇳 印度 (India) 07 - Chain-Proxy"
+        "🇮🇳 印度 (India) 07 - Chain-Proxy",
+        "🇮🇳 印度 (India) 08 - Chain-Proxy",
+        "🇮🇳 印度 (India) 09 - Chain-Proxy",
+        "🇮🇳 印度 (India) 10 - Chain-Proxy",
+        "🇮🇳 印度 (India) 11 - Chain-Proxy",
+        "🇮🇳 印度 (India) 12 - Chain-Proxy",
+        "🇮🇳 印度 (India) 13 - Chain-Proxy",
+        "🇮🇳 印度 (India) 14 - Chain-Proxy",
+        "🇮🇳 印度 (India) 15 - Chain-Proxy",
+        "🇮🇳 印度 (India) 16 - Chain-Proxy",
+        "🇮🇳 印度 (India) 17 - Chain-Proxy",
+        "🇮🇳 印度 (India) 18 - Chain-Proxy",
+        "🇮🇳 印度 (India) 19 - Chain-Proxy",
+        "🇮🇳 印度 (India) 20 - Chain-Proxy",
+        "🇮🇳 印度 (India) 21 - Chain-Proxy",
+        "🇮🇳 印度 (India) 22 - Chain-Proxy",
+        "🇮🇳 印度 (India) 23 - Chain-Proxy",
+        "🇮🇳 印度 (India) 24 - Chain-Proxy",
+        "🇮🇳 印度 (India) 25 - Chain-Proxy",
+        "🇮🇳 印度 (India) 26 - Chain-Proxy",
+        "🇮🇳 印度 (India) 27 - Chain-Proxy",
+        "🇮🇳 印度 (India) 28 - Chain-Proxy",
+        "🇮🇳 印度 (India) 29 - Chain-Proxy",
+        "🇮🇳 印度 (India) 30 - Chain-Proxy",
+        "🇮🇳 印度 (India) 31 - Chain-Proxy",
+        "🇮🇳 印度 (India) 32 - Chain-Proxy",
+        "🇮🇳 印度 (India) 33 - Chain-Proxy",
+        "🇮🇳 印度 (India) 34 - Chain-Proxy",
+        "🇮🇳 印度 (India) 35 - Chain-Proxy",
+        "🇮🇳 印度 (India) 36 - Chain-Proxy",
+        "🇮🇳 印度 (India) 37 - Chain-Proxy",
+        "🇮🇳 印度 (India) 38 - Chain-Proxy",
+        "🇮🇳 印度 (India) 39 - Chain-Proxy",
+        "🇮🇳 印度 (India) 40 - Chain-Proxy",
+        "🇮🇳 印度 (India) 41 - Chain-Proxy",
+        "🇮🇳 印度 (India) 42 - Chain-Proxy",
+        "🇮🇳 印度 (India) 43 - Chain-Proxy",
+        "🇮🇳 印度 (India) 44 - Chain-Proxy",
+        "🇮🇳 印度 (India) 45 - Chain-Proxy",
+        "🇮🇳 印度 (India) 46 - Chain-Proxy",
+        "🇮🇳 印度 (India) 47 - Chain-Proxy",
+        "🇮🇳 印度 (India) 48 - Chain-Proxy",
+        "🇮🇳 印度 (India) 49 - Chain-Proxy",
+        "🇮🇳 印度 (India) 50 - Chain-Proxy",
+        "🇮🇳 印度 (India) 51 - Chain-Proxy",
+        "🇮🇳 印度 (India) 52 - Chain-Proxy",
+        "🇮🇳 印度 (India) 53 - Chain-Proxy",
+        "🇮🇳 印度 (India) 54 - Chain-Proxy",
+        "🇮🇳 印度 (India) 55 - Chain-Proxy",
+        "🇮🇳 印度 (India) 56 - Chain-Proxy",
+        "🇮🇳 印度 (India) 57 - Chain-Proxy"
       ]
     },
     {
@@ -136,7 +877,57 @@
         "🇮🇳 印度 (India) 04 - Chain-Proxy",
         "🇮🇳 印度 (India) 05 - Chain-Proxy",
         "🇮🇳 印度 (India) 06 - Chain-Proxy",
-        "🇮🇳 印度 (India) 07 - Chain-Proxy"
+        "🇮🇳 印度 (India) 07 - Chain-Proxy",
+        "🇮🇳 印度 (India) 08 - Chain-Proxy",
+        "🇮🇳 印度 (India) 09 - Chain-Proxy",
+        "🇮🇳 印度 (India) 10 - Chain-Proxy",
+        "🇮🇳 印度 (India) 11 - Chain-Proxy",
+        "🇮🇳 印度 (India) 12 - Chain-Proxy",
+        "🇮🇳 印度 (India) 13 - Chain-Proxy",
+        "🇮🇳 印度 (India) 14 - Chain-Proxy",
+        "🇮🇳 印度 (India) 15 - Chain-Proxy",
+        "🇮🇳 印度 (India) 16 - Chain-Proxy",
+        "🇮🇳 印度 (India) 17 - Chain-Proxy",
+        "🇮🇳 印度 (India) 18 - Chain-Proxy",
+        "🇮🇳 印度 (India) 19 - Chain-Proxy",
+        "🇮🇳 印度 (India) 20 - Chain-Proxy",
+        "🇮🇳 印度 (India) 21 - Chain-Proxy",
+        "🇮🇳 印度 (India) 22 - Chain-Proxy",
+        "🇮🇳 印度 (India) 23 - Chain-Proxy",
+        "🇮🇳 印度 (India) 24 - Chain-Proxy",
+        "🇮🇳 印度 (India) 25 - Chain-Proxy",
+        "🇮🇳 印度 (India) 26 - Chain-Proxy",
+        "🇮🇳 印度 (India) 27 - Chain-Proxy",
+        "🇮🇳 印度 (India) 28 - Chain-Proxy",
+        "🇮🇳 印度 (India) 29 - Chain-Proxy",
+        "🇮🇳 印度 (India) 30 - Chain-Proxy",
+        "🇮🇳 印度 (India) 31 - Chain-Proxy",
+        "🇮🇳 印度 (India) 32 - Chain-Proxy",
+        "🇮🇳 印度 (India) 33 - Chain-Proxy",
+        "🇮🇳 印度 (India) 34 - Chain-Proxy",
+        "🇮🇳 印度 (India) 35 - Chain-Proxy",
+        "🇮🇳 印度 (India) 36 - Chain-Proxy",
+        "🇮🇳 印度 (India) 37 - Chain-Proxy",
+        "🇮🇳 印度 (India) 38 - Chain-Proxy",
+        "🇮🇳 印度 (India) 39 - Chain-Proxy",
+        "🇮🇳 印度 (India) 40 - Chain-Proxy",
+        "🇮🇳 印度 (India) 41 - Chain-Proxy",
+        "🇮🇳 印度 (India) 42 - Chain-Proxy",
+        "🇮🇳 印度 (India) 43 - Chain-Proxy",
+        "🇮🇳 印度 (India) 44 - Chain-Proxy",
+        "🇮🇳 印度 (India) 45 - Chain-Proxy",
+        "🇮🇳 印度 (India) 46 - Chain-Proxy",
+        "🇮🇳 印度 (India) 47 - Chain-Proxy",
+        "🇮🇳 印度 (India) 48 - Chain-Proxy",
+        "🇮🇳 印度 (India) 49 - Chain-Proxy",
+        "🇮🇳 印度 (India) 50 - Chain-Proxy",
+        "🇮🇳 印度 (India) 51 - Chain-Proxy",
+        "🇮🇳 印度 (India) 52 - Chain-Proxy",
+        "🇮🇳 印度 (India) 53 - Chain-Proxy",
+        "🇮🇳 印度 (India) 54 - Chain-Proxy",
+        "🇮🇳 印度 (India) 55 - Chain-Proxy",
+        "🇮🇳 印度 (India) 56 - Chain-Proxy",
+        "🇮🇳 印度 (India) 57 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

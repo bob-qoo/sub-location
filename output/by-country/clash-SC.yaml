@@ -5,21 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - Chain-Proxy
-  server: 104.18.21.69
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
-  tls: true
-  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: dry-snow-82af.xncncnxnnsnz.workers.dev
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 - Chain-Proxy
   server: 201.4.100.9
   port: 443
   udp: true
@@ -31,8 +16,8 @@ proxies:
     public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
-  client-fingerprint: chrome
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy
+  client-fingerprint: random
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 - Chain-Proxy
   server: 45.145.56.45
   port: 443
   udp: true
@@ -45,27 +30,32 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy
-  server: t29.emnode.top
-  port: 3232
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy
+  server: 132.243.223.7
+  port: 443
   udp: true
   type: trojan
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  sni: t29.emnode.top
+  password: RYu8qCUwDP80Ts6d36977u6o0ea1qb0U
+  sni: fl.global-cdn.org
   skip-cert-verify: false
-- name: 🇸🇨 塞舌尔 (Seychelles) 05 - Chain-Proxy
-  server: da1c91t.es2.hopnode.icu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ajv
+- name: 🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy
+  server: 196.196.149.4
   port: 443
   udp: true
   type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: chrome
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: 5bdc33e6167b1475
+  servername: ec5a2bg.es2.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,7 +65,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 02 - Chain-Proxy
   - 🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy
   - 🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -85,6 +74,5 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 02 - Chain-Proxy
   - 🇸🇨 塞舌尔 (Seychelles) 03 - Chain-Proxy
   - 🇸🇨 塞舌尔 (Seychelles) 04 - Chain-Proxy
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - Chain-Proxy
 rules:
 - MATCH,PROXIES
