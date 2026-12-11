@@ -133,6 +133,10 @@ SOURCE_URLS = [
     "https://cdn.jsdelivr.net/gh/hezhanleiok/freesub@main/output/v2ray.txt",
     "https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt",
     "https://raw.githubusercontent.com/danmaifu/mianfeijiedian/main/feed/v2ray-20261209.txt",
+    "https://raw.githubusercontent.com/kort0881/sbornik-vless/refs/heads/main/subs/vless_001.txt",
+    "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top.txt",
+    "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs_tested.txt",
+    "https://raw.githubusercontent.com/electron-v2ray/Telegram-Config-Dumpr/main/config.txt",
 ]
 
 OUTPUT_DIR = "output"
