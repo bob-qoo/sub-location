@@ -8,14 +8,11 @@
       "tag": "🇿🇦 南非 (South Africa) 01 - Chain-Proxy",
       "server": "187.55.160.179",
       "server_port": 443,
-      "uuid": "7ea64823-220c-470d-80f4-ee157299e41f",
+      "uuid": "69177c5d-f933-483e-adae-9f5b42af7e99",
       "tls": {
         "enabled": true,
         "server_name": "alder-fen.cdn.cachefleet.com",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
@@ -29,6 +26,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 02 - Chain-Proxy",
+      "server": "102.37.156.224",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "aduB9HGxQHjA2SBMRjkHX6"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 03 - Chain-Proxy",
       "server": "102.133.165.160",
       "server_port": 16233,
       "method": "chacha20-ietf-poly1305",
@@ -40,7 +45,8 @@
       "outbounds": [
         "auto",
         "🇿🇦 南非 (South Africa) 01 - Chain-Proxy",
-        "🇿🇦 南非 (South Africa) 02 - Chain-Proxy"
+        "🇿🇦 南非 (South Africa) 02 - Chain-Proxy",
+        "🇿🇦 南非 (South Africa) 03 - Chain-Proxy"
       ]
     },
     {
@@ -48,7 +54,8 @@
       "tag": "auto",
       "outbounds": [
         "🇿🇦 南非 (South Africa) 01 - Chain-Proxy",
-        "🇿🇦 南非 (South Africa) 02 - Chain-Proxy"
+        "🇿🇦 南非 (South Africa) 02 - Chain-Proxy",
+        "🇿🇦 南非 (South Africa) 03 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

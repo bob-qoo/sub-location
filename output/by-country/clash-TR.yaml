@@ -17,7 +17,7 @@ proxies:
   servername: b2f3fet.tr2.safetunn.shop
   client-fingerprint: firefox
 - name: 🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy
-  server: tr.subscriptionservice.ir
+  server: 45.92.219.110
   port: 2089
   udp: true
   type: ss

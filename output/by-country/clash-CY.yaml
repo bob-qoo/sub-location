@@ -5,45 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇾 塞浦路斯 (Cyprus) 01 - Chain-Proxy
-  server: 132.243.242.115
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇨🇾 塞浦路斯 (Cyprus) 02 - Chain-Proxy
-  server: 132.243.242.97
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy
-  server: 132.243.242.216
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: random
-- name: 🇨🇾 塞浦路斯 (Cyprus) 04 - Chain-Proxy
   server: 185.177.73.146
   port: 443
   udp: true
@@ -56,53 +17,17 @@ proxies:
     short-id: 288eaa92
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇨🇾 塞浦路斯 (Cyprus) 05 - Chain-Proxy
-  server: 5.253.29.229
-  port: 443
-  udp: true
-  type: vless
-  uuid: d01b768d-3ff0-48ab-b909-f921fcf22efb
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: rVDF5pgLmqJLIG8ZbUkTsaB28xhlsP92VeCFrMZoMxY
-    short-id: daa59e852a868c82
-  servername: www.samsung.com
-  client-fingerprint: firefox
-- name: 🇨🇾 塞浦路斯 (Cyprus) 06 - Chain-Proxy
-  server: 132.243.242.219
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇾 塞浦路斯 (Cyprus) 01 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 02 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 04 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 05 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 06 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇾 塞浦路斯 (Cyprus) 01 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 02 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 03 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 04 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 05 - Chain-Proxy
-  - 🇨🇾 塞浦路斯 (Cyprus) 06 - Chain-Proxy
 rules:
 - MATCH,PROXIES

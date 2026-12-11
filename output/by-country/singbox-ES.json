@@ -6,34 +6,34 @@
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01 - Chain-Proxy",
-      "server": "5.188.181.201",
-      "server_port": 9037,
-      "method": "aes-256-cfb",
-      "password": "TN2YqghxeFDKZfLU"
+      "server": "108.181.121.178",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "WSyL4XTwNsdv"
     },
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 02 - Chain-Proxy",
-      "server": "5.188.181.201",
-      "server_port": 9014,
-      "method": "aes-256-cfb",
-      "password": "KnJGad3FqTvjqbaX"
+      "server": "108.181.121.170",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "qItG8SueYQcP"
     },
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 03 - Chain-Proxy",
       "server": "5.188.181.201",
-      "server_port": 9019,
+      "server_port": 9025,
       "method": "aes-256-cfb",
-      "password": "GA9KzeEgvfxNrgmM"
+      "password": "XPtzA9sCug3SPR4c"
     },
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 04 - Chain-Proxy",
       "server": "5.188.181.201",
-      "server_port": 9005,
+      "server_port": 9011,
       "method": "aes-256-cfb",
-      "password": "ZET59LF6DvCC8KVt"
+      "password": "M3t2ZEQcMGRWBjRa"
     },
     {
       "type": "shadowsocks",
@@ -47,13 +47,29 @@
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 06 - Chain-Proxy",
       "server": "5.188.181.201",
+      "server_port": 9001,
+      "method": "aes-256-cfb",
+      "password": "UkXRsXvR6buDMG2Y"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 07 - Chain-Proxy",
+      "server": "5.188.181.201",
+      "server_port": 9054,
+      "method": "aes-256-cfb",
+      "password": "VcFuyXvND2yQWSFY"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 08 - Chain-Proxy",
+      "server": "5.188.181.201",
       "server_port": 9042,
       "method": "aes-256-cfb",
       "password": "S7KwUu7yBy58S3Ga"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 07 - Chain-Proxy",
+      "tag": "🇪🇸 西班牙 (Spain) 09 - Chain-Proxy",
       "server": "5.188.181.201",
       "server_port": 9020,
       "method": "aes-256-cfb",
@@ -61,15 +77,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 08 - Chain-Proxy",
+      "tag": "🇪🇸 西班牙 (Spain) 10 - Chain-Proxy",
       "server": "5.188.181.201",
-      "server_port": 9029,
+      "server_port": 9037,
       "method": "aes-256-cfb",
-      "password": "dU3DSNS8wYPXzEKw"
+      "password": "TN2YqghxeFDKZfLU"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 09 - Chain-Proxy",
+      "tag": "🇪🇸 西班牙 (Spain) 11 - Chain-Proxy",
+      "server": "5.188.181.201",
+      "server_port": 9003,
+      "method": "aes-256-cfb",
+      "password": "JdmRK9gMEqFgs8nP"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 12 - Chain-Proxy",
       "server": "5.188.181.201",
       "server_port": 9027,
       "method": "aes-256-cfb",
@@ -77,23 +101,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 10 - Chain-Proxy",
-      "server": "108.181.121.170",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 11 - Chain-Proxy",
-      "server": "108.181.121.178",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "WSyL4XTwNsdv"
+      "tag": "🇪🇸 西班牙 (Spain) 13 - Chain-Proxy",
+      "server": "5.188.181.201",
+      "server_port": 9014,
+      "method": "aes-256-cfb",
+      "password": "KnJGad3FqTvjqbaX"
     },
     {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 12 - Chain-Proxy",
+      "tag": "🇪🇸 西班牙 (Spain) 14 - Chain-Proxy",
       "server": "212.227.235.66",
       "server_port": 2053,
       "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
@@ -102,7 +118,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -113,11 +129,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 13 - Chain-Proxy",
+      "tag": "🇪🇸 西班牙 (Spain) 15 - Chain-Proxy",
       "server": "5.188.181.201",
-      "server_port": 9011,
+      "server_port": 9029,
       "method": "aes-256-cfb",
-      "password": "M3t2ZEQcMGRWBjRa"
+      "password": "dU3DSNS8wYPXzEKw"
     },
     {
       "type": "selector",
@@ -136,7 +152,9 @@
         "🇪🇸 西班牙 (Spain) 10 - Chain-Proxy",
         "🇪🇸 西班牙 (Spain) 11 - Chain-Proxy",
         "🇪🇸 西班牙 (Spain) 12 - Chain-Proxy",
-        "🇪🇸 西班牙 (Spain) 13 - Chain-Proxy"
+        "🇪🇸 西班牙 (Spain) 13 - Chain-Proxy",
+        "🇪🇸 西班牙 (Spain) 14 - Chain-Proxy",
+        "🇪🇸 西班牙 (Spain) 15 - Chain-Proxy"
       ]
     },
     {
@@ -155,7 +173,9 @@
         "🇪🇸 西班牙 (Spain) 10 - Chain-Proxy",
         "🇪🇸 西班牙 (Spain) 11 - Chain-Proxy",
         "🇪🇸 西班牙 (Spain) 12 - Chain-Proxy",
-        "🇪🇸 西班牙 (Spain) 13 - Chain-Proxy"
+        "🇪🇸 西班牙 (Spain) 13 - Chain-Proxy",
+        "🇪🇸 西班牙 (Spain) 14 - Chain-Proxy",
+        "🇪🇸 西班牙 (Spain) 15 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

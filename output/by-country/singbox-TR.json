@@ -26,7 +26,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - Chain-Proxy",
-      "server": "tr.subscriptionservice.ir",
+      "server": "45.92.219.110",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
       "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
