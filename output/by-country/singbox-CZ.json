@@ -5,25 +5,23 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇳🇴 挪威 (Norway) 01 - Chain-Proxy",
-      "server": "dgmhuqm87ko3p.cloudfront.net",
-      "server_port": 443,
-      "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6",
+      "tag": "🇨🇿 捷克 (Czech) 01 - Chain-Proxy",
+      "server": "95.182.87.188",
+      "server_port": 8443,
+      "uuid": "d639b803-3748-4883-824f-a9816fa082db",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "dgmhuqm87ko3p.cloudfront.net",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "learn.microsoft.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "okbRy4yKxfETTJy2lbf2XWZOd7pT0a68D2IpgdpbOSU",
+          "short_id": "9c6e9c8b"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/"
       }
     },
     {
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 挪威 (Norway) 01 - Chain-Proxy"
+        "🇨🇿 捷克 (Czech) 01 - Chain-Proxy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 挪威 (Norway) 01 - Chain-Proxy"
+        "🇨🇿 捷克 (Czech) 01 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
