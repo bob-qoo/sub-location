@@ -137,6 +137,7 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top.txt",
     "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs_tested.txt",
     "https://raw.githubusercontent.com/electron-v2ray/Telegram-Config-Dumpr/main/config.txt",
+    "https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_not_ru.txt",
 ]
 
 OUTPUT_DIR = "output"
