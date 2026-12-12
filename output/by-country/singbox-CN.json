@@ -5,22 +5,20 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇷 IR 01 - Chain-Proxy",
-      "server": "45.131.41.209",
+      "tag": "🇨🇳 CN 01 - Chain-Proxy",
+      "server": "104.21.75.4",
       "server_port": 443,
-      "uuid": "188f83ee-2c07-410e-b4fa-186cd4e85c19",
-      "flow": "xtls-rprx-vision",
+      "uuid": "50414e45-4c5f-5a45-5553-3491f38fc8f6",
       "tls": {
         "enabled": true,
-        "server_name": "park-notes.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE",
-          "short_id": "468c24cd9125cb78"
+        "server_name": "rezblheru5ds.8cznx9eeukls.workers.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/PANEL_ZEUS/3491f38fc8f6/loc-0",
+        "headers": {
+          "Host": "rezblheru5ds.8cznx9eeukls.workers.dev"
         }
       }
     },
@@ -29,14 +27,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - Chain-Proxy"
+        "🇨🇳 CN 01 - Chain-Proxy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - Chain-Proxy"
+        "🇨🇳 CN 01 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

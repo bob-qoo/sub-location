@@ -18,17 +18,17 @@ proxies:
   grpc-opts:
     grpc-service-name: 86851c9f1da3ba07
 - name: 🇷🇺 俄罗斯 (Russia) 02 - Chain-Proxy
-  server: 80.66.78.25
+  server: 45.132.178.181
   port: 443
   udp: true
   type: vless
-  uuid: 384a4638-4b42-4d6c-978d-10a921875d6a
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: KZdYRVCYUADt37WH41yChksQdmVb6HnJ5vEHOQJLbi4
-    short-id: 29b58c558144
-  servername: files67.rumost.top
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  servername: user-ru24.nfnpx.online
   client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 03 - Chain-Proxy
   server: 103.88.243.142
@@ -39,32 +39,35 @@ proxies:
   sni: srv-17e124.21freedom.net
   skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy
-  server: 157.22.241.229
+  server: api.14887277.xyz
   port: 443
   udp: true
   type: vless
-  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
-  flow: xtls-rprx-vision
+  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
   tls: true
-  reality-opts:
-    public-key: SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc
-    short-id: 5b555442d5975d6b
-  servername: ru1.japancase.site
-  client-fingerprint: edge
+  servername: bioton-trade.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy
-  server: 46.243.234.101
-  port: 445
+  server: api.14887277.xyz
+  port: 443
   udp: true
   type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  uuid: 696c54e7-5da8-0001-b34a-42ac0725ff6e
   tls: true
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  servername: passport.yandex.ru
+  servername: bioton-trade.ru
+  skip-cert-verify: false
   client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
 - name: 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
   server: 3ac64dg.msk5.hopnode.icu
   port: 443
@@ -81,31 +84,118 @@ proxies:
   grpc-opts:
     grpc-service-name: df15f9ab7ee1
 - name: 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
-  server: 78.159.246.83
-  port: 445
-  udp: true
-  type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  tls: true
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  servername: passport.yandex.ru
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
-  server: ru1.japancase.site
+  server: 185.178.208.167
   port: 443
   udp: true
   type: vless
-  uuid: db80088c-32a1-4cb8-a907-0f3cb7844152
+  uuid: b996e06b-31b7-0001-b88b-bfa2fa1f8f40
+  tls: true
+  servername: bioton-trade.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
+  server: api.14887277.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: c5ac1d44-9c6d-0001-8843-c5e7911488ce
+  tls: true
+  servername: bioton-trade.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: c494df2c-3d43-0001-9c33-e6fcd2adfc69
+  tls: true
+  servername: bioton-trade.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy
+  server: api.14887277.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3862f6fd-18a5-0001-bffe-391bba363eb5
+  tls: true
+  servername: bioton-trade.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 11 - Chain-Proxy
+  server: api.14887277.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3c079a38-efea-0001-812c-a9f83908ca1e
+  tls: true
+  servername: bioton-trade.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy
+  server: 155.212.145.107
+  port: 28565
+  udp: true
+  type: vless
+  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc
-    short-id: 5b555442d5975d6b
-  servername: ru1.japancase.site
+    public-key: 93924LbE6cwVVF6kCIT1Z0hoKmWJu_0RmnKzQsTz_SM
+    short-id: f9f1d5f7fa9ce307
+  servername: kz.chick-team.ru
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy
+  server: 185.147.26.190
+  port: 31569
+  udp: true
+  type: vless
+  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY
+    short-id: 67ce41457763df90
+  servername: bg.chick-chirik.com
+  client-fingerprint: edge
+- name: 🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy
+  server: 185.147.26.190
+  port: 31569
+  udp: true
+  type: vless
+  uuid: 7e3b4184-f063-4625-8686-9f7ff82818b5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY
+    short-id: 67ce41457763df90
+  servername: bg.chick-chirik.com
   client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
@@ -120,6 +210,12 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 11 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -133,5 +229,11 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy
   - 🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 11 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy
+  - 🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy
 rules:
 - MATCH,PROXIES

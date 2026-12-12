@@ -5,17 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - Chain-Proxy
-  server: ee-nts.meltun.org
-  port: 2053
+  server: 104.16.80.73
+  port: 2095
   udp: true
   type: vless
-  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: nLt7RwTvG21aZ04YygKD1cmE-wRTmS30EtDLmmqYvQk
-  servername: ee-nts.meltun.org
-  client-fingerprint: firefox
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
 proxy-groups:
 - name: PROXIES
   type: select

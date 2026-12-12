@@ -26,21 +26,21 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - Chain-Proxy",
-      "server": "80.66.78.25",
+      "server": "45.132.178.181",
       "server_port": 443,
-      "uuid": "384a4638-4b42-4d6c-978d-10a921875d6a",
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "files67.rumost.top",
+        "server_name": "user-ru24.nfnpx.online",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "KZdYRVCYUADt37WH41yChksQdmVb6HnJ5vEHOQJLbi4",
-          "short_id": "29b58c558144"
+          "public_key": "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30",
+          "short_id": "ce4cd8d433634055"
         }
       }
     },
@@ -59,46 +59,53 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 04 - Chain-Proxy",
-      "server": "157.22.241.229",
+      "server": "api.14887277.xyz",
       "server_port": 443,
-      "uuid": "db80088c-32a1-4cb8-a907-0f3cb7844152",
-      "flow": "xtls-rprx-vision",
+      "uuid": "aaae4a69-4dfa-0001-87e7-c65107bdca05",
       "tls": {
         "enabled": true,
-        "server_name": "ru1.japancase.site",
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc",
-          "short_id": "5b555442d5975d6b"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
-      "server": "46.243.234.101",
-      "server_port": 445,
-      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
+      "server": "api.14887277.xyz",
+      "server_port": 443,
+      "uuid": "696c54e7-5da8-0001-b34a-42ac0725ff6e",
       "tls": {
         "enabled": true,
-        "server_name": "passport.yandex.ru",
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-          "short_id": ""
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
+        }
       }
     },
     {
@@ -128,45 +135,193 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
-      "server": "78.159.246.83",
-      "server_port": 445,
-      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
+      "server": "185.178.208.167",
+      "server_port": 443,
+      "uuid": "b996e06b-31b7-0001-b88b-bfa2fa1f8f40",
       "tls": {
         "enabled": true,
-        "server_name": "passport.yandex.ru",
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
+      "server": "api.14887277.xyz",
+      "server_port": 443,
+      "uuid": "c5ac1d44-9c6d-0001-8843-c5e7911488ce",
+      "tls": {
+        "enabled": true,
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy",
+      "server": "185.178.208.167",
+      "server_port": 443,
+      "uuid": "c494df2c-3d43-0001-9c33-e6fcd2adfc69",
+      "tls": {
+        "enabled": true,
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy",
+      "server": "api.14887277.xyz",
+      "server_port": 443,
+      "uuid": "3862f6fd-18a5-0001-bffe-391bba363eb5",
+      "tls": {
+        "enabled": true,
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 11 - Chain-Proxy",
+      "server": "api.14887277.xyz",
+      "server_port": 443,
+      "uuid": "3c079a38-efea-0001-812c-a9f83908ca1e",
+      "tls": {
+        "enabled": true,
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "fade.api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy",
+      "server": "155.212.145.107",
+      "server_port": 28565,
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "kz.chick-team.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-          "short_id": ""
+          "public_key": "93924LbE6cwVVF6kCIT1Z0hoKmWJu_0RmnKzQsTz_SM",
+          "short_id": "f9f1d5f7fa9ce307"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
-      "server": "ru1.japancase.site",
-      "server_port": 443,
-      "uuid": "db80088c-32a1-4cb8-a907-0f3cb7844152",
+      "tag": "🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy",
+      "server": "185.147.26.190",
+      "server_port": 31569,
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ru1.japancase.site",
+        "server_name": "bg.chick-chirik.com",
         "utls": {
           "enabled": true,
           "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
-          "public_key": "SiwxBWpYrdcS70DDnr0yBrTgpJY-MiqKiOs3_yjK1Cc",
-          "short_id": "5b555442d5975d6b"
+          "public_key": "6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY",
+          "short_id": "67ce41457763df90"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy",
+      "server": "185.147.26.190",
+      "server_port": 31569,
+      "uuid": "7e3b4184-f063-4625-8686-9f7ff82818b5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bg.chick-chirik.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY",
+          "short_id": "67ce41457763df90"
         }
       }
     },
@@ -182,7 +337,13 @@
         "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
-        "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy"
+        "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 11 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy"
       ]
     },
     {
@@ -196,7 +357,13 @@
         "🇷🇺 俄罗斯 (Russia) 05 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 06 - Chain-Proxy",
         "🇷🇺 俄罗斯 (Russia) 07 - Chain-Proxy",
-        "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy"
+        "🇷🇺 俄罗斯 (Russia) 08 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 09 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 10 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 11 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 12 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 13 - Chain-Proxy",
+        "🇷🇺 俄罗斯 (Russia) 14 - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
