@@ -138,6 +138,8 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs_tested.txt",
     "https://raw.githubusercontent.com/electron-v2ray/Telegram-Config-Dumpr/main/config.txt",
     "https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_not_ru.txt",
+    "https://raw.githubusercontent.com/coloramamoe/vless-parser/main/githubmirror/full.txt",
+    "https://raw.githubusercontent.com/Pasimand/v2ray-config-agg/main/verified.txt",
 ]
 
 OUTPUT_DIR = "output"
