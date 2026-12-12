@@ -20,19 +20,16 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vmess",
       "tag": "🇧🇷 巴西 (Brazil) 02 - Chain-Proxy",
-      "server": "137.131.177.121",
-      "server_port": 20000,
-      "password": "z/yIxn3sBV03PkAxbnX8rg==",
+      "server": "103.88.232.55",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "hy2-br.whuiy.xyz",
+        "server_name": "xmfhlpy.com",
         "insecure": false
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "z/yIxn3sBV03PkAxbnX8rg=="
       }
     },
     {
@@ -49,16 +46,19 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "hysteria2",
       "tag": "🇧🇷 巴西 (Brazil) 04 - Chain-Proxy",
-      "server": "103.88.232.55",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "137.131.177.121",
+      "server_port": 20000,
+      "password": "z/yIxn3sBV03PkAxbnX8rg==",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "hy2-br.whuiy.xyz",
         "insecure": false
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "z/yIxn3sBV03PkAxbnX8rg=="
       }
     },
     {

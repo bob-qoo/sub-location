@@ -17,8 +17,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select

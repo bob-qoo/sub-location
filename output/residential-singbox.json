@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - Chain-Proxy",
-      "server": "38.17.64.196",
+      "server": "188.132.174.106",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
@@ -36,7 +36,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -48,30 +48,6 @@
     {
       "type": "anytls",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - Chain-Proxy",
-      "server": "rtifgjdr.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - Chain-Proxy",
-      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "tls": {
-        "enabled": true,
-        "server_name": "px.ads.linkedin.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - Chain-Proxy",
       "server": "er8u54dh.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
@@ -83,7 +59,19 @@
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - Chain-Proxy",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - Chain-Proxy",
+      "server": "rtifgjdr.df6h451rh.xin",
+      "server_port": 443,
+      "password": "2902c46c8493",
+      "tls": {
+        "enabled": true,
+        "server_name": "docs.microsoft.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -95,27 +83,23 @@
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - Chain-Proxy",
-      "server": "ibsdsf.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - Chain-Proxy",
-      "server": "a54ge.df6h451rh.xin",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - Chain-Proxy",
+      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
       "tls": {
         "enabled": true,
-        "server_name": "docs.microsoft.com",
+        "server_name": "px.ads.linkedin.com",
         "insecure": true
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 07 (移动家宽) - Chain-Proxy",
+      "server": "206.1.96.242",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "-f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8"
     },
     {
       "type": "selector",
@@ -126,10 +110,9 @@
         "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - Chain-Proxy",
         "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - Chain-Proxy",
         "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - Chain-Proxy",
-        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - Chain-Proxy",
-        "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - Chain-Proxy"
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy",
+        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 07 (移动家宽) - Chain-Proxy"
       ]
     },
     {
@@ -140,10 +123,9 @@
         "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - Chain-Proxy",
         "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - Chain-Proxy",
         "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - Chain-Proxy",
-        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - Chain-Proxy",
-        "🇭🇰 中国香港 (Hong Kong) 07 (家宽) - Chain-Proxy",
-        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - Chain-Proxy"
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - Chain-Proxy",
+        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - Chain-Proxy",
+        "🇹🇷 土耳其 (Turkey) 07 (移动家宽) - Chain-Proxy"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
